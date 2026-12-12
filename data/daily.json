@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12 20:36",
+  "generated": "2026-12-13 04:39",
   "cats": [
     {
       "key": "cctv_live",
@@ -77,6 +77,7 @@
     }
   ],
   "dates": [
+    "2026-12-13",
     "2026-12-12",
     "2026-12-11",
     "2026-12-10",
@@ -89,10 +90,590 @@
     "2026-12-03",
     "2026-12-02",
     "2026-12-01",
-    "2026-11-30",
-    "2026-11-29"
+    "2026-11-30"
   ],
   "data": {
+    "2026-12-13": {
+      "edu_chinese": [
+        {
+          "title": "小学语文一年级上册拼音练习一aieiui",
+          "url": "https://www.bilibili.com/video/BV1je4y1E7CG",
+          "dur": 111,
+          "site": "B站",
+          "brief": "语文：小学语文一年级上册拼音练习一aieiui"
+        },
+        {
+          "title": "小学一年级语文拼音an、en、in、un、ün详细讲解",
+          "url": "https://www.bilibili.com/video/BV1ie411977Y",
+          "dur": 83,
+          "site": "B站",
+          "brief": "语文：小学一年级语文拼音an、en、in、un、ün详细讲解"
+        }
+      ],
+      "cctv_live": [
+        {
+          "title": "CCTV-1 综合",
+          "url": "https://tv.cctv.com/live/cctv1/?spm=C28340.PALq7Iyxwdh3.ExidtyEJcS5K.1",
+          "dur": null,
+          "site": "央视",
+          "brief": "CCTV-1 综合：正在直播，点开即看",
+          "words": [
+            "CCTV1",
+            "直播",
+            "点开"
+          ],
+          "frame": "「CCTV1」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "CCTV-2 财经",
+          "url": "https://tv.cctv.com/live/cctv2/",
+          "dur": null,
+          "site": "央视",
+          "brief": "CCTV-2 财经：正在直播，点开即看",
+          "words": [
+            "电视直播",
+            "CCTV2",
+            "财经节目",
+            "点开观看"
+          ],
+          "frame": "「电视直播」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "CCTV-3 综艺",
+          "url": "https://tv.cctv.com/live/cctv3/",
+          "dur": null,
+          "site": "央视",
+          "brief": "CCTV-3 综艺：正在直播，点开即看",
+          "words": [
+            "电视直播",
+            "CCTV3",
+            "点开看"
+          ],
+          "frame": "「电视直播」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "CCTV-4 中文国际（亚）",
+          "url": "https://tv.cctv.com/live/cctv4/",
+          "dur": null,
+          "site": "央视",
+          "brief": "CCTV-4 中文国际（亚）：正在直播，点开即看",
+          "words": [
+            "CCTV4",
+            "直播",
+            "点开",
+            "国际",
+            "频道"
+          ],
+          "frame": "CCTV-4 是一个 ＿＿，它 ＿＿，点开 ＿＿就可以 ＿＿，它是一个 ＿＿的 ＿＿。"
+        },
+        {
+          "title": "CCTV-4 中文国际（欧）",
+          "url": "https://tv.cctv.com/live/cctveurope/",
+          "dur": null,
+          "site": "央视",
+          "brief": "CCTV-4 中文国际（欧）：正在直播，点开即看",
+          "words": [
+            "CCTV4",
+            "直播",
+            "点开",
+            "国际",
+            "频道"
+          ],
+          "frame": "CCTV-4 是一个 ＿＿，它 ＿＿，点开 ＿＿就能 ＿＿，它是一个 ＿＿的 ＿＿。"
+        },
+        {
+          "title": "CCTV-4 中文国际（美）",
+          "url": "https://tv.cctv.com/live/cctvamerica/",
+          "dur": null,
+          "site": "央视",
+          "brief": "CCTV-4 中文国际（美）：正在直播，点开即看",
+          "words": [
+            "CCTV4",
+            "直播",
+            "点开",
+            "国际",
+            "频道"
+          ],
+          "frame": "CCTV-4 是一个 ＿＿，它 ＿＿，点开 ＿＿就能 ＿＿，它是一个 ＿＿的 ＿＿。"
+        },
+        {
+          "title": "CCTV-5 体育",
+          "url": "https://tv.cctv.com/live/cctv5/",
+          "dur": null,
+          "site": "央视",
+          "brief": "CCTV-5 体育：正在直播，点开即看",
+          "words": [
+            "CCTV5",
+            "体育",
+            "直播",
+            "点开",
+            "正在"
+          ],
+          "frame": "CCTV-5 是一个 ＿＿，它专门播放 ＿＿，现在 ＿＿，我们 ＿＿就能 ＿＿。"
+        },
+        {
+          "title": "CCTV-5+ 体育赛事",
+          "url": "https://tv.cctv.com/live/cctv5plus/",
+          "dur": null,
+          "site": "央视",
+          "brief": "CCTV-5+ 体育赛事：正在直播，点开即看",
+          "words": [
+            "CCTV5+",
+            "直播",
+            "体育赛事"
+          ],
+          "frame": "CCTV-5+是一种＿＿，它身上有＿＿，最厉害的是＿＿。"
+        },
+        {
+          "title": "CCTV-6 电影",
+          "url": "https://tv.cctv.com/live/cctv6/",
+          "dur": null,
+          "site": "央视",
+          "brief": "CCTV-6 电影：正在直播，点开即看",
+          "words": [
+            "电视直播",
+            "电影频道",
+            "CCTV6",
+            "点开观看"
+          ],
+          "frame": "「电视直播」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "CCTV-7 国防军事",
+          "url": "https://tv.cctv.com/live/cctv7/",
+          "dur": null,
+          "site": "央视",
+          "brief": "CCTV-7 国防军事：正在直播，点开即看",
+          "words": [
+            "CCTV7",
+            "直播",
+            "国防",
+            "军事",
+            "点开"
+          ],
+          "frame": "「CCTV7」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "CCTV-8 电视剧",
+          "url": "https://tv.cctv.com/live/cctv8/",
+          "dur": null,
+          "site": "央视",
+          "brief": "CCTV-8 电视剧：正在直播，点开即看",
+          "words": [
+            "电视直播",
+            "CCTV8",
+            "点开看"
+          ],
+          "frame": "「电视直播」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "CCTV-9 纪录",
+          "url": "https://tv.cctv.com/live/cctvjilu/",
+          "dur": null,
+          "site": "央视",
+          "brief": "CCTV-9 纪录：正在直播，点开即看",
+          "words": [
+            "电视直播",
+            "屏幕亮了",
+            "手指点开"
+          ],
+          "frame": "「电视直播」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "CCTV-10 科教",
+          "url": "https://tv.cctv.com/live/cctv10/",
+          "dur": null,
+          "site": "央视",
+          "brief": "CCTV-10 科教：正在直播，点开即看",
+          "words": [
+            "电视直播",
+            "CCTV10",
+            "打开电视",
+            "观看节目",
+            "实时观看"
+          ],
+          "frame": "「电视直播」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "CCTV-11 戏曲",
+          "url": "https://tv.cctv.com/live/cctv11/",
+          "dur": null,
+          "site": "央视",
+          "brief": "CCTV-11 戏曲：正在直播，点开即看",
+          "words": [
+            "戏曲频道",
+            "直播中",
+            "打开电视",
+            "看节目"
+          ],
+          "frame": "「戏曲频道」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "CCTV-12 社会与法",
+          "url": "https://tv.cctv.com/live/cctv12/",
+          "dur": null,
+          "site": "央视",
+          "brief": "CCTV-12 社会与法：正在直播，点开即看",
+          "words": [
+            "电视直播",
+            "CCTV12",
+            "社会与法",
+            "点开看"
+          ],
+          "frame": "「电视直播」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "CCTV-13 新闻",
+          "url": "https://tv.cctv.com/live/cctv13/",
+          "dur": null,
+          "site": "央视",
+          "brief": "CCTV-13 新闻：正在直播，点开即看",
+          "words": [
+            "电视直播",
+            "CCTV13",
+            "打开电视",
+            "新闻节目",
+            "主播讲解",
+            "观众观看"
+          ],
+          "frame": "「电视直播」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "CCTV-14 少儿",
+          "url": "https://tv.cctv.com/live/cctvchild/",
+          "dur": null,
+          "site": "央视",
+          "brief": "CCTV-14 少儿：正在直播，点开即看",
+          "words": [
+            "电视直播",
+            "CCTV14",
+            "少儿频道",
+            "点开",
+            "观看",
+            "精彩内容"
+          ],
+          "frame": "「电视直播」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "CCTV-15 音乐",
+          "url": "https://tv.cctv.com/live/cctv15/",
+          "dur": null,
+          "site": "央视",
+          "brief": "CCTV-15 音乐：正在直播，点开即看",
+          "words": [
+            "电视直播",
+            "CCTV15",
+            "音乐频道",
+            "点开",
+            "观看"
+          ],
+          "frame": "「电视直播」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "CCTV-16 奥林匹克",
+          "url": "https://tv.cctv.com/live/cctv16/",
+          "dur": null,
+          "site": "央视",
+          "brief": "CCTV-16 奥林匹克：正在直播，点开即看",
+          "words": [
+            "CCTV16",
+            "直播",
+            "奥林匹克"
+          ],
+          "frame": "CCTV-16是一种＿＿，它身上有＿＿，最厉害的是它正在直播奥林匹克比赛。"
+        },
+        {
+          "title": "CCTV-17 农业农村",
+          "url": "https://tv.cctv.com/live/cctv17/",
+          "dur": null,
+          "site": "央视",
+          "brief": "CCTV-17 农业农村：正在直播，点开即看",
+          "words": [
+            "CCTV17",
+            "直播",
+            "点开"
+          ],
+          "frame": "CCTV-17是一种＿＿，它身上有＿＿，最厉害的是＿＿。"
+        }
+      ],
+      "scientist": [
+        {
+          "title": "中国科学家张弥曼获颁“世界杰出女科学家奖” 60多年致力古生物学研究",
+          "url": "https://www.bilibili.com/video/BV1BW411M7yh",
+          "dur": 346,
+          "site": "B站",
+          "brief": "今日科学家·张弥曼：中国科学家张弥曼获颁“世界杰出女科学家奖” 60多年致力古生物学研究"
+        }
+      ],
+      "edu_science": [
+        {
+          "title": "植物小百科，让孩子热爱大自然，种子是怎样来的，启蒙动画片，孩子都爱看！",
+          "url": "https://www.bilibili.com/video/BV1fr4y1s73R",
+          "dur": 204,
+          "site": "B站",
+          "brief": "自然科学：植物小百科，让孩子热爱大自然，种子是怎样来的，启蒙动画片，孩子都爱看！"
+        },
+        {
+          "title": "动物们冬眠为什么不会被冻死？",
+          "url": "https://www.bilibili.com/video/BV1Jx4y1j7U5",
+          "dur": 182,
+          "site": "B站",
+          "brief": "自然科学：动物们冬眠为什么不会被冻死？"
+        }
+      ],
+      "airshow": [
+        {
+          "title": "运20B首次飞行表演各种高难度机动震撼全场2026珠海航展",
+          "url": "https://www.bilibili.com/video/BV1uMCNzsEDL",
+          "dur": 325,
+          "site": "B站",
+          "brief": "珠海航展：运20B首次飞行表演各种高难度机动震撼全场2026珠海航展"
+        },
+        {
+          "title": "2026珠海航展 飞行表演队联合试飞 ①",
+          "url": "https://www.bilibili.com/video/BV1moCTzbEZp",
+          "dur": 158,
+          "site": "B站",
+          "brief": "珠海航展：2026珠海航展 飞行表演队联合试飞 ①"
+        },
+        {
+          "title": "305E亮相中国珠海航展，俄罗斯实战验证的直升机远程制导导弹，14.5公里外狙杀目标",
+          "url": "https://www.bilibili.com/video/BV1wrkrzyEuv",
+          "dur": 572,
+          "site": "B站",
+          "brief": "珠海航展：305E亮相中国珠海航展，俄罗斯实战验证的直升机远程制导导弹，14.5公里外狙杀目标"
+        },
+        {
+          "title": "12月2日俄罗斯“勇士飞行表演队”飞抵珠海。空军多型战机在珠海展开适应性训练。海军运-9反潜机亮相第十六届航展。中国国际航空博览会科技。2026年12月2日",
+          "url": "https://www.bilibili.com/video/BV1Wp1kz4Eht",
+          "dur": 292,
+          "site": "B站",
+          "brief": "珠海航展：12月2日俄罗斯“勇士飞行表演队”飞抵珠海。空军多型战机在珠海展开适应性训练。海军运-9反潜机亮相第十六届航展。中国国际航空博览会科技。2026年12月2日"
+        },
+        {
+          "title": "歼-20A首次国际航展飞行表演！",
+          "url": "https://www.bilibili.com/video/BV14NkSz3EKY",
+          "dur": 31,
+          "site": "B站",
+          "brief": "珠海航展：歼-20A首次国际航展飞行表演！"
+        },
+        {
+          "title": "全部就位珠海航展介绍，陆海空新装备首秀首展多。军种兵器飞机、直升机、歼击机。看亮点有。明天7日开幕，第十六届航展。中国国际航空博览会科技。2026年12月5日。",
+          "url": "https://www.bilibili.com/video/BV1J1CPzgEy5",
+          "dur": 837,
+          "site": "B站",
+          "brief": "珠海航展：全部就位珠海航展介绍，陆海空新装备首秀首展多。军种兵器飞机、直升机、歼击机。看亮点有。明天7日开幕，第十六届航展。中国国际航空博览会科技。2026年12月5日。"
+        },
+        {
+          "title": "新型无人僚机亮相珠海航展，专给歼20提供空空导弹火力支援",
+          "url": "https://www.bilibili.com/video/BV1y11Cz8EBR",
+          "dur": 512,
+          "site": "B站",
+          "brief": "珠海航展：新型无人僚机亮相珠海航展，专给歼20提供空空导弹火力支援"
+        },
+        {
+          "title": "【配音】中国为歼-10C公开新型远程高超音速导弹",
+          "url": "https://www.bilibili.com/video/BV1RyCTzBEV5",
+          "dur": 271,
+          "site": "B站",
+          "brief": "珠海航展：【配音】中国为歼-10C公开新型远程高超音速导弹"
+        },
+        {
+          "title": "印防务频道：珠海航展上歼10c挂载新型导弹，这种导弹不能卖给巴基斯坦",
+          "url": "https://www.bilibili.com/video/BV1cKkpzdEQw",
+          "dur": 336,
+          "site": "B站",
+          "brief": "珠海航展：印防务频道：珠海航展上歼10c挂载新型导弹，这种导弹不能卖给巴基斯坦"
+        },
+        {
+          "title": "护国重器云集！直击2026珠海航展多款新装备首次亮相，运20A，运20B打开舱门观看",
+          "url": "https://www.bilibili.com/video/BV1udCTzcEot",
+          "dur": 358,
+          "site": "B站",
+          "brief": "珠海航展：护国重器云集！直击2026珠海航展多款新装备首次亮相，运20A，运20B打开舱门观看"
+        },
+        {
+          "title": "大国重器天地双鲨：歼-35×红旗G919蓝鲨同框首秀",
+          "url": "https://www.bilibili.com/video/BV1wxCTzDE6q",
+          "dur": 47,
+          "site": "B站",
+          "brief": "珠海航展：大国重器天地双鲨：歼-35×红旗G919蓝鲨同框首秀"
+        },
+        {
+          "title": "直-20外贸版！换发动机跟外型也不一样、直20也推出的出口型号了，在珠海航展·公开亮相",
+          "url": "https://www.bilibili.com/video/BV1sek8zSESu",
+          "dur": 38,
+          "site": "B站",
+          "brief": "珠海航展：直-20外贸版！换发动机跟外型也不一样、直20也推出的出口型号了，在珠海航展·公开亮相"
+        }
+      ],
+      "ai": [
+        {
+          "title": "NBC：中国公布人形机器人士兵！评论区：我打赌这里面全是英伟达芯片！",
+          "url": "https://www.bilibili.com/video/BV1NYCVzgEXB",
+          "dur": 292,
+          "site": "B站",
+          "brief": "AI科技：NBC：中国公布人形机器人士兵！评论区：我打赌这里面全是英伟达芯片！"
+        },
+        {
+          "title": "盘点一周AI大事(12月6日)｜年度最强大模型曝光",
+          "url": "https://www.bilibili.com/video/BV1SBCgzuEJD",
+          "dur": 221,
+          "site": "B站",
+          "brief": "AI科技：盘点一周AI大事(12月6日)｜年度最强大模型曝光"
+        },
+        {
+          "title": "商务部和海关总署对人形机器人、四足机器人等实施出口管制，相关物项应具备军民两用属性，列入管制清单。(红乡12/2）",
+          "url": "https://www.bilibili.com/video/BV1ykCMzZE9x",
+          "dur": 548,
+          "site": "B站",
+          "brief": "AI科技：商务部和海关总署对人形机器人、四足机器人等实施出口管制，相关物项应具备军民两用属性，列入管制清单。(红乡12/2）"
+        },
+        {
+          "title": "叫一声机器人，帮你做任何事：四足机器狗与人形机器人的真实互动",
+          "url": "https://www.bilibili.com/video/BV1aq1izXEAr",
+          "dur": 297,
+          "site": "B站",
+          "brief": "AI科技：叫一声机器人，帮你做任何事：四足机器狗与人形机器人的真实互动"
+        },
+        {
+          "title": "【配音】泰媒报道珠海航展：都在关注军事机器人啊",
+          "url": "https://www.bilibili.com/video/BV1UKC5z2EdG",
+          "dur": 253,
+          "site": "B站",
+          "brief": "AI科技：【配音】泰媒报道珠海航展：都在关注军事机器人啊"
+        }
+      ],
+      "edu_math": [
+        {
+          "title": "小学数学一年级上第七单元认识钟表",
+          "url": "https://www.bilibili.com/video/BV1vyHMehE2o",
+          "dur": 202,
+          "site": "B站",
+          "brief": "数学：小学数学一年级上第七单元认识钟表"
+        },
+        {
+          "title": "小学数学教师资格证面试 时间三部曲《认识钟表》人教版一年级上册",
+          "url": "https://www.bilibili.com/video/BV1eE411w7Hx",
+          "dur": 479,
+          "site": "B站",
+          "brief": "数学：小学数学教师资格证面试 时间三部曲《认识钟表》人教版一年级上册"
+        }
+      ],
+      "military": [
+        {
+          "title": "“东风17”无法被拦截的乘波体高超音速导弹",
+          "url": "https://www.bilibili.com/video/BV1nWyoBuEra",
+          "dur": 190,
+          "site": "B站",
+          "brief": "军事科普：“东风17”无法被拦截的乘波体高超音速导弹"
+        },
+        {
+          "title": "史无前例，咱们从太空发射拦截导弹，亚洲的金穹计划，巴基斯坦金矿被劫持人质，50多人死亡，数十人国外工人成为人质，美军F16战机在霍尔木兹海峡坠毁，飞行员弹射",
+          "url": "https://www.bilibili.com/video/BV1WKkezxEju",
+          "dur": 264,
+          "site": "B站",
+          "brief": "军事科普：史无前例，咱们从太空发射拦截导弹，亚洲的金穹计划，巴基斯坦金矿被劫持人质，50多人死亡，数十人国外工人成为人质，美军F16战机在霍尔木兹海峡坠毁，飞行员弹射"
+        },
+        {
+          "title": "航展亮相“CH-9”这款无人机！航程一万多公里：能挂高超音速导弹、能飞到美国本土",
+          "url": "https://www.bilibili.com/video/BV1Y5C3zyEvx",
+          "dur": 41,
+          "site": "B站",
+          "brief": "军事科普：航展亮相“CH-9”这款无人机！航程一万多公里：能挂高超音速导弹、能飞到美国本土"
+        },
+        {
+          "title": "英国防空部队对来袭的德国V-1导弹进行射击",
+          "url": "https://www.bilibili.com/video/BV1qJCMzCEns",
+          "dur": 123,
+          "site": "B站",
+          "brief": "军事科普：英国防空部队对来袭的德国V-1导弹进行射击"
+        },
+        {
+          "title": "过于落后，可以展示的无侦 7 和无侦 8还有几十万一架的小涡喷自杀式无人机，中航大喇叭疯狂营销：“你一枚拦截导弹上百万美金，我只有百分之几，数量就是优势！”",
+          "url": "https://www.bilibili.com/video/BV1zrkUzoEYv",
+          "dur": 173,
+          "site": "B站",
+          "brief": "军事科普：过于落后，可以展示的无侦 7 和无侦 8还有几十万一架的小涡喷自杀式无人机，中航大喇叭疯狂营销：“你一枚拦截导弹上百万美金，我只有百分之几，数量就是优势！”"
+        }
+      ],
+      "edu_english": [
+        {
+          "title": "英语启蒙：读绘本学Tiger，深度记单词。超可爱宝宝学的英语绘本！读绘本，学英语动物单词Tiger老虎",
+          "url": "https://www.bilibili.com/video/BV13wnbzTEa1",
+          "dur": 78,
+          "site": "B站",
+          "brief": "动物英语对白：英语启蒙：读绘本学Tiger，深度记单词。超可爱宝宝学的英语绘本！读绘本，学英语动物单词Tiger老虎"
+        },
+        {
+          "title": "读绘本学科普，学英语单词Elephant，动物单词亲子英语启蒙Animals",
+          "url": "https://www.bilibili.com/video/BV1RMhdzVEVQ",
+          "dur": 45,
+          "site": "B站",
+          "brief": "动物英语对白：读绘本学科普，学英语单词Elephant，动物单词亲子英语启蒙Animals"
+        }
+      ],
+      "zskp": [
+        {
+          "title": "原来“二十四节气”是这么区分！",
+          "url": "https://www.bilibili.com/video/BV1hMWm61Ed6",
+          "dur": 123,
+          "site": "B站",
+          "brief": "智识科普：原来“二十四节气”是这么区分！"
+        },
+        {
+          "title": "从作茧自缚，到前程似锦！",
+          "url": "https://www.bilibili.com/video/BV1fyps6ZEWP",
+          "dur": 43,
+          "site": "B站",
+          "brief": "智识科普：从作茧自缚，到前程似锦！"
+        },
+        {
+          "title": "以卵击石！",
+          "url": "https://www.bilibili.com/video/BV1bgYx6MEbs",
+          "dur": 58,
+          "site": "B站",
+          "brief": "智识科普：以卵击石！"
+        }
+      ],
+      "mech": [
+        {
+          "title": "避震器的正负压基本原理 避震渗漏油的锅能不能给正压避震扣上？",
+          "url": "https://www.bilibili.com/video/BV19u4y1J7xu",
+          "dur": 557,
+          "site": "B站",
+          "brief": "机械原理：避震器的正负压基本原理 避震渗漏油的锅能不能给正压避震扣上？"
+        },
+        {
+          "title": "钢笔尖一压就张开，这到底是什么原理？",
+          "url": "https://www.bilibili.com/video/BV1iRtA6gEK9",
+          "dur": 63,
+          "site": "B站",
+          "brief": "机械原理：钢笔尖一压就张开，这到底是什么原理？"
+        },
+        {
+          "title": "【拆】拆解一个神奇品牌的牙刷消毒干燥机 004",
+          "url": "https://www.bilibili.com/video/BV1xL4y1H71G",
+          "dur": 248,
+          "site": "B站",
+          "brief": "机械原理：【拆】拆解一个神奇品牌的牙刷消毒干燥机 004"
+        },
+        {
+          "title": "电风扇是如何控制摇头的，3D动画展示其原理，多年的疑惑被解开了",
+          "url": "https://www.bilibili.com/video/BV1m7411G7nA",
+          "dur": 248,
+          "site": "B站",
+          "brief": "机械原理：电风扇是如何控制摇头的，3D动画展示其原理，多年的疑惑被解开了"
+        },
+        {
+          "title": "[51]3D动画演示“手扶电梯”工作原理和内部结构",
+          "url": "https://www.bilibili.com/video/BV1Tj411E7g2",
+          "dur": 49,
+          "site": "B站",
+          "brief": "机械原理：[51]3D动画演示“手扶电梯”工作原理和内部结构"
+        }
+      ]
+    },
     "2026-12-12": {
       "edu_chinese": [
         {
@@ -1431,8 +2012,7 @@
             "亮相",
             "航展"
           ],
-          "frame": "「红翼前锋」是＿＿，它能＿＿，我觉得＿＿。",
-          "orient": "h"
+          "frame": "「红翼前锋」是＿＿，它能＿＿，我觉得＿＿。"
         }
       ],
       "ai": [
@@ -2184,8 +2764,7 @@
             "15分钟",
             "珠海"
           ],
-          "frame": "「甲亢姐」是＿＿，它能＿＿，我觉得＿＿。",
-          "orient": "h"
+          "frame": "「甲亢姐」是＿＿，它能＿＿，我觉得＿＿。"
         },
         {
           "title": "【自摄/无水印/公益向】激光系统地面演示（杜比视界 莲洲第二展区 12.9摄）",
@@ -2595,7 +3174,8 @@
             "文化",
             "故事"
           ],
-          "frame": "「柳树」是＿＿，它能＿＿，我觉得＿＿。"
+          "frame": "「柳树」是＿＿，它能＿＿，我觉得＿＿。",
+          "orient": "v"
         },
         {
           "title": "面包店里的各类面包终于认识了！",
@@ -4041,8 +4621,7 @@
             "12.7号",
             "高超飞行"
           ],
-          "frame": "「火箭弹」是＿＿，它能＿＿，我觉得＿＿。",
-          "orient": "h"
+          "frame": "「火箭弹」是＿＿，它能＿＿，我觉得＿＿。"
         },
         {
           "title": "珠海航展歼-35飞行表演，光学跟踪异常",
@@ -5755,8 +6334,7 @@
             "公开",
             "亮相"
           ],
-          "frame": "「机器人」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。",
-          "orient": "v"
+          "frame": "「机器人」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
         },
         {
           "title": "【用小学知识学懂AI】《涌现系列》第二集：从大模型到智能体的发展过程中，涌现出哪些命名规则？",
@@ -6001,8 +6579,7 @@
             "由来",
             "科普"
           ],
-          "frame": "「冰山」是＿＿，它能＿＿，我觉得＿＿。",
-          "orient": "v"
+          "frame": "「冰山」是＿＿，它能＿＿，我觉得＿＿。"
         },
         {
           "title": "原来“开门见山“这些成语都是由“山”走出来的！",
@@ -6819,8 +7396,7 @@
             "拉上",
             "原理"
           ],
-          "frame": "「拉链终结者」是＿＿，它能＿＿，我觉得＿＿。",
-          "orient": "h"
+          "frame": "「拉链终结者」是＿＿，它能＿＿，我觉得＿＿。"
         },
         {
           "title": "一起设计一款好用的12V转5V模块吧 第一期：开关电源原理",
@@ -7323,8 +7899,7 @@
             "整点",
             "半点"
           ],
-          "frame": "「钟表」讲的是＿＿，生活中可以用来＿＿，我学会了＿＿。",
-          "orient": "h"
+          "frame": "「钟表」讲的是＿＿，生活中可以用来＿＿，我学会了＿＿。"
         },
         {
           "title": "平均分和除法｜二年级数学：一个一个地分、每份同样多、认识除号、读写除法算式、用乘法想除法｜认识除法 除法的初步认识 什么是平均分 小学数学动画 儿童数学启蒙",
@@ -7340,8 +7915,7 @@
             "算式",
             "乘法"
           ],
-          "frame": "「小明」讲的是＿＿，生活中可以用来＿＿，我学会了＿＿。",
-          "orient": "h"
+          "frame": "「小明」讲的是＿＿，生活中可以用来＿＿，我学会了＿＿。"
         }
       ],
       "military": [
@@ -7414,8 +7988,7 @@
             "锁定",
             "坦克"
           ],
-          "frame": "「红箭10」是一种＿＿，它身上有＿＿，最厉害的是＿＿。",
-          "orient": "h"
+          "frame": "「红箭10」是一种＿＿，它身上有＿＿，最厉害的是＿＿。"
         }
       ],
       "edu_english": [
@@ -7613,8 +8186,7 @@
             "齿轮",
             "转动"
           ],
-          "frame": "「水钟」是＿＿，它能＿＿，我觉得＿＿。",
-          "orient": "h"
+          "frame": "「水钟」是＿＿，它能＿＿，我觉得＿＿。"
         }
       ]
     },
@@ -8213,8 +8785,7 @@
             "墙壁",
             "住人"
           ],
-          "frame": "「房子」是＿＿，它能＿＿，我觉得＿＿。",
-          "orient": "v"
+          "frame": "「房子」是＿＿，它能＿＿，我觉得＿＿。"
         },
         {
           "title": "原来“路”还有这么多叫法！",
@@ -8683,7 +9254,8 @@
             "奖励",
             "活动"
           ],
-          "frame": "「多巴胺」是怎么来的？因为＿＿，所以＿＿，真有趣。"
+          "frame": "「多巴胺」是怎么来的？因为＿＿，所以＿＿，真有趣。",
+          "orient": "h"
         },
         {
           "title": "少儿百科《为什么会有一年四季？》",
@@ -8932,8 +9504,7 @@
             "食物",
             "很多"
           ],
-          "frame": "「葡萄」是＿＿，它能＿＿，我觉得＿＿。",
-          "orient": "v"
+          "frame": "「葡萄」是＿＿，它能＿＿，我觉得＿＿。"
         },
         {
           "title": "动画解释“鱼跃龙门”这些成语！",
@@ -9053,7 +9624,8 @@
             "带动",
             "空气流动"
           ],
-          "frame": "「电风扇」是＿＿，它能＿＿，我觉得＿＿。"
+          "frame": "「电风扇」是＿＿，它能＿＿，我觉得＿＿。",
+          "orient": "h"
         },
         {
           "title": "摩托车脚踹启动与电机启动原理",
@@ -10575,749 +11147,6 @@
             "动画"
           ],
           "frame": "「电梯」是＿＿，它能＿＿，我觉得＿＿。"
-        }
-      ]
-    },
-    "2026-11-29": {
-      "edu_chinese": [
-        {
-          "title": "成语故事《借刀杀人》，主页看100+精品原创动画故事！",
-          "url": "https://www.bilibili.com/video/BV15uMC6vEzV",
-          "dur": 255,
-          "site": "B站",
-          "brief": "语文：成语故事《借刀杀人》，主页看100+精品原创动画故事！",
-          "words": [
-            "小明",
-            "朋友",
-            "借刀",
-            "杀人",
-            "故事",
-            "动画"
-          ],
-          "frame": "这个故事叫「小明」，它的意思是＿＿，我学会了＿＿。"
-        },
-        {
-          "title": "成语故事《化腐朽为神奇》，主页看100+精品原创动画故事！",
-          "url": "https://www.bilibili.com/video/BV1oVYL6sEdB",
-          "dur": 220,
-          "site": "B站",
-          "brief": "语文：成语故事《化腐朽为神奇》，主页看100+精品原创动画故事！"
-        }
-      ],
-      "cctv_live": [
-        {
-          "title": "CCTV-1 综合",
-          "url": "https://tv.cctv.com/live/cctv1/?spm=C28340.PALq7Iyxwdh3.ExidtyEJcS5K.1",
-          "dur": null,
-          "site": "央视",
-          "brief": "CCTV-1 综合：正在直播，点开即看",
-          "words": [
-            "电视直播",
-            "打开电视",
-            "观看节目"
-          ],
-          "frame": "「电视直播」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "CCTV-2 财经",
-          "url": "https://tv.cctv.com/live/cctv2/",
-          "dur": null,
-          "site": "央视",
-          "brief": "CCTV-2 财经：正在直播，点开即看",
-          "words": [
-            "电视直播",
-            "CCTV2",
-            "财经频道",
-            "点开观看"
-          ],
-          "frame": "「电视直播」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "CCTV-3 综艺",
-          "url": "https://tv.cctv.com/live/cctv3/",
-          "dur": null,
-          "site": "央视",
-          "brief": "CCTV-3 综艺：正在直播，点开即看",
-          "words": [
-            "电视直播",
-            "CCTV3",
-            "点开看"
-          ],
-          "frame": "「电视直播」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "CCTV-4 中文国际（亚）",
-          "url": "https://tv.cctv.com/live/cctv4/",
-          "dur": null,
-          "site": "央视",
-          "brief": "CCTV-4 中文国际（亚）：正在直播，点开即看",
-          "words": [
-            "CCTV4",
-            "直播",
-            "点开",
-            "国际",
-            "频道"
-          ],
-          "frame": "CCTV-4 是一个 ＿＿，它身上有 ＿＿，最厉害的是 ＿＿就可以看 ＿＿频道。"
-        },
-        {
-          "title": "CCTV-4 中文国际（欧）",
-          "url": "https://tv.cctv.com/live/cctveurope/",
-          "dur": null,
-          "site": "央视",
-          "brief": "CCTV-4 中文国际（欧）：正在直播，点开即看",
-          "words": [
-            "CCTV4",
-            "直播",
-            "点开"
-          ],
-          "frame": "「CCTV4」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "CCTV-4 中文国际（美）",
-          "url": "https://tv.cctv.com/live/cctvamerica/",
-          "dur": null,
-          "site": "央视",
-          "brief": "CCTV-4 中文国际（美）：正在直播，点开即看",
-          "words": [
-            "CCTV4",
-            "直播",
-            "点开",
-            "国际",
-            "频道"
-          ],
-          "frame": "「CCTV4」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "CCTV-5 体育",
-          "url": "https://tv.cctv.com/live/cctv5/",
-          "dur": null,
-          "site": "央视",
-          "brief": "CCTV-5 体育：正在直播，点开即看",
-          "words": [
-            "电视直播",
-            "CCTV5",
-            "打开电视",
-            "观看比赛",
-            "体育频道"
-          ],
-          "frame": "「电视直播」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "CCTV-5+ 体育赛事",
-          "url": "https://tv.cctv.com/live/cctv5plus/",
-          "dur": null,
-          "site": "央视",
-          "brief": "CCTV-5+ 体育赛事：正在直播，点开即看",
-          "words": [
-            "CCTV5+",
-            "直播",
-            "体育赛事"
-          ],
-          "frame": "CCTV-5+是一种＿＿，它身上有＿＿，最厉害的是＿＿。"
-        },
-        {
-          "title": "CCTV-6 电影",
-          "url": "https://tv.cctv.com/live/cctv6/",
-          "dur": null,
-          "site": "央视",
-          "brief": "CCTV-6 电影：正在直播，点开即看",
-          "words": [
-            "CCTV6",
-            "电影",
-            "直播",
-            "点开"
-          ],
-          "frame": "「CCTV6」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "CCTV-7 国防军事",
-          "url": "https://tv.cctv.com/live/cctv7/",
-          "dur": null,
-          "site": "央视",
-          "brief": "CCTV-7 国防军事：正在直播，点开即看",
-          "words": [
-            "电视直播",
-            "国防军事",
-            "点开看"
-          ],
-          "frame": "「电视直播」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "CCTV-8 电视剧",
-          "url": "https://tv.cctv.com/live/cctv8/",
-          "dur": null,
-          "site": "央视",
-          "brief": "CCTV-8 电视剧：正在直播，点开即看",
-          "words": [
-            "CCTV8",
-            "电视剧",
-            "直播",
-            "点开"
-          ],
-          "frame": "「CCTV8」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "CCTV-9 纪录",
-          "url": "https://tv.cctv.com/live/cctvjilu/",
-          "dur": null,
-          "site": "央视",
-          "brief": "CCTV-9 纪录：正在直播，点开即看",
-          "words": [
-            "CCTV9",
-            "直播",
-            "点开"
-          ],
-          "frame": "CCTV-9是一种＿＿，它身上有＿＿，最厉害的是＿＿。"
-        },
-        {
-          "title": "CCTV-10 科教",
-          "url": "https://tv.cctv.com/live/cctv10/",
-          "dur": null,
-          "site": "央视",
-          "brief": "CCTV-10 科教：正在直播，点开即看",
-          "words": [
-            "电视直播",
-            "屏幕亮了",
-            "手指一点",
-            "画面出现",
-            "科普知识",
-            "声音传来"
-          ],
-          "frame": "「电视直播」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "CCTV-11 戏曲",
-          "url": "https://tv.cctv.com/live/cctv11/",
-          "dur": null,
-          "site": "央视",
-          "brief": "CCTV-11 戏曲：正在直播，点开即看",
-          "words": [
-            "戏曲频道",
-            "直播中",
-            "点开看"
-          ],
-          "frame": "「戏曲频道」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "CCTV-12 社会与法",
-          "url": "https://tv.cctv.com/live/cctv12/",
-          "dur": null,
-          "site": "央视",
-          "brief": "CCTV-12 社会与法：正在直播，点开即看",
-          "words": [
-            "电视直播",
-            "CCTV12",
-            "社会与法",
-            "点开看"
-          ],
-          "frame": "「电视直播」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "CCTV-13 新闻",
-          "url": "https://tv.cctv.com/live/cctv13/",
-          "dur": null,
-          "site": "央视",
-          "brief": "CCTV-13 新闻：正在直播，点开即看",
-          "words": [
-            "电视直播",
-            "屏幕亮了",
-            "新闻主播",
-            "讲着话",
-            "观众朋友",
-            "看新闻"
-          ],
-          "frame": "「电视直播」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "CCTV-14 少儿",
-          "url": "https://tv.cctv.com/live/cctvchild/",
-          "dur": null,
-          "site": "央视",
-          "brief": "CCTV-14 少儿：正在直播，点开即看",
-          "words": [
-            "CCTV14",
-            "少儿频道",
-            "直播",
-            "点开"
-          ],
-          "frame": "CCTV-14少儿频道是一种＿＿，它身上有＿＿，最厉害的是＿＿。"
-        },
-        {
-          "title": "CCTV-15 音乐",
-          "url": "https://tv.cctv.com/live/cctv15/",
-          "dur": null,
-          "site": "央视",
-          "brief": "CCTV-15 音乐：正在直播，点开即看",
-          "words": [
-            "电视直播",
-            "音乐频道",
-            "点开看"
-          ],
-          "frame": "「电视直播」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "CCTV-16 奥林匹克",
-          "url": "https://tv.cctv.com/live/cctv16/",
-          "dur": null,
-          "site": "央视",
-          "brief": "CCTV-16 奥林匹克：正在直播，点开即看",
-          "words": [
-            "CCTV16",
-            "直播",
-            "奥林匹克",
-            "点开",
-            "即看",
-            "正在"
-          ],
-          "frame": "「CCTV16」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "CCTV-17 农业农村",
-          "url": "https://tv.cctv.com/live/cctv17/",
-          "dur": null,
-          "site": "央视",
-          "brief": "CCTV-17 农业农村：正在直播，点开即看",
-          "words": [
-            "电视直播",
-            "农业频道",
-            "点开观看"
-          ],
-          "frame": "「电视直播」是＿＿，它能＿＿，我觉得＿＿。"
-        }
-      ],
-      "scientist": [
-        {
-          "title": "中国古代科学泰斗-僧一行-中科院老科协-弘扬科学家精神",
-          "url": "https://www.bilibili.com/video/BV1Dp4y1o7cB",
-          "dur": 69,
-          "site": "B站",
-          "brief": "今日科学家·僧一行：中国古代科学泰斗-僧一行-中科院老科协-弘扬科学家精神",
-          "words": [
-            "僧一行",
-            "天文台",
-            "观测星象",
-            "发明仪器",
-            "研究天文",
-            "传播知识"
-          ],
-          "frame": "「僧一行」是一位＿＿，他做过＿＿，最让我佩服的是＿＿。"
-        }
-      ],
-      "edu_science": [
-        {
-          "title": "炸鸡巨兽的油炸陷阱",
-          "url": "https://m.iqiyi.com/v_1l675lcngrc.html",
-          "dur": 249,
-          "site": "爱奇艺",
-          "brief": "自然科学：炸鸡巨兽的油炸陷阱",
-          "words": [
-            "炸鸡巨兽",
-            "油炸陷阱",
-            "油桶",
-            "火焰",
-            "炸鸡块",
-            "掉入"
-          ],
-          "frame": "「炸鸡巨兽」是怎么来的？因为＿＿，所以＿＿，真有趣。",
-          "tvid": "5864333703488500",
-          "orient": "h"
-        },
-        {
-          "title": "能量饮料闪电怪",
-          "url": "https://m.iqiyi.com/v_20gdx6yntu4.html",
-          "dur": 212,
-          "site": "爱奇艺",
-          "brief": "自然科学：能量饮料闪电怪",
-          "words": [
-            "闪电怪",
-            "能量饮料",
-            "身体里",
-            "闪电跑",
-            "飞快地",
-            "喝一喝"
-          ],
-          "frame": "「闪电怪」是怎么来的？因为＿＿，所以＿＿，真有趣。",
-          "tvid": "7408502960285600",
-          "orient": "h"
-        }
-      ],
-      "ai": [
-        {
-          "title": "我和机器人一起直播，验证它是噱头还是真帮手",
-          "url": "https://www.bilibili.com/video/BV1t2ynzqE18",
-          "dur": 60,
-          "site": "B站",
-          "brief": "AI科技：我和机器人一起直播，验证它是噱头还是真帮手",
-          "words": [
-            "机器人",
-            "直播",
-            "验证",
-            "AI科技"
-          ],
-          "frame": "「机器人」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
-        },
-        {
-          "title": "拆云深处liet3机器狗 云深处liet3机器狗拆机视频＃云深处机器狗 ＃云深处机器狗拆机 ＃机器狗拆解 ＃机器狗应用 ＃机器狗在现实中的作用 刚刚",
-          "url": "https://www.bilibili.com/video/BV1Tp1czjEwA",
-          "dur": 98,
-          "site": "B站",
-          "brief": "AI科技：拆云深处liet3机器狗 云深处liet3机器狗拆机视频＃云深处机器狗 ＃云深处机器狗拆机 ＃机器狗拆解 ＃机器狗应用 ＃机器狗在现实中的作用 刚刚",
-          "words": [
-            "机器狗",
-            "打开盖子",
-            "拆开部件",
-            "连接线缆",
-            "安装零件",
-            "完成组装"
-          ],
-          "frame": "「机器狗」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
-        },
-        {
-          "title": "帅化民：看这机器狗，给我气笑了",
-          "url": "https://www.bilibili.com/video/BV1aYyDzZEV7",
-          "dur": 168,
-          "site": "B站",
-          "brief": "AI科技：帅化民：看这机器狗，给我气笑了",
-          "words": [
-            "帅化民",
-            "机器狗",
-            "AI",
-            "科技",
-            "给我"
-          ],
-          "frame": "「帅化民」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
-        },
-        {
-          "title": "法国网友：天哪，这只机器狗的聊天技巧比我认识的大多数人都好！",
-          "url": "https://www.bilibili.com/video/BV1jGyHzSE19",
-          "dur": 335,
-          "site": "B站",
-          "brief": "AI科技：法国网友：天哪，这只机器狗的聊天技巧比我认识的大多数人都好！",
-          "words": [
-            "机器狗",
-            "聊天",
-            "技巧",
-            "网友",
-            "法国",
-            "AI"
-          ],
-          "frame": "「机器狗」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
-        },
-        {
-          "title": "8个AI挑战《FX战士久留美》炒外汇，结果一个无脑机器人赢了7个AI",
-          "url": "https://www.bilibili.com/video/BV1co1FzPEPh",
-          "dur": 1672,
-          "site": "B站",
-          "brief": "AI科技：8个AI挑战《FX战士久留美》炒外汇，结果一个无脑机器人赢了7个AI",
-          "words": [
-            "AI挑战",
-            "久留美",
-            "炒外汇",
-            "无脑机器人",
-            "赢了",
-            "7个AI"
-          ],
-          "frame": "「AI挑战」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
-        }
-      ],
-      "edu_math": [
-        {
-          "title": "三年级数学思维提升：学会逆推还原法解决路程应用题",
-          "url": "https://www.bilibili.com/video/BV13inR6fEqR",
-          "dur": 242,
-          "site": "B站",
-          "brief": "数学：三年级数学思维提升：学会逆推还原法解决路程应用题",
-          "words": [
-            "小明",
-            "汽车",
-            "行驶",
-            "路程",
-            "计算",
-            "返回"
-          ],
-          "frame": "小明开着汽车行驶了一段路程，通过计算，他知道了返回的路程是＿＿，最厉害的是他学会了逆推还原法来解决这类问题。"
-        },
-        {
-          "title": "柿子学数学｜减法竖式退一当十：6组立体数字演示",
-          "url": "https://www.bilibili.com/video/BV15VnA69E87",
-          "dur": 180,
-          "site": "B站",
-          "brief": "数学：柿子学数学｜减法竖式退一当十：6组立体数字演示",
-          "words": [
-            "柿子树",
-            "数字卡",
-            "减法算",
-            "退一当十",
-            "竖式写",
-            "演示看"
-          ],
-          "frame": "「柿子树」讲的是＿＿，生活中可以用来＿＿，我学会了＿＿。"
-        }
-      ],
-      "military": [
-        {
-          "title": "高速U-2侦察机启动",
-          "url": "https://m.iqiyi.com/v_jwwtziy79s.html",
-          "dur": 201,
-          "site": "爱奇艺",
-          "brief": "军事科普：高速U-2侦察机启动",
-          "words": [
-            "侦察机",
-            "飞起来",
-            "发动机",
-            "螺旋桨",
-            "天空上",
-            "飞快地"
-          ],
-          "frame": "「侦察机」是一种＿＿，它身上有＿＿，最厉害的是＿＿。",
-          "tvid": "2069287077642300",
-          "orient": "h"
-        },
-        {
-          "title": "F14雄猫的空中车轮战",
-          "url": "https://m.iqiyi.com/v_2ba7kn6ceb8.html",
-          "dur": 289,
-          "site": "爱奇艺",
-          "brief": "军事科普：F14雄猫的空中车轮战",
-          "words": [
-            "F14雄猫",
-            "飞机",
-            "飞起来",
-            "战斗",
-            "敌人",
-            "转圈"
-          ],
-          "frame": "「F14雄猫」是一种＿＿，它身上有＿＿，最厉害的是＿＿。",
-          "tvid": "8578060765835800",
-          "orient": "h"
-        },
-        {
-          "title": "《星战史诗》本期为您带来：不屈级-TE 导弹战列巡洋舰",
-          "url": "https://www.bilibili.com/video/BV11p1czLEoV",
-          "dur": 151,
-          "site": "B站",
-          "brief": "军事科普：《星战史诗》本期为您带来：不屈级-TE 导弹战列巡洋舰",
-          "words": [
-            "TE导弹",
-            "威力巨大",
-            "星际战争"
-          ],
-          "frame": "「TE导弹」是一种＿＿，它身上有＿＿，最厉害的是＿＿。"
-        },
-        {
-          "title": "【TVB翡翠台】六点半新闻:韩国军方称俄罗斯军机闯入防空识别区",
-          "url": "https://www.bilibili.com/video/BV1eQ1czxEF8",
-          "dur": 154,
-          "site": "B站",
-          "brief": "军事科普：【TVB翡翠台】六点半新闻:韩国军方称俄罗斯军机闯入防空识别区",
-          "words": [
-            "韩国军",
-            "机闯入",
-            "防空区"
-          ],
-          "frame": "「韩国军」是一种＿＿，它身上有＿＿，最厉害的是＿＿。"
-        },
-        {
-          "title": "3.3马赫的黑鸟，导弹都追不上？",
-          "url": "https://www.bilibili.com/video/BV1VDyBzZE3t",
-          "dur": 109,
-          "site": "B站",
-          "brief": "军事科普：3.3马赫的黑鸟，导弹都追不上？",
-          "words": [
-            "黑鸟飞机",
-            "速度很快",
-            "导弹",
-            "追不上",
-            "军事",
-            "高科技"
-          ],
-          "frame": "「黑鸟飞机」是一种＿＿，它身上有＿＿，最厉害的是＿＿。"
-        }
-      ],
-      "edu_english": [
-        {
-          "title": "磨耳朵短片·23秒",
-          "url": "https://m.iqiyi.com/v_1obcoxlk5xo.html",
-          "dur": 23,
-          "site": "爱奇艺",
-          "brief": "英语绘本磨耳朵：磨耳朵短片·23秒",
-          "words": [
-            "小鸟",
-            "羽毛",
-            "唱歌",
-            "树枝",
-            "飞来",
-            "飞去"
-          ],
-          "frame": "今天学了「小鸟」，它的意思是＿＿，我会用它说＿＿。",
-          "tvid": "6111400784450400",
-          "orient": "h"
-        },
-        {
-          "title": "磨耳朵短片·15秒",
-          "url": "https://m.iqiyi.com/v_bv7l8lvjtg.html",
-          "dur": 15,
-          "site": "爱奇艺",
-          "brief": "英语绘本磨耳朵：磨耳朵短片·15秒",
-          "words": [
-            "小熊",
-            "耳朵",
-            "绘本",
-            "英语"
-          ],
-          "frame": "小熊喜欢用耳朵听＿＿，它喜欢读英文的＿＿，这样它就能慢慢学会说英语了，这个过程叫做＿＿。",
-          "tvid": "1193321972219000",
-          "orient": "h"
-        }
-      ],
-      "zskp": [
-        {
-          "title": "第123集丨为什么拉动剃须刀不会割伤自己?",
-          "url": "https://www.bilibili.com/video/BV1d5z5YTEoj",
-          "dur": 43,
-          "site": "B站",
-          "brief": "智识科普：第123集丨为什么拉动剃须刀不会割伤自己?",
-          "words": [
-            "剃须刀",
-            "手柄",
-            "拉动",
-            "不会",
-            "割伤",
-            "自己"
-          ],
-          "frame": "「剃须刀」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "第116集丨刺客的茶壶为什么无法毒到自己？",
-          "url": "https://www.bilibili.com/video/BV1JCULYzE9q",
-          "dur": 74,
-          "site": "B站",
-          "brief": "智识科普：第116集丨刺客的茶壶为什么无法毒到自己？",
-          "words": [
-            "刺客",
-            "茶壶",
-            "毒药",
-            "绳子",
-            "水壶嘴",
-            "倒水"
-          ],
-          "frame": "「刺客」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "第114集丨为什么不能除以0？",
-          "url": "https://www.bilibili.com/video/BV1NRmhYWE5w",
-          "dur": 40,
-          "site": "B站",
-          "brief": "智识科普：第114集丨为什么不能除以0？",
-          "words": [
-            "小智",
-            "电脑",
-            "屏幕",
-            "显示",
-            "除法"
-          ],
-          "frame": "「小智」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "第104集丨《桌球100%进洞的原理》",
-          "url": "https://www.bilibili.com/video/BV15j2UYJEve",
-          "dur": 49,
-          "site": "B站",
-          "brief": "智识科普：第104集丨《桌球100%进洞的原理》"
-        },
-        {
-          "title": "第95集丨比萨斜塔为什么不会倒塌呢？",
-          "url": "https://www.bilibili.com/video/BV1CHxSeAEc9",
-          "dur": 165,
-          "site": "B站",
-          "brief": "智识科普：第95集丨比萨斜塔为什么不会倒塌呢？",
-          "words": [
-            "比萨斜塔",
-            "倾斜",
-            "石头",
-            "地基",
-            "牢固",
-            "不会倒塌"
-          ],
-          "frame": "「比萨斜塔」是＿＿，它能＿＿，我觉得＿＿。"
-        }
-      ],
-      "mech": [
-        {
-          "title": "灭火器结构--1-4二氧化碳灭火器执行机构拆解",
-          "url": "https://www.bilibili.com/video/BV1ra411a7Po",
-          "dur": 229,
-          "site": "B站",
-          "brief": "机械原理：灭火器结构--1-4二氧化碳灭火器执行机构拆解",
-          "words": [
-            "灭火器",
-            "二氧化碳",
-            "执行机构",
-            "拆解",
-            "机械",
-            "原理"
-          ],
-          "frame": "「灭火器」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "魔方深层原理！人类不是推不出魔方公式！",
-          "url": "https://www.bilibili.com/video/BV16S411c7ap",
-          "dur": 61,
-          "site": "B站",
-          "brief": "机械原理：魔方深层原理！人类不是推不出魔方公式！",
-          "words": [
-            "魔方",
-            "转动",
-            "公式",
-            "机械",
-            "原理",
-            "人类"
-          ],
-          "frame": "「魔方」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "挖掘机所有动作全听一根杆的，而且它故意漏油？｜机械原理",
-          "url": "https://www.bilibili.com/video/BV1xhxe6gELM",
-          "dur": 97,
-          "site": "B站",
-          "brief": "机械原理：挖掘机所有动作全听一根杆的，而且它故意漏油？｜机械原理",
-          "words": [
-            "挖掘机",
-            "一根杆",
-            "动作",
-            "漏油",
-            "机械原理"
-          ],
-          "frame": "「挖掘机」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "黑格reflex2使用体验 & 光固化3D打印机原理",
-          "url": "https://www.bilibili.com/video/BV1WhRQBxEiT",
-          "dur": 578,
-          "site": "B站",
-          "brief": "机械原理：黑格reflex2使用体验 & 光固化3D打印机原理",
-          "words": [
-            "光固化",
-            "3D打印机",
-            "机械原理",
-            "打印模型",
-            "操作简单"
-          ],
-          "frame": "「光固化」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "汽车门锁竟然如此巧妙，高清3D动画解密其工作原理",
-          "url": "https://www.bilibili.com/video/BV1HT411m76U",
-          "dur": 70,
-          "site": "B站",
-          "brief": "机械原理：汽车门锁竟然如此巧妙，高清3D动画解密其工作原理",
-          "words": [
-            "汽车门锁",
-            "3D动画",
-            "工作原理"
-          ],
-          "frame": "「汽车门锁」是＿＿，它能＿＿，我觉得＿＿。"
         }
       ]
     }
