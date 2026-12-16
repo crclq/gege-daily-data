@@ -3,12 +3,6 @@
  "domain": "https://kid.fengbudingdan.cn",
  "endpoints": [
   {
-   "id": "box-domain",
-   "net": "https-vps",
-   "prio": 3,
-   "url": "https://kid.fengbudingdan.cn"
-  },
-  {
    "id": "box-funnel",
    "net": "tailscale-funnel",
    "prio": 10,
@@ -29,13 +23,12 @@
  ],
  "lan": "192.168.0.11",
  "reach": {
-  "box-domain": true,
   "box-funnel": false,
   "box-lan": true,
   "box-ts": true
  },
  "tailscale": "100.92.118.7",
- "ts": 1797407712,
- "updated": "2026-12-16 15:55:12",
+ "ts": 1797408036,
+ "updated": "2026-12-16 16:00:36",
  "v6": ""
 }
