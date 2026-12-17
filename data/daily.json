@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17 20:37",
+  "generated": "2026-12-18 04:42",
   "cats": [
     {
       "key": "cctv_live",
@@ -77,6 +77,7 @@
     }
   ],
   "dates": [
+    "2026-12-18",
     "2026-12-17",
     "2026-12-16",
     "2026-12-15",
@@ -89,421 +90,120 @@
     "2026-12-08",
     "2026-12-07",
     "2026-12-06",
-    "2026-12-05",
-    "2026-12-04"
+    "2026-12-05"
   ],
   "data": {
-    "2026-12-17": {
+    "2026-12-18": {
       "edu_chinese": [
         {
-          "title": "《画饼充饥》带孩子看懂成语",
-          "url": "https://www.bilibili.com/video/BV1tinj6LEVV",
-          "dur": 101,
+          "title": "小学语文一年级上册拼音练习一aieiui",
+          "url": "https://www.bilibili.com/video/BV1je4y1E7CG",
+          "dur": 111,
           "site": "B站",
-          "brief": "语文：《画饼充饥》带孩子看懂成语",
-          "words": [
-            "画饼",
-            "充饥",
-            "故事书",
-            "小兔子",
-            "吃不到",
-            "哭鼻子"
-          ],
-          "frame": "这个故事叫「画饼」，它的意思是＿＿，我学会了＿＿。"
+          "brief": "语文：小学语文一年级上册拼音练习一aieiui"
         },
         {
-          "title": "阿喵与凡凡：成语故事 | 望梅止渴",
-          "url": "https://www.bilibili.com/video/BV1xwnE6jE6s",
-          "dur": 112,
+          "title": "小学一年级语文拼音an、en、in、un、ün详细讲解",
+          "url": "https://www.bilibili.com/video/BV1ie411977Y",
+          "dur": 83,
           "site": "B站",
-          "brief": "语文：阿喵与凡凡：成语故事 | 望梅止渴",
-          "words": [
-            "阿喵凡凡",
-            "梅子树",
-            "口渴了",
-            "跑过去",
-            "吃梅子",
-            "解渴了"
-          ],
-          "frame": "阿喵凡凡口渴了，看到梅子树跑过去吃梅子，＿＿。"
+          "brief": "语文：小学一年级语文拼音an、en、in、un、ün详细讲解"
         }
       ],
       "scientist": [
         {
-          "title": "近代最著名的天文学家-张钰哲先生-中科院老科协-北京老科总-中国科学院大学科协-老科协：弘扬科学家精神",
-          "url": "https://www.bilibili.com/video/BV1UZ421y7W4",
-          "dur": 67,
+          "title": "中国科学家张弥曼获颁“世界杰出女科学家奖” 60多年致力古生物学研究",
+          "url": "https://www.bilibili.com/video/BV1BW411M7yh",
+          "dur": 346,
           "site": "B站",
-          "brief": "今日科学家·张钰哲：近代最著名的天文学家-张钰哲先生-中科院老科协-北京老科总-中国科学院大学科协-老科协：弘扬科学家精神",
-          "words": [
-            "张钰哲",
-            "望远镜",
-            "观测",
-            "星星",
-            "研究",
-            "科学家"
-          ],
-          "frame": "「张钰哲」是一位＿＿，他做过＿＿，最让我佩服的是＿＿。"
-        },
-        {
-          "title": "《邮票中的科学家》系列影片之张钰哲",
-          "url": "https://www.bilibili.com/video/BV1jF41117F2",
-          "dur": 550,
-          "site": "B站",
-          "brief": "科学家故事：《邮票中的科学家》系列影片之张钰哲",
-          "words": [
-            "张钰哲",
-            "望远镜",
-            "观察",
-            "星星",
-            "发现",
-            "研究"
-          ],
-          "frame": "「张钰哲」是一位＿＿，他做过＿＿，最让我佩服的是＿＿。"
-        },
-        {
-          "title": "【家国君子】坐地巡天寻星人——张钰哲",
-          "url": "https://www.bilibili.com/video/BV1dv411F7MT",
-          "dur": 297,
-          "site": "B站",
-          "brief": "科学家故事：【家国君子】坐地巡天寻星人——张钰哲",
-          "words": [
-            "张钰哲",
-            "望远镜",
-            "看星星",
-            "记录",
-            "研究",
-            "发现"
-          ],
-          "frame": "「张钰哲」是一位＿＿，他做过＿＿，最让我佩服的是＿＿。"
-        },
-        {
-          "title": "张钰哲｜“中华”小行星发现者【每天分享一位历史能人】",
-          "url": "https://www.bilibili.com/video/BV142n36AE6P",
-          "dur": 275,
-          "site": "B站",
-          "brief": "科学家故事：张钰哲｜“中华”小行星发现者【每天分享一位历史能人】",
-          "words": [
-            "张钰哲",
-            "望远镜",
-            "看星星",
-            "发现小行星",
-            "中华小行星"
-          ],
-          "frame": "「张钰哲」是一位＿＿，他做过＿＿，最让我佩服的是＿＿。"
-        },
-        {
-          "title": "a2213张钰哲手抄报",
-          "url": "https://www.bilibili.com/video/BV19FNn6hEy5",
-          "dur": 81,
-          "site": "B站",
-          "brief": "科学家故事：a2213张钰哲手抄报",
-          "words": [
-            "张钰哲",
-            "手抄报",
-            "科学家",
-            "研究",
-            "星星",
-            "发现"
-          ],
-          "frame": "「张钰哲」是一位＿＿，他做过＿＿，最让我佩服的是＿＿。"
-        },
-        {
-          "title": "中国现代天文学重要的奠基人-张钰哲",
-          "url": "https://www.bilibili.com/video/BV1ni421f7is",
-          "dur": 219,
-          "site": "B站",
-          "brief": "科学家故事：中国现代天文学重要的奠基人-张钰哲",
-          "words": [
-            "张钰哲",
-            "望远镜",
-            "看星星",
-            "研究",
-            "发现",
-            "宇宙"
-          ],
-          "frame": "「张钰哲」是一位＿＿，他做过＿＿，最让我佩服的是＿＿。"
-        },
-        {
-          "title": "张钰哲电影首映式",
-          "url": "https://www.bilibili.com/video/BV1yu4m1A7xi",
-          "dur": 92,
-          "site": "B站",
-          "brief": "科学家故事：张钰哲电影首映式",
-          "words": [
-            "张钰哲",
-            "电影",
-            "首映式",
-            "科学家",
-            "上台",
-            "介绍"
-          ],
-          "frame": "张钰哲是一位＿＿，他的一部新电影要举行首映式了，今天他上台来＿＿，向大家介绍这部电影的背景和内容。"
+          "brief": "今日科学家·张弥曼：中国科学家张弥曼获颁“世界杰出女科学家奖” 60多年致力古生物学研究"
         }
       ],
       "airshow": [
         {
-          "title": "美前飞行员对歼35和福建舰满是羡慕，对歼20在珠海航展的超级机动又双标说狗斗没用🤣",
-          "url": "https://www.bilibili.com/video/BV1SbmQzcE5P",
-          "dur": 1159,
+          "title": "运20B首次飞行表演各种高难度机动震撼全场2026珠海航展",
+          "url": "https://www.bilibili.com/video/BV1uMCNzsEDL",
+          "dur": 325,
           "site": "B站",
-          "brief": "珠海航展：美前飞行员对歼35和福建舰满是羡慕，对歼20在珠海航展的超级机动又双标说狗斗没用🤣"
-        },
-        {
-          "title": "珠海航展混合动力无人战车依旧抢眼，如何看懂国家新能源战略底牌",
-          "url": "https://www.bilibili.com/video/BV15QC1z7Er2",
-          "dur": 262,
-          "site": "B站",
-          "brief": "珠海航展：珠海航展混合动力无人战车依旧抢眼，如何看懂国家新能源战略底牌"
-        },
-        {
-          "title": "【中国航展新闻直播间】中航无人机“翼龙”民用系列负责人陈蓓：交付应急整套体系化解决方案",
-          "url": "https://www.bilibili.com/video/BV1YSm1zpEc2",
-          "dur": 1068,
-          "site": "B站",
-          "brief": "珠海航展：【中国航展新闻直播间】中航无人机“翼龙”民用系列负责人陈蓓：交付应急整套体系化解决方案"
-        },
-        {
-          "title": "寡妇制造者、飞行的棺材、载人的导弹：F-104 星战士 航展表演",
-          "url": "https://www.bilibili.com/video/BV1UGmRzzEeb",
-          "dur": 1765,
-          "site": "B站",
-          "brief": "珠海航展：寡妇制造者、飞行的棺材、载人的导弹：F-104 星战士 航展表演"
-        },
-        {
-          "title": "歼35A展示短距起飞，不到400米就飞起来了，与F-22相当",
-          "url": "https://www.bilibili.com/video/BV15zmXzVEqL",
-          "dur": 254,
-          "site": "B站",
-          "brief": "珠海航展：歼35A展示短距起飞，不到400米就飞起来了，与F-22相当"
-        },
-        {
-          "title": "印巴空战S400为何不打歼10？当时歼10明显超出S400攻击范围 印度飞行员还没开始警惕就死了 (珠海航展专题12/14）",
-          "url": "https://www.bilibili.com/video/BV1ixmUziEom",
-          "dur": 624,
-          "site": "B站",
-          "brief": "珠海航展：印巴空战S400为何不打歼10？当时歼10明显超出S400攻击范围 印度飞行员还没开始警惕就死了 (珠海航展专题12/14）"
-        },
-        {
-          "title": "外网讨论，珠海航展中国空军战机",
-          "url": "https://www.bilibili.com/video/BV13HUGz4ET9",
-          "dur": 195,
-          "site": "B站",
-          "brief": "珠海航展：外网讨论，珠海航展中国空军战机"
-        },
-        {
-          "title": "运20胖妞珠海航展飞行表演。",
-          "url": "https://www.bilibili.com/video/BV18PmDzbEK1",
-          "dur": 161,
-          "site": "B站",
-          "brief": "珠海航展：运20胖妞珠海航展飞行表演。"
-        },
-        {
-          "title": "阿联酋2架加油机，还有骑士飞行表演队离场放烟“告别”",
-          "url": "https://www.bilibili.com/video/BV174mDzCE65",
-          "dur": 401,
-          "site": "B站",
-          "brief": "珠海航展：阿联酋2架加油机，还有骑士飞行表演队离场放烟“告别”"
-        },
-        {
-          "title": "今日长缨在手，何时缚住苍龙，2026珠海航展飞行表演集锦",
-          "url": "https://www.bilibili.com/video/BV1zDm9z9Ea4",
-          "dur": 117,
-          "site": "B站",
-          "brief": "珠海航展：今日长缨在手，何时缚住苍龙，2026珠海航展飞行表演集锦"
-        },
-        {
-          "title": "【12月13日】珠海航展八一飞行表演队精彩实录【个人剪辑】",
-          "url": "https://www.bilibili.com/video/BV1qXmQzyEEX",
-          "dur": 270,
-          "site": "B站",
-          "brief": "珠海航展：【12月13日】珠海航展八一飞行表演队精彩实录【个人剪辑】"
-        },
-        {
-          "title": "2026珠海航展12月13日 八一飞行表演队",
-          "url": "https://www.bilibili.com/video/BV1edmQzkEBC",
-          "dur": 243,
-          "site": "B站",
-          "brief": "珠海航展：2026珠海航展12月13日 八一飞行表演队"
-        }
-      ],
-      "ai": [
-        {
-          "title": "MOSS-Live 研发团队在做什么？｜当 AI 接入眼镜和机器人",
-          "url": "https://www.bilibili.com/video/BV1QyUPzBEiF",
-          "dur": 92,
-          "site": "B站",
-          "brief": "AI科技：MOSS-Live 研发团队在做什么？｜当 AI 接入眼镜和机器人",
-          "words": [
-            "研发",
-            "团队",
-            "眼镜",
-            "机器人",
-            "AI",
-            "接入"
-          ],
-          "frame": "MOSS-Live是一个＿，它是由＿组成的，它们在研究如何让＿和＿＿。"
-        },
-        {
-          "title": "流氓软件也没想到，能在AI时代迎来第二春",
-          "url": "https://www.bilibili.com/video/BV1amCDzsE2a",
-          "dur": 232,
-          "site": "B站",
-          "brief": "AI科技：流氓软件也没想到，能在AI时代迎来第二春",
-          "words": [
-            "流氓软件",
-            "AI科技",
-            "迎来第二春"
-          ],
-          "frame": "「流氓软件」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
-        },
-        {
-          "title": "12.15：太难受了！子龙跌停 华为退潮 物理AI和机器人 谁能成为新主线？",
-          "url": "https://www.bilibili.com/video/BV1VrUPzrEnT",
-          "dur": 195,
-          "site": "B站",
-          "brief": "AI科技：12.15：太难受了！子龙跌停 华为退潮 物理AI和机器人 谁能成为新主线？",
-          "words": [
-            "子龙跌停",
-            "华为退潮",
-            "物理AI",
-            "机器人"
-          ],
-          "frame": "「子龙跌停」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
-        },
-        {
-          "title": "【给你讲Nature】AI智能体已能续开处方，医院真的准备好了吗？",
-          "url": "https://www.bilibili.com/video/BV1yuU3z1ESN",
-          "dur": 442,
-          "site": "B站",
-          "brief": "AI科技：【给你讲Nature】AI智能体已能续开处方，医院真的准备好了吗？",
-          "words": [
-            "AI智能体",
-            "医院",
-            "开处方"
-          ],
-          "frame": "「AI智能体」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
-        },
-        {
-          "title": "这次 AI 真的有点吓到我了",
-          "url": "https://www.bilibili.com/video/BV1qsU3zvE3D",
-          "dur": 94,
-          "site": "B站",
-          "brief": "AI科技：这次 AI 真的有点吓到我了",
-          "words": [
-            "机器人",
-            "眼睛",
-            "看东西",
-            "学习",
-            "知识",
-            "厉害"
-          ],
-          "frame": "「机器人」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
-        }
-      ],
-      "edu_math": [
-        {
-          "title": "认识东南西北｜二年级数学 方向与位置：太阳升起的方向是东、面向太阳辨认东南西北、上北下南左西右东、看地图找方向｜辨认方向 地图方向口诀 小学数学动画",
-          "url": "https://www.bilibili.com/video/BV1Trksz6EFc",
-          "dur": 351,
-          "site": "B站",
-          "brief": "数学：认识东南西北｜二年级数学 方向与位置：太阳升起的方向是东、面向太阳辨认东南西北、上北下南左西右东、看地图找方向｜辨认方向 地图方向口诀 小学数学动画",
-          "words": [
-            "太阳升起",
-            "面向太阳",
-            "东南西北",
-            "上北下南",
-            "左西右东",
-            "地图找方向"
-          ],
-          "frame": "「太阳升起」讲的是＿＿，生活中可以用来＿＿，我学会了＿＿。",
+          "brief": "珠海航展：运20B首次飞行表演各种高难度机动震撼全场2026珠海航展",
           "orient": "h"
         },
         {
-          "title": "担心孩子小学数学跟不上的，看这4部就够了",
-          "url": "https://www.bilibili.com/video/BV1JHCczFEzb",
-          "dur": 73,
+          "title": "2026珠海航展 飞行表演队联合试飞 ①",
+          "url": "https://www.bilibili.com/video/BV1moCTzbEZp",
+          "dur": 158,
           "site": "B站",
-          "brief": "数学：担心孩子小学数学跟不上的，看这4部就够了",
-          "words": [
-            "小华",
-            "妈妈",
-            "担心",
-            "数学",
-            "问题",
-            "解决"
-          ],
-          "frame": "「小华」讲的是＿＿，生活中可以用来＿＿，我学会了＿＿。"
-        }
-      ],
-      "edu_science": [
-        {
-          "title": "为什么下雨之后，泥土会散发出一种特别好闻的味道？-doro给你讲",
-          "url": "https://www.bilibili.com/video/BV1rTy2zFENM",
-          "dur": 104,
-          "site": "B站",
-          "brief": "自然科学：为什么下雨之后，泥土会散发出一种特别好闻的味道？-doro给你讲",
-          "words": [
-            "小蚂蚁",
-            "洞穴里",
-            "搬土块",
-            "雨后",
-            "泥土香"
-          ],
-          "frame": "「小蚂蚁」是怎么来的？因为＿＿，所以＿＿，真有趣。"
+          "brief": "珠海航展：2026珠海航展 飞行表演队联合试飞 ①"
         },
         {
-          "title": "儿童启蒙《为什么秋天下雨之后会突然变冷？》明明之前还暖暖的，下雨过后温度怎么一下子就降下来啦~",
-          "url": "https://www.bilibili.com/video/BV1S6xh6iEuF",
-          "dur": 68,
+          "title": "305E亮相中国珠海航展，俄罗斯实战验证的直升机远程制导导弹，14.5公里外狙杀目标",
+          "url": "https://www.bilibili.com/video/BV1wrkrzyEuv",
+          "dur": 572,
           "site": "B站",
-          "brief": "自然科学：儿童启蒙《为什么秋天下雨之后会突然变冷？》明明之前还暖暖的，下雨过后温度怎么一下子就降下来啦~",
-          "words": [
-            "小云朵",
-            "飘下来",
-            "水滴",
-            "空气",
-            "变冷"
-          ],
-          "frame": "「小云朵」是怎么来的？因为＿＿，所以＿＿，真有趣。"
-        }
-      ],
-      "edu_english": [
-        {
-          "title": "磨耳朵短片·19秒",
-          "url": "https://m.iqiyi.com/v_26gmlbzj7oo.html",
-          "dur": 19,
-          "site": "爱奇艺",
-          "brief": "英语绘本磨耳朵：磨耳朵短片·19秒",
-          "words": [
-            "小熊",
-            "耳朵",
-            "音乐盒",
-            "转动",
-            "唱歌",
-            "跳舞"
-          ],
-          "frame": "今天学了「小熊」，它的意思是＿＿，我会用它说＿＿。",
-          "tvid": "7945151912668100",
-          "orient": "h"
+          "brief": "珠海航展：305E亮相中国珠海航展，俄罗斯实战验证的直升机远程制导导弹，14.5公里外狙杀目标"
         },
         {
-          "title": "磨耳朵短片·16秒",
-          "url": "https://m.iqiyi.com/v_27xxllzii4o.html",
-          "dur": 16,
-          "site": "爱奇艺",
-          "brief": "英语绘本磨耳朵：磨耳朵短片·16秒",
-          "words": [
-            "小熊",
-            "耳朵",
-            "绘本",
-            "听故事",
-            "快乐",
-            "学习"
-          ],
-          "frame": "今天学了「小熊」，它的意思是＿＿，我会用它说＿＿。",
-          "tvid": "8071894116619300",
-          "orient": "h"
+          "title": "歼-20A首次国际航展飞行表演！",
+          "url": "https://www.bilibili.com/video/BV14NkSz3EKY",
+          "dur": 31,
+          "site": "B站",
+          "brief": "珠海航展：歼-20A首次国际航展飞行表演！"
+        },
+        {
+          "title": "全部就位珠海航展介绍，陆海空新装备首秀首展多。军种兵器飞机、直升机、歼击机。看亮点有。明天7日开幕，第十六届航展。中国国际航空博览会科技。2026年12月5日。",
+          "url": "https://www.bilibili.com/video/BV1J1CPzgEy5",
+          "dur": 837,
+          "site": "B站",
+          "brief": "珠海航展：全部就位珠海航展介绍，陆海空新装备首秀首展多。军种兵器飞机、直升机、歼击机。看亮点有。明天7日开幕，第十六届航展。中国国际航空博览会科技。2026年12月5日。"
+        },
+        {
+          "title": "新型无人僚机亮相珠海航展，专给歼20提供空空导弹火力支援",
+          "url": "https://www.bilibili.com/video/BV1y11Cz8EBR",
+          "dur": 512,
+          "site": "B站",
+          "brief": "珠海航展：新型无人僚机亮相珠海航展，专给歼20提供空空导弹火力支援"
+        },
+        {
+          "title": "【配音】中国为歼-10C公开新型远程高超音速导弹",
+          "url": "https://www.bilibili.com/video/BV1RyCTzBEV5",
+          "dur": 271,
+          "site": "B站",
+          "brief": "珠海航展：【配音】中国为歼-10C公开新型远程高超音速导弹"
+        },
+        {
+          "title": "印防务频道：珠海航展上歼10c挂载新型导弹，这种导弹不能卖给巴基斯坦",
+          "url": "https://www.bilibili.com/video/BV1cKkpzdEQw",
+          "dur": 336,
+          "site": "B站",
+          "brief": "珠海航展：印防务频道：珠海航展上歼10c挂载新型导弹，这种导弹不能卖给巴基斯坦"
+        },
+        {
+          "title": "大国重器天地双鲨：歼-35×红旗G919蓝鲨同框首秀",
+          "url": "https://www.bilibili.com/video/BV1wxCTzDE6q",
+          "dur": 47,
+          "site": "B站",
+          "brief": "珠海航展：大国重器天地双鲨：歼-35×红旗G919蓝鲨同框首秀"
+        },
+        {
+          "title": "直-20T中国航展首秀！可以挂载导弹等武器装备",
+          "url": "https://www.bilibili.com/video/BV1WYkzzGEsT",
+          "dur": 21,
+          "site": "B站",
+          "brief": "珠海航展：直-20T中国航展首秀！可以挂载导弹等武器装备"
+        },
+        {
+          "title": "攻击12航展亮明身份，能装一吨级钻地弹，搭配歼20S还能打霹雳17",
+          "url": "https://www.bilibili.com/video/BV1yRkbzjEqD",
+          "dur": 279,
+          "site": "B站",
+          "brief": "珠海航展：攻击12航展亮明身份，能装一吨级钻地弹，搭配歼20S还能打霹雳17"
+        },
+        {
+          "title": "沙特参展商仔细研究中国红旗16 FE等防空导弹以及远程巡飞导弹",
+          "url": "https://www.bilibili.com/video/BV1z6kUztE4i",
+          "dur": 11,
+          "site": "B站",
+          "brief": "珠海航展：沙特参展商仔细研究中国红旗16 FE等防空导弹以及远程巡飞导弹"
         }
       ],
       "cctv_live": [
@@ -779,6 +479,877 @@
             "农民朋友"
           ],
           "frame": "「电视直播」是＿＿，它能＿＿，我觉得＿＿。"
+        }
+      ],
+      "ai": [
+        {
+          "title": "NBC：中国公布人形机器人士兵！评论区：我打赌这里面全是英伟达芯片！",
+          "url": "https://www.bilibili.com/video/BV1NYCVzgEXB",
+          "dur": 292,
+          "site": "B站",
+          "brief": "AI科技：NBC：中国公布人形机器人士兵！评论区：我打赌这里面全是英伟达芯片！"
+        },
+        {
+          "title": "盘点一周AI大事(12月6日)｜年度最强大模型曝光",
+          "url": "https://www.bilibili.com/video/BV1SBCgzuEJD",
+          "dur": 221,
+          "site": "B站",
+          "brief": "AI科技：盘点一周AI大事(12月6日)｜年度最强大模型曝光"
+        },
+        {
+          "title": "商务部和海关总署对人形机器人、四足机器人等实施出口管制，相关物项应具备军民两用属性，列入管制清单。(红乡12/2）",
+          "url": "https://www.bilibili.com/video/BV1ykCMzZE9x",
+          "dur": 548,
+          "site": "B站",
+          "brief": "AI科技：商务部和海关总署对人形机器人、四足机器人等实施出口管制，相关物项应具备军民两用属性，列入管制清单。(红乡12/2）"
+        },
+        {
+          "title": "叫一声机器人，帮你做任何事：四足机器狗与人形机器人的真实互动",
+          "url": "https://www.bilibili.com/video/BV1aq1izXEAr",
+          "dur": 297,
+          "site": "B站",
+          "brief": "AI科技：叫一声机器人，帮你做任何事：四足机器狗与人形机器人的真实互动"
+        },
+        {
+          "title": "【配音】泰媒报道珠海航展：都在关注军事机器人啊",
+          "url": "https://www.bilibili.com/video/BV1UKC5z2EdG",
+          "dur": 253,
+          "site": "B站",
+          "brief": "AI科技：【配音】泰媒报道珠海航展：都在关注军事机器人啊"
+        }
+      ],
+      "edu_math": [
+        {
+          "title": "小学数学一年级上第七单元认识钟表",
+          "url": "https://www.bilibili.com/video/BV1vyHMehE2o",
+          "dur": 202,
+          "site": "B站",
+          "brief": "数学：小学数学一年级上第七单元认识钟表"
+        },
+        {
+          "title": "小学数学教师资格证面试 时间三部曲《认识钟表》人教版一年级上册",
+          "url": "https://www.bilibili.com/video/BV1eE411w7Hx",
+          "dur": 479,
+          "site": "B站",
+          "brief": "数学：小学数学教师资格证面试 时间三部曲《认识钟表》人教版一年级上册"
+        }
+      ],
+      "edu_science": [
+        {
+          "title": "植物小百科，让孩子热爱大自然，种子是怎样来的，启蒙动画片，孩子都爱看！",
+          "url": "https://www.bilibili.com/video/BV1fr4y1s73R",
+          "dur": 204,
+          "site": "B站",
+          "brief": "自然科学：植物小百科，让孩子热爱大自然，种子是怎样来的，启蒙动画片，孩子都爱看！"
+        },
+        {
+          "title": "少儿百科《为什么会有一年四季？》",
+          "url": "https://www.bilibili.com/video/BV1bfF5zuEJp",
+          "dur": 68,
+          "site": "B站",
+          "brief": "自然科学：少儿百科《为什么会有一年四季？》"
+        }
+      ],
+      "edu_english": [
+        {
+          "title": "英语启蒙：读绘本学Tiger，深度记单词。超可爱宝宝学的英语绘本！读绘本，学英语动物单词Tiger老虎",
+          "url": "https://www.bilibili.com/video/BV13wnbzTEa1",
+          "dur": 78,
+          "site": "B站",
+          "brief": "动物英语对白：英语启蒙：读绘本学Tiger，深度记单词。超可爱宝宝学的英语绘本！读绘本，学英语动物单词Tiger老虎"
+        },
+        {
+          "title": "读绘本学科普，学英语单词Elephant，动物单词亲子英语启蒙Animals",
+          "url": "https://www.bilibili.com/video/BV1RMhdzVEVQ",
+          "dur": 45,
+          "site": "B站",
+          "brief": "动物英语对白：读绘本学科普，学英语单词Elephant，动物单词亲子英语启蒙Animals"
+        }
+      ],
+      "mech": [
+        {
+          "title": "避震器的正负压基本原理 避震渗漏油的锅能不能给正压避震扣上？",
+          "url": "https://www.bilibili.com/video/BV19u4y1J7xu",
+          "dur": 557,
+          "site": "B站",
+          "brief": "机械原理：避震器的正负压基本原理 避震渗漏油的锅能不能给正压避震扣上？"
+        },
+        {
+          "title": "钢笔尖一压就张开，这到底是什么原理？",
+          "url": "https://www.bilibili.com/video/BV1iRtA6gEK9",
+          "dur": 63,
+          "site": "B站",
+          "brief": "机械原理：钢笔尖一压就张开，这到底是什么原理？"
+        },
+        {
+          "title": "【拆】拆解一个神奇品牌的牙刷消毒干燥机 004",
+          "url": "https://www.bilibili.com/video/BV1xL4y1H71G",
+          "dur": 248,
+          "site": "B站",
+          "brief": "机械原理：【拆】拆解一个神奇品牌的牙刷消毒干燥机 004"
+        },
+        {
+          "title": "电风扇是如何控制摇头的，3D动画展示其原理，多年的疑惑被解开了",
+          "url": "https://www.bilibili.com/video/BV1m7411G7nA",
+          "dur": 248,
+          "site": "B站",
+          "brief": "机械原理：电风扇是如何控制摇头的，3D动画展示其原理，多年的疑惑被解开了"
+        },
+        {
+          "title": "[51]3D动画演示“手扶电梯”工作原理和内部结构",
+          "url": "https://www.bilibili.com/video/BV1Tj411E7g2",
+          "dur": 49,
+          "site": "B站",
+          "brief": "机械原理：[51]3D动画演示“手扶电梯”工作原理和内部结构"
+        }
+      ],
+      "zskp": [
+        {
+          "title": "原来“二十四节气”是这么区分！",
+          "url": "https://www.bilibili.com/video/BV1hMWm61Ed6",
+          "dur": 123,
+          "site": "B站",
+          "brief": "智识科普：原来“二十四节气”是这么区分！"
+        },
+        {
+          "title": "从作茧自缚，到前程似锦！",
+          "url": "https://www.bilibili.com/video/BV1fyps6ZEWP",
+          "dur": 43,
+          "site": "B站",
+          "brief": "智识科普：从作茧自缚，到前程似锦！"
+        },
+        {
+          "title": "以卵击石！",
+          "url": "https://www.bilibili.com/video/BV1bgYx6MEbs",
+          "dur": 58,
+          "site": "B站",
+          "brief": "智识科普：以卵击石！"
+        }
+      ],
+      "military": [
+        {
+          "title": "“东风17”无法被拦截的乘波体高超音速导弹",
+          "url": "https://www.bilibili.com/video/BV1nWyoBuEra",
+          "dur": 190,
+          "site": "B站",
+          "brief": "军事科普：“东风17”无法被拦截的乘波体高超音速导弹"
+        },
+        {
+          "title": "史无前例，咱们从太空发射拦截导弹，亚洲的金穹计划，巴基斯坦金矿被劫持人质，50多人死亡，数十人国外工人成为人质，美军F16战机在霍尔木兹海峡坠毁，飞行员弹射",
+          "url": "https://www.bilibili.com/video/BV1WKkezxEju",
+          "dur": 264,
+          "site": "B站",
+          "brief": "军事科普：史无前例，咱们从太空发射拦截导弹，亚洲的金穹计划，巴基斯坦金矿被劫持人质，50多人死亡，数十人国外工人成为人质，美军F16战机在霍尔木兹海峡坠毁，飞行员弹射"
+        },
+        {
+          "title": "航展亮相“CH-9”这款无人机！航程一万多公里：能挂高超音速导弹、能飞到美国本土",
+          "url": "https://www.bilibili.com/video/BV1Y5C3zyEvx",
+          "dur": 41,
+          "site": "B站",
+          "brief": "军事科普：航展亮相“CH-9”这款无人机！航程一万多公里：能挂高超音速导弹、能飞到美国本土"
+        },
+        {
+          "title": "英国防空部队对来袭的德国V-1导弹进行射击",
+          "url": "https://www.bilibili.com/video/BV1qJCMzCEns",
+          "dur": 123,
+          "site": "B站",
+          "brief": "军事科普：英国防空部队对来袭的德国V-1导弹进行射击"
+        },
+        {
+          "title": "过于落后，可以展示的无侦 7 和无侦 8还有几十万一架的小涡喷自杀式无人机，中航大喇叭疯狂营销：“你一枚拦截导弹上百万美金，我只有百分之几，数量就是优势！”",
+          "url": "https://www.bilibili.com/video/BV1zrkUzoEYv",
+          "dur": 173,
+          "site": "B站",
+          "brief": "军事科普：过于落后，可以展示的无侦 7 和无侦 8还有几十万一架的小涡喷自杀式无人机，中航大喇叭疯狂营销：“你一枚拦截导弹上百万美金，我只有百分之几，数量就是优势！”"
+        }
+      ]
+    },
+    "2026-12-17": {
+      "edu_chinese": [
+        {
+          "title": "《画饼充饥》带孩子看懂成语",
+          "url": "https://www.bilibili.com/video/BV1tinj6LEVV",
+          "dur": 101,
+          "site": "B站",
+          "brief": "语文：《画饼充饥》带孩子看懂成语",
+          "words": [
+            "画饼",
+            "充饥",
+            "故事书",
+            "小兔子",
+            "吃不到",
+            "哭鼻子"
+          ],
+          "frame": "这个故事叫「画饼」，它的意思是＿＿，我学会了＿＿。"
+        },
+        {
+          "title": "阿喵与凡凡：成语故事 | 望梅止渴",
+          "url": "https://www.bilibili.com/video/BV1xwnE6jE6s",
+          "dur": 112,
+          "site": "B站",
+          "brief": "语文：阿喵与凡凡：成语故事 | 望梅止渴",
+          "words": [
+            "阿喵凡凡",
+            "梅子树",
+            "口渴了",
+            "跑过去",
+            "吃梅子",
+            "解渴了"
+          ],
+          "frame": "阿喵凡凡口渴了，看到梅子树跑过去吃梅子，＿＿。"
+        }
+      ],
+      "scientist": [
+        {
+          "title": "近代最著名的天文学家-张钰哲先生-中科院老科协-北京老科总-中国科学院大学科协-老科协：弘扬科学家精神",
+          "url": "https://www.bilibili.com/video/BV1UZ421y7W4",
+          "dur": 67,
+          "site": "B站",
+          "brief": "今日科学家·张钰哲：近代最著名的天文学家-张钰哲先生-中科院老科协-北京老科总-中国科学院大学科协-老科协：弘扬科学家精神",
+          "words": [
+            "张钰哲",
+            "望远镜",
+            "观测",
+            "星星",
+            "研究",
+            "科学家"
+          ],
+          "frame": "「张钰哲」是一位＿＿，他做过＿＿，最让我佩服的是＿＿。"
+        },
+        {
+          "title": "《邮票中的科学家》系列影片之张钰哲",
+          "url": "https://www.bilibili.com/video/BV1jF41117F2",
+          "dur": 550,
+          "site": "B站",
+          "brief": "科学家故事：《邮票中的科学家》系列影片之张钰哲",
+          "words": [
+            "张钰哲",
+            "望远镜",
+            "观察",
+            "星星",
+            "发现",
+            "研究"
+          ],
+          "frame": "「张钰哲」是一位＿＿，他做过＿＿，最让我佩服的是＿＿。"
+        },
+        {
+          "title": "【家国君子】坐地巡天寻星人——张钰哲",
+          "url": "https://www.bilibili.com/video/BV1dv411F7MT",
+          "dur": 297,
+          "site": "B站",
+          "brief": "科学家故事：【家国君子】坐地巡天寻星人——张钰哲",
+          "words": [
+            "张钰哲",
+            "望远镜",
+            "看星星",
+            "记录",
+            "研究",
+            "发现"
+          ],
+          "frame": "「张钰哲」是一位＿＿，他做过＿＿，最让我佩服的是＿＿。"
+        },
+        {
+          "title": "张钰哲｜“中华”小行星发现者【每天分享一位历史能人】",
+          "url": "https://www.bilibili.com/video/BV142n36AE6P",
+          "dur": 275,
+          "site": "B站",
+          "brief": "科学家故事：张钰哲｜“中华”小行星发现者【每天分享一位历史能人】",
+          "words": [
+            "张钰哲",
+            "望远镜",
+            "看星星",
+            "发现小行星",
+            "中华小行星"
+          ],
+          "frame": "「张钰哲」是一位＿＿，他做过＿＿，最让我佩服的是＿＿。"
+        },
+        {
+          "title": "a2213张钰哲手抄报",
+          "url": "https://www.bilibili.com/video/BV19FNn6hEy5",
+          "dur": 81,
+          "site": "B站",
+          "brief": "科学家故事：a2213张钰哲手抄报",
+          "words": [
+            "张钰哲",
+            "手抄报",
+            "科学家",
+            "研究",
+            "星星",
+            "发现"
+          ],
+          "frame": "「张钰哲」是一位＿＿，他做过＿＿，最让我佩服的是＿＿。"
+        },
+        {
+          "title": "中国现代天文学重要的奠基人-张钰哲",
+          "url": "https://www.bilibili.com/video/BV1ni421f7is",
+          "dur": 219,
+          "site": "B站",
+          "brief": "科学家故事：中国现代天文学重要的奠基人-张钰哲",
+          "words": [
+            "张钰哲",
+            "望远镜",
+            "看星星",
+            "研究",
+            "发现",
+            "宇宙"
+          ],
+          "frame": "「张钰哲」是一位＿＿，他做过＿＿，最让我佩服的是＿＿。"
+        },
+        {
+          "title": "张钰哲电影首映式",
+          "url": "https://www.bilibili.com/video/BV1yu4m1A7xi",
+          "dur": 92,
+          "site": "B站",
+          "brief": "科学家故事：张钰哲电影首映式",
+          "words": [
+            "张钰哲",
+            "电影",
+            "首映式",
+            "科学家",
+            "上台",
+            "介绍"
+          ],
+          "frame": "张钰哲是一位＿＿，他的一部新电影要举行首映式了，今天他上台来＿＿，向大家介绍这部电影的背景和内容。"
+        }
+      ],
+      "airshow": [
+        {
+          "title": "美前飞行员对歼35和福建舰满是羡慕，对歼20在珠海航展的超级机动又双标说狗斗没用🤣",
+          "url": "https://www.bilibili.com/video/BV1SbmQzcE5P",
+          "dur": 1159,
+          "site": "B站",
+          "brief": "珠海航展：美前飞行员对歼35和福建舰满是羡慕，对歼20在珠海航展的超级机动又双标说狗斗没用🤣"
+        },
+        {
+          "title": "珠海航展混合动力无人战车依旧抢眼，如何看懂国家新能源战略底牌",
+          "url": "https://www.bilibili.com/video/BV15QC1z7Er2",
+          "dur": 262,
+          "site": "B站",
+          "brief": "珠海航展：珠海航展混合动力无人战车依旧抢眼，如何看懂国家新能源战略底牌"
+        },
+        {
+          "title": "【中国航展新闻直播间】中航无人机“翼龙”民用系列负责人陈蓓：交付应急整套体系化解决方案",
+          "url": "https://www.bilibili.com/video/BV1YSm1zpEc2",
+          "dur": 1068,
+          "site": "B站",
+          "brief": "珠海航展：【中国航展新闻直播间】中航无人机“翼龙”民用系列负责人陈蓓：交付应急整套体系化解决方案"
+        },
+        {
+          "title": "寡妇制造者、飞行的棺材、载人的导弹：F-104 星战士 航展表演",
+          "url": "https://www.bilibili.com/video/BV1UGmRzzEeb",
+          "dur": 1765,
+          "site": "B站",
+          "brief": "珠海航展：寡妇制造者、飞行的棺材、载人的导弹：F-104 星战士 航展表演",
+          "orient": "h"
+        },
+        {
+          "title": "歼35A展示短距起飞，不到400米就飞起来了，与F-22相当",
+          "url": "https://www.bilibili.com/video/BV15zmXzVEqL",
+          "dur": 254,
+          "site": "B站",
+          "brief": "珠海航展：歼35A展示短距起飞，不到400米就飞起来了，与F-22相当"
+        },
+        {
+          "title": "印巴空战S400为何不打歼10？当时歼10明显超出S400攻击范围 印度飞行员还没开始警惕就死了 (珠海航展专题12/14）",
+          "url": "https://www.bilibili.com/video/BV1ixmUziEom",
+          "dur": 624,
+          "site": "B站",
+          "brief": "珠海航展：印巴空战S400为何不打歼10？当时歼10明显超出S400攻击范围 印度飞行员还没开始警惕就死了 (珠海航展专题12/14）"
+        },
+        {
+          "title": "外网讨论，珠海航展中国空军战机",
+          "url": "https://www.bilibili.com/video/BV13HUGz4ET9",
+          "dur": 195,
+          "site": "B站",
+          "brief": "珠海航展：外网讨论，珠海航展中国空军战机"
+        },
+        {
+          "title": "运20胖妞珠海航展飞行表演。",
+          "url": "https://www.bilibili.com/video/BV18PmDzbEK1",
+          "dur": 161,
+          "site": "B站",
+          "brief": "珠海航展：运20胖妞珠海航展飞行表演。"
+        },
+        {
+          "title": "阿联酋2架加油机，还有骑士飞行表演队离场放烟“告别”",
+          "url": "https://www.bilibili.com/video/BV174mDzCE65",
+          "dur": 401,
+          "site": "B站",
+          "brief": "珠海航展：阿联酋2架加油机，还有骑士飞行表演队离场放烟“告别”"
+        },
+        {
+          "title": "今日长缨在手，何时缚住苍龙，2026珠海航展飞行表演集锦",
+          "url": "https://www.bilibili.com/video/BV1zDm9z9Ea4",
+          "dur": 117,
+          "site": "B站",
+          "brief": "珠海航展：今日长缨在手，何时缚住苍龙，2026珠海航展飞行表演集锦"
+        },
+        {
+          "title": "【12月13日】珠海航展八一飞行表演队精彩实录【个人剪辑】",
+          "url": "https://www.bilibili.com/video/BV1qXmQzyEEX",
+          "dur": 270,
+          "site": "B站",
+          "brief": "珠海航展：【12月13日】珠海航展八一飞行表演队精彩实录【个人剪辑】"
+        },
+        {
+          "title": "2026珠海航展12月13日 八一飞行表演队",
+          "url": "https://www.bilibili.com/video/BV1edmQzkEBC",
+          "dur": 243,
+          "site": "B站",
+          "brief": "珠海航展：2026珠海航展12月13日 八一飞行表演队"
+        }
+      ],
+      "cctv_live": [
+        {
+          "title": "CCTV-1 综合",
+          "url": "https://tv.cctv.com/live/cctv1/?spm=C28340.PALq7Iyxwdh3.ExidtyEJcS5K.1",
+          "dur": null,
+          "site": "央视",
+          "brief": "CCTV-1 综合：正在直播，点开即看",
+          "words": [
+            "电视直播",
+            "CCTV1",
+            "打开电视",
+            "观看节目",
+            "实时直播"
+          ],
+          "frame": "「电视直播」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "CCTV-2 财经",
+          "url": "https://tv.cctv.com/live/cctv2/",
+          "dur": null,
+          "site": "央视",
+          "brief": "CCTV-2 财经：正在直播，点开即看",
+          "words": [
+            "CCTV2",
+            "财经",
+            "直播",
+            "点开",
+            "正在"
+          ],
+          "frame": "「CCTV2」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "CCTV-3 综艺",
+          "url": "https://tv.cctv.com/live/cctv3/",
+          "dur": null,
+          "site": "央视",
+          "brief": "CCTV-3 综艺：正在直播，点开即看",
+          "words": [
+            "电视直播",
+            "CCTV3",
+            "点开看"
+          ],
+          "frame": "「电视直播」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "CCTV-4 中文国际（亚）",
+          "url": "https://tv.cctv.com/live/cctv4/",
+          "dur": null,
+          "site": "央视",
+          "brief": "CCTV-4 中文国际（亚）：正在直播，点开即看",
+          "words": [
+            "CCTV4",
+            "直播",
+            "点开",
+            "国际",
+            "频道"
+          ],
+          "frame": "CCTV-4 是一个 ＿＿，它可以让人们 ＿＿，点开 ＿＿就可以 ＿＿，它是一个 ＿＿的 ＿＿。"
+        },
+        {
+          "title": "CCTV-4 中文国际（欧）",
+          "url": "https://tv.cctv.com/live/cctveurope/",
+          "dur": null,
+          "site": "央视",
+          "brief": "CCTV-4 中文国际（欧）：正在直播，点开即看",
+          "words": [
+            "CCTV4",
+            "直播",
+            "点开",
+            "即看"
+          ],
+          "frame": "CCTV-4是一种＿＿，它身上有＿＿，最厉害的是＿＿。"
+        },
+        {
+          "title": "CCTV-4 中文国际（美）",
+          "url": "https://tv.cctv.com/live/cctvamerica/",
+          "dur": null,
+          "site": "央视",
+          "brief": "CCTV-4 中文国际（美）：正在直播，点开即看",
+          "words": [
+            "CCTV4",
+            "直播",
+            "点开",
+            "国际",
+            "频道"
+          ],
+          "frame": "CCTV-4 是一个 ＿＿，它身上有 ＿＿，最厉害的是 ＿＿就可以看国际频道。"
+        },
+        {
+          "title": "CCTV-5 体育",
+          "url": "https://tv.cctv.com/live/cctv5/",
+          "dur": null,
+          "site": "央视",
+          "brief": "CCTV-5 体育：正在直播，点开即看",
+          "words": [
+            "CCTV5",
+            "直播",
+            "点开"
+          ],
+          "frame": "CCTV-5是一种＿＿，它身上有＿＿，最厉害的是＿＿。"
+        },
+        {
+          "title": "CCTV-5+ 体育赛事",
+          "url": "https://tv.cctv.com/live/cctv5plus/",
+          "dur": null,
+          "site": "央视",
+          "brief": "CCTV-5+ 体育赛事：正在直播，点开即看",
+          "words": [
+            "CCTV5+",
+            "直播",
+            "点开"
+          ],
+          "frame": "CCTV-5+是一种＿＿，它身上有＿＿，最厉害的是＿＿。"
+        },
+        {
+          "title": "CCTV-6 电影",
+          "url": "https://tv.cctv.com/live/cctv6/",
+          "dur": null,
+          "site": "央视",
+          "brief": "CCTV-6 电影：正在直播，点开即看",
+          "words": [
+            "电影频道",
+            "直播中",
+            "点开看"
+          ],
+          "frame": "「电影频道」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "CCTV-7 国防军事",
+          "url": "https://tv.cctv.com/live/cctv7/",
+          "dur": null,
+          "site": "央视",
+          "brief": "CCTV-7 国防军事：正在直播，点开即看",
+          "words": [
+            "电视直播",
+            "国防军事",
+            "点开看"
+          ],
+          "frame": "「电视直播」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "CCTV-8 电视剧",
+          "url": "https://tv.cctv.com/live/cctv8/",
+          "dur": null,
+          "site": "央视",
+          "brief": "CCTV-8 电视剧：正在直播，点开即看",
+          "words": [
+            "CCTV8",
+            "电视剧",
+            "直播",
+            "点开"
+          ],
+          "frame": "「CCTV8」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "CCTV-9 纪录",
+          "url": "https://tv.cctv.com/live/cctvjilu/",
+          "dur": null,
+          "site": "央视",
+          "brief": "CCTV-9 纪录：正在直播，点开即看",
+          "words": [
+            "CCTV9",
+            "直播",
+            "点开"
+          ],
+          "frame": "「CCTV9」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "CCTV-10 科教",
+          "url": "https://tv.cctv.com/live/cctv10/",
+          "dur": null,
+          "site": "央视",
+          "brief": "CCTV-10 科教：正在直播，点开即看",
+          "words": [
+            "电视直播",
+            "屏幕亮了",
+            "手指一点"
+          ],
+          "frame": "「电视直播」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "CCTV-11 戏曲",
+          "url": "https://tv.cctv.com/live/cctv11/",
+          "dur": null,
+          "site": "央视",
+          "brief": "CCTV-11 戏曲：正在直播，点开即看",
+          "words": [
+            "戏曲频道",
+            "直播戏曲",
+            "点开看"
+          ],
+          "frame": "「戏曲频道」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "CCTV-12 社会与法",
+          "url": "https://tv.cctv.com/live/cctv12/",
+          "dur": null,
+          "site": "央视",
+          "brief": "CCTV-12 社会与法：正在直播，点开即看",
+          "words": [
+            "电视直播",
+            "CCTV12",
+            "社会与法",
+            "点开看"
+          ],
+          "frame": "「电视直播」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "CCTV-13 新闻",
+          "url": "https://tv.cctv.com/live/cctv13/",
+          "dur": null,
+          "site": "央视",
+          "brief": "CCTV-13 新闻：正在直播，点开即看",
+          "words": [
+            "新闻直播",
+            "电视打开",
+            "画面出现"
+          ],
+          "frame": "「新闻直播」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "CCTV-14 少儿",
+          "url": "https://tv.cctv.com/live/cctvchild/",
+          "dur": null,
+          "site": "央视",
+          "brief": "CCTV-14 少儿：正在直播，点开即看",
+          "words": [
+            "电视直播",
+            "CCTV14",
+            "少儿频道",
+            "点开看"
+          ],
+          "frame": "「电视直播」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "CCTV-15 音乐",
+          "url": "https://tv.cctv.com/live/cctv15/",
+          "dur": null,
+          "site": "央视",
+          "brief": "CCTV-15 音乐：正在直播，点开即看",
+          "words": [
+            "CCTV15",
+            "音乐台",
+            "正在直播",
+            "点开看"
+          ],
+          "frame": "「CCTV15」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "CCTV-16 奥林匹克",
+          "url": "https://tv.cctv.com/live/cctv16/",
+          "dur": null,
+          "site": "央视",
+          "brief": "CCTV-16 奥林匹克：正在直播，点开即看",
+          "words": [
+            "奥林匹克直播",
+            "电视打开",
+            "画面出现"
+          ],
+          "frame": "「奥林匹克直播」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "CCTV-17 农业农村",
+          "url": "https://tv.cctv.com/live/cctv17/",
+          "dur": null,
+          "site": "央视",
+          "brief": "CCTV-17 农业农村：正在直播，点开即看",
+          "words": [
+            "电视直播",
+            "农业知识",
+            "农民朋友"
+          ],
+          "frame": "「电视直播」是＿＿，它能＿＿，我觉得＿＿。"
+        }
+      ],
+      "ai": [
+        {
+          "title": "MOSS-Live 研发团队在做什么？｜当 AI 接入眼镜和机器人",
+          "url": "https://www.bilibili.com/video/BV1QyUPzBEiF",
+          "dur": 92,
+          "site": "B站",
+          "brief": "AI科技：MOSS-Live 研发团队在做什么？｜当 AI 接入眼镜和机器人",
+          "words": [
+            "研发",
+            "团队",
+            "眼镜",
+            "机器人",
+            "AI",
+            "接入"
+          ],
+          "frame": "MOSS-Live是一个＿，它是由＿组成的，它们在研究如何让＿和＿＿。"
+        },
+        {
+          "title": "流氓软件也没想到，能在AI时代迎来第二春",
+          "url": "https://www.bilibili.com/video/BV1amCDzsE2a",
+          "dur": 232,
+          "site": "B站",
+          "brief": "AI科技：流氓软件也没想到，能在AI时代迎来第二春",
+          "words": [
+            "流氓软件",
+            "AI科技",
+            "迎来第二春"
+          ],
+          "frame": "「流氓软件」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
+        },
+        {
+          "title": "12.15：太难受了！子龙跌停 华为退潮 物理AI和机器人 谁能成为新主线？",
+          "url": "https://www.bilibili.com/video/BV1VrUPzrEnT",
+          "dur": 195,
+          "site": "B站",
+          "brief": "AI科技：12.15：太难受了！子龙跌停 华为退潮 物理AI和机器人 谁能成为新主线？",
+          "words": [
+            "子龙跌停",
+            "华为退潮",
+            "物理AI",
+            "机器人"
+          ],
+          "frame": "「子龙跌停」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
+        },
+        {
+          "title": "【给你讲Nature】AI智能体已能续开处方，医院真的准备好了吗？",
+          "url": "https://www.bilibili.com/video/BV1yuU3z1ESN",
+          "dur": 442,
+          "site": "B站",
+          "brief": "AI科技：【给你讲Nature】AI智能体已能续开处方，医院真的准备好了吗？",
+          "words": [
+            "AI智能体",
+            "医院",
+            "开处方"
+          ],
+          "frame": "「AI智能体」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
+        },
+        {
+          "title": "这次 AI 真的有点吓到我了",
+          "url": "https://www.bilibili.com/video/BV1qsU3zvE3D",
+          "dur": 94,
+          "site": "B站",
+          "brief": "AI科技：这次 AI 真的有点吓到我了",
+          "words": [
+            "机器人",
+            "眼睛",
+            "看东西",
+            "学习",
+            "知识",
+            "厉害"
+          ],
+          "frame": "「机器人」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
+        }
+      ],
+      "edu_math": [
+        {
+          "title": "认识东南西北｜二年级数学 方向与位置：太阳升起的方向是东、面向太阳辨认东南西北、上北下南左西右东、看地图找方向｜辨认方向 地图方向口诀 小学数学动画",
+          "url": "https://www.bilibili.com/video/BV1Trksz6EFc",
+          "dur": 351,
+          "site": "B站",
+          "brief": "数学：认识东南西北｜二年级数学 方向与位置：太阳升起的方向是东、面向太阳辨认东南西北、上北下南左西右东、看地图找方向｜辨认方向 地图方向口诀 小学数学动画",
+          "words": [
+            "太阳升起",
+            "面向太阳",
+            "东南西北",
+            "上北下南",
+            "左西右东",
+            "地图找方向"
+          ],
+          "frame": "「太阳升起」讲的是＿＿，生活中可以用来＿＿，我学会了＿＿。"
+        },
+        {
+          "title": "担心孩子小学数学跟不上的，看这4部就够了",
+          "url": "https://www.bilibili.com/video/BV1JHCczFEzb",
+          "dur": 73,
+          "site": "B站",
+          "brief": "数学：担心孩子小学数学跟不上的，看这4部就够了",
+          "words": [
+            "小华",
+            "妈妈",
+            "担心",
+            "数学",
+            "问题",
+            "解决"
+          ],
+          "frame": "「小华」讲的是＿＿，生活中可以用来＿＿，我学会了＿＿。"
+        }
+      ],
+      "edu_science": [
+        {
+          "title": "为什么下雨之后，泥土会散发出一种特别好闻的味道？-doro给你讲",
+          "url": "https://www.bilibili.com/video/BV1rTy2zFENM",
+          "dur": 104,
+          "site": "B站",
+          "brief": "自然科学：为什么下雨之后，泥土会散发出一种特别好闻的味道？-doro给你讲",
+          "words": [
+            "小蚂蚁",
+            "洞穴里",
+            "搬土块",
+            "雨后",
+            "泥土香"
+          ],
+          "frame": "「小蚂蚁」是怎么来的？因为＿＿，所以＿＿，真有趣。"
+        },
+        {
+          "title": "儿童启蒙《为什么秋天下雨之后会突然变冷？》明明之前还暖暖的，下雨过后温度怎么一下子就降下来啦~",
+          "url": "https://www.bilibili.com/video/BV1S6xh6iEuF",
+          "dur": 68,
+          "site": "B站",
+          "brief": "自然科学：儿童启蒙《为什么秋天下雨之后会突然变冷？》明明之前还暖暖的，下雨过后温度怎么一下子就降下来啦~",
+          "words": [
+            "小云朵",
+            "飘下来",
+            "水滴",
+            "空气",
+            "变冷"
+          ],
+          "frame": "「小云朵」是怎么来的？因为＿＿，所以＿＿，真有趣。"
+        }
+      ],
+      "edu_english": [
+        {
+          "title": "磨耳朵短片·19秒",
+          "url": "https://m.iqiyi.com/v_26gmlbzj7oo.html",
+          "dur": 19,
+          "site": "爱奇艺",
+          "brief": "英语绘本磨耳朵：磨耳朵短片·19秒",
+          "words": [
+            "小熊",
+            "耳朵",
+            "音乐盒",
+            "转动",
+            "唱歌",
+            "跳舞"
+          ],
+          "frame": "今天学了「小熊」，它的意思是＿＿，我会用它说＿＿。",
+          "tvid": "7945151912668100",
+          "orient": "h"
+        },
+        {
+          "title": "磨耳朵短片·16秒",
+          "url": "https://m.iqiyi.com/v_27xxllzii4o.html",
+          "dur": 16,
+          "site": "爱奇艺",
+          "brief": "英语绘本磨耳朵：磨耳朵短片·16秒",
+          "words": [
+            "小熊",
+            "耳朵",
+            "绘本",
+            "听故事",
+            "快乐",
+            "学习"
+          ],
+          "frame": "今天学了「小熊」，它的意思是＿＿，我会用它说＿＿。",
+          "tvid": "8071894116619300",
+          "orient": "h"
         }
       ],
       "mech": [
@@ -1167,8 +1738,7 @@
             "8个马赫环",
             "飞行表演"
           ],
-          "frame": "「歼35飞机」是＿＿，它能＿＿，我觉得＿＿。",
-          "orient": "h"
+          "frame": "「歼35飞机」是＿＿，它能＿＿，我觉得＿＿。"
         },
         {
           "title": "珠海航展运20B飞行表演全过程（节选）",
@@ -1231,187 +1801,6 @@
             "天空"
           ],
           "frame": "「珠海航展」是＿＿，它能＿＿，我觉得＿＿。"
-        }
-      ],
-      "ai": [
-        {
-          "title": "玩了段时间启元机器人启仔，最大的感受是：真正需要AI的，正是这种人形机器人。目前大部分动作还得靠遥控，但如果能嫁接大模型、拥有“大脑”实现物理AI，那就太牛了。",
-          "url": "https://www.bilibili.com/video/BV1S9UKzgESD",
-          "dur": 177,
-          "site": "B站",
-          "brief": "AI科技：玩了段时间启元机器人启仔，最大的感受是：真正需要AI的，正是这种人形机器人。目前大部分动作还得靠遥控，但如果能嫁接大模型、拥有“大脑”实现物理AI，那就太牛了。",
-          "words": [
-            "启元机器人",
-            "启仔",
-            "遥控",
-            "大模型",
-            "大脑",
-            "物理AI"
-          ],
-          "frame": "「启元机器人」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
-        },
-        {
-          "title": "67科技最新黑科技：灭霸陪人型机器人【AI演绎小剧场】",
-          "url": "https://www.bilibili.com/video/BV1LPUMzpED1",
-          "dur": 35,
-          "site": "B站",
-          "brief": "AI科技：67科技最新黑科技：灭霸陪人型机器人【AI演绎小剧场】",
-          "words": [
-            "灭霸机器人",
-            "人型",
-            "陪伴",
-            "科技",
-            "最新",
-            "黑科技"
-          ],
-          "frame": "「灭霸机器人」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。",
-          "orient": "v"
-        },
-        {
-          "title": "回到老家、好像ai、机器人都不存在，世界还是原来的世界...",
-          "url": "https://www.bilibili.com/video/BV1upUGzdEtd",
-          "dur": 59,
-          "site": "B站",
-          "brief": "AI科技：回到老家、好像ai、机器人都不存在，世界还是原来的世界...",
-          "words": [
-            "机器人",
-            "村里",
-            "种地",
-            "孩子",
-            "玩耍",
-            "生活"
-          ],
-          "frame": "「机器人」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
-        },
-        {
-          "title": "Skydive已进入人形全身智能时代？Has Skydive solved long-horizon whole-body intelligence?",
-          "url": "https://www.bilibili.com/video/BV1mKU3zmEcN",
-          "dur": 373,
-          "site": "B站",
-          "brief": "AI科技：Skydive已进入人形全身智能时代？Has Skydive solved long-horizon whole-body intelligence?",
-          "words": [
-            "AI",
-            "人形",
-            "智能",
-            "时代",
-            "解决"
-          ],
-          "frame": "Skydive是一种AI，它人形全身智能，已进入时代，最厉害的是它解决了＿＿问题。"
-        },
-        {
-          "title": "小学生也能手搓的【 AI 萌宠机器人】",
-          "url": "https://www.bilibili.com/video/BV1XQUMzJE8n",
-          "dur": 59,
-          "site": "B站",
-          "brief": "AI科技：小学生也能手搓的【 AI 萌宠机器人】",
-          "words": [
-            "小学生",
-            "手搓",
-            "AI",
-            "萌宠",
-            "机器人",
-            "科技"
-          ],
-          "frame": "「小学生」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
-        }
-      ],
-      "edu_math": [
-        {
-          "title": "外网Reddit热帖评论：老外来中国教数学，问在中国生活真像美媒说的那么可怕吗？",
-          "url": "https://www.bilibili.com/video/BV1vJUNzyExV",
-          "dur": 278,
-          "site": "B站",
-          "brief": "数学：外网Reddit热帖评论：老外来中国教数学，问在中国生活真像美媒说的那么可怕吗？",
-          "words": [
-            "老外",
-            "教数学",
-            "中国",
-            "生活",
-            "美媒",
-            "可怕"
-          ],
-          "frame": "「老外」讲的是＿＿，生活中可以用来＿＿，我学会了＿＿。"
-        },
-        {
-          "title": "新版人民币正式发行，色调怎么是这样的？",
-          "url": "https://www.bilibili.com/video/BV1f9CQzuEhv",
-          "dur": 212,
-          "site": "B站",
-          "brief": "数学：新版人民币正式发行，色调怎么是这样的？",
-          "words": [
-            "人民币",
-            "发行",
-            "色调",
-            "设计"
-          ],
-          "frame": "新版人民币正式发行，它的色调是由设计师精心＿＿的，因为这样的设计有特别的意义。"
-        }
-      ],
-      "edu_science": [
-        {
-          "title": "放了2000年的种子，怎么还能发芽？",
-          "url": "https://www.bilibili.com/video/BV163UTzZE25",
-          "dur": 181,
-          "site": "B站",
-          "brief": "自然科学：放了2000年的种子，怎么还能发芽？",
-          "words": [
-            "种子发芽",
-            "2000年",
-            "科学家",
-            "研究"
-          ],
-          "frame": "「种子发芽」是怎么来的？因为＿＿，所以＿＿，真有趣。"
-        },
-        {
-          "title": "奇奇狐儿童科普动画 14 | 为什么会喷嚏？",
-          "url": "https://www.bilibili.com/video/BV14CMh6XEVz",
-          "dur": 83,
-          "site": "B站",
-          "brief": "自然科学：奇奇狐儿童科普动画 14 | 为什么会喷嚏？",
-          "words": [
-            "奇奇狐",
-            "鼻子",
-            "痒痒的",
-            "打喷嚏",
-            "空气",
-            "进入"
-          ],
-          "frame": "「奇奇狐」是怎么来的？因为＿＿，所以＿＿，真有趣。"
-        }
-      ],
-      "edu_english": [
-        {
-          "title": "磨耳朵短片·14秒",
-          "url": "https://m.iqiyi.com/v_2b2v0cqngb0.html",
-          "dur": 14,
-          "site": "爱奇艺",
-          "brief": "英语绘本磨耳朵：磨耳朵短片·14秒",
-          "words": [
-            "小猫",
-            "耳朵",
-            "听故事"
-          ],
-          "frame": "小猫的耳朵很特别，它喜欢听＿＿，最厉害的是它能在＿＿里听到故事。",
-          "tvid": "8317356865690400",
-          "orient": "h"
-        },
-        {
-          "title": "磨耳朵短片·31秒",
-          "url": "https://m.iqiyi.com/v_15sig9zghkg.html",
-          "dur": 31,
-          "site": "爱奇艺",
-          "brief": "英语绘本磨耳朵：磨耳朵短片·31秒",
-          "words": [
-            "小猫",
-            "耳朵",
-            "转动",
-            "声音",
-            "发出",
-            "寻找"
-          ],
-          "frame": "今天学了「小猫」，它的意思是＿＿，我会用它说＿＿。",
-          "tvid": "4328988270879900",
-          "orient": "h"
         }
       ],
       "cctv_live": [
@@ -1696,6 +2085,186 @@
             "点开"
           ],
           "frame": "CCTV-17是一种＿＿，它身上有＿＿，最厉害的是＿＿。"
+        }
+      ],
+      "ai": [
+        {
+          "title": "玩了段时间启元机器人启仔，最大的感受是：真正需要AI的，正是这种人形机器人。目前大部分动作还得靠遥控，但如果能嫁接大模型、拥有“大脑”实现物理AI，那就太牛了。",
+          "url": "https://www.bilibili.com/video/BV1S9UKzgESD",
+          "dur": 177,
+          "site": "B站",
+          "brief": "AI科技：玩了段时间启元机器人启仔，最大的感受是：真正需要AI的，正是这种人形机器人。目前大部分动作还得靠遥控，但如果能嫁接大模型、拥有“大脑”实现物理AI，那就太牛了。",
+          "words": [
+            "启元机器人",
+            "启仔",
+            "遥控",
+            "大模型",
+            "大脑",
+            "物理AI"
+          ],
+          "frame": "「启元机器人」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
+        },
+        {
+          "title": "67科技最新黑科技：灭霸陪人型机器人【AI演绎小剧场】",
+          "url": "https://www.bilibili.com/video/BV1LPUMzpED1",
+          "dur": 35,
+          "site": "B站",
+          "brief": "AI科技：67科技最新黑科技：灭霸陪人型机器人【AI演绎小剧场】",
+          "words": [
+            "灭霸机器人",
+            "人型",
+            "陪伴",
+            "科技",
+            "最新",
+            "黑科技"
+          ],
+          "frame": "「灭霸机器人」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
+        },
+        {
+          "title": "回到老家、好像ai、机器人都不存在，世界还是原来的世界...",
+          "url": "https://www.bilibili.com/video/BV1upUGzdEtd",
+          "dur": 59,
+          "site": "B站",
+          "brief": "AI科技：回到老家、好像ai、机器人都不存在，世界还是原来的世界...",
+          "words": [
+            "机器人",
+            "村里",
+            "种地",
+            "孩子",
+            "玩耍",
+            "生活"
+          ],
+          "frame": "「机器人」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
+        },
+        {
+          "title": "Skydive已进入人形全身智能时代？Has Skydive solved long-horizon whole-body intelligence?",
+          "url": "https://www.bilibili.com/video/BV1mKU3zmEcN",
+          "dur": 373,
+          "site": "B站",
+          "brief": "AI科技：Skydive已进入人形全身智能时代？Has Skydive solved long-horizon whole-body intelligence?",
+          "words": [
+            "AI",
+            "人形",
+            "智能",
+            "时代",
+            "解决"
+          ],
+          "frame": "Skydive是一种AI，它人形全身智能，已进入时代，最厉害的是它解决了＿＿问题。"
+        },
+        {
+          "title": "小学生也能手搓的【 AI 萌宠机器人】",
+          "url": "https://www.bilibili.com/video/BV1XQUMzJE8n",
+          "dur": 59,
+          "site": "B站",
+          "brief": "AI科技：小学生也能手搓的【 AI 萌宠机器人】",
+          "words": [
+            "小学生",
+            "手搓",
+            "AI",
+            "萌宠",
+            "机器人",
+            "科技"
+          ],
+          "frame": "「小学生」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
+        }
+      ],
+      "edu_math": [
+        {
+          "title": "外网Reddit热帖评论：老外来中国教数学，问在中国生活真像美媒说的那么可怕吗？",
+          "url": "https://www.bilibili.com/video/BV1vJUNzyExV",
+          "dur": 278,
+          "site": "B站",
+          "brief": "数学：外网Reddit热帖评论：老外来中国教数学，问在中国生活真像美媒说的那么可怕吗？",
+          "words": [
+            "老外",
+            "教数学",
+            "中国",
+            "生活",
+            "美媒",
+            "可怕"
+          ],
+          "frame": "「老外」讲的是＿＿，生活中可以用来＿＿，我学会了＿＿。"
+        },
+        {
+          "title": "新版人民币正式发行，色调怎么是这样的？",
+          "url": "https://www.bilibili.com/video/BV1f9CQzuEhv",
+          "dur": 212,
+          "site": "B站",
+          "brief": "数学：新版人民币正式发行，色调怎么是这样的？",
+          "words": [
+            "人民币",
+            "发行",
+            "色调",
+            "设计"
+          ],
+          "frame": "新版人民币正式发行，它的色调是由设计师精心＿＿的，因为这样的设计有特别的意义。"
+        }
+      ],
+      "edu_science": [
+        {
+          "title": "放了2000年的种子，怎么还能发芽？",
+          "url": "https://www.bilibili.com/video/BV163UTzZE25",
+          "dur": 181,
+          "site": "B站",
+          "brief": "自然科学：放了2000年的种子，怎么还能发芽？",
+          "words": [
+            "种子发芽",
+            "2000年",
+            "科学家",
+            "研究"
+          ],
+          "frame": "「种子发芽」是怎么来的？因为＿＿，所以＿＿，真有趣。"
+        },
+        {
+          "title": "奇奇狐儿童科普动画 14 | 为什么会喷嚏？",
+          "url": "https://www.bilibili.com/video/BV14CMh6XEVz",
+          "dur": 83,
+          "site": "B站",
+          "brief": "自然科学：奇奇狐儿童科普动画 14 | 为什么会喷嚏？",
+          "words": [
+            "奇奇狐",
+            "鼻子",
+            "痒痒的",
+            "打喷嚏",
+            "空气",
+            "进入"
+          ],
+          "frame": "「奇奇狐」是怎么来的？因为＿＿，所以＿＿，真有趣。"
+        }
+      ],
+      "edu_english": [
+        {
+          "title": "磨耳朵短片·14秒",
+          "url": "https://m.iqiyi.com/v_2b2v0cqngb0.html",
+          "dur": 14,
+          "site": "爱奇艺",
+          "brief": "英语绘本磨耳朵：磨耳朵短片·14秒",
+          "words": [
+            "小猫",
+            "耳朵",
+            "听故事"
+          ],
+          "frame": "小猫的耳朵很特别，它喜欢听＿＿，最厉害的是它能在＿＿里听到故事。",
+          "tvid": "8317356865690400",
+          "orient": "h"
+        },
+        {
+          "title": "磨耳朵短片·31秒",
+          "url": "https://m.iqiyi.com/v_15sig9zghkg.html",
+          "dur": 31,
+          "site": "爱奇艺",
+          "brief": "英语绘本磨耳朵：磨耳朵短片·31秒",
+          "words": [
+            "小猫",
+            "耳朵",
+            "转动",
+            "声音",
+            "发出",
+            "寻找"
+          ],
+          "frame": "今天学了「小猫」，它的意思是＿＿，我会用它说＿＿。",
+          "tvid": "4328988270879900",
+          "orient": "h"
         }
       ],
       "mech": [
@@ -2111,8 +2680,7 @@
             "飞行",
             "观众"
           ],
-          "frame": "「航展」是＿＿，它能＿＿，我觉得＿＿。",
-          "orient": "h"
+          "frame": "「航展」是＿＿，它能＿＿，我觉得＿＿。"
         },
         {
           "title": "珠海航展最精彩的单机飞行表演- Su35",
@@ -2143,181 +2711,6 @@
             "天空"
           ],
           "frame": "「AC8飞机」是＿＿，它能＿＿，我觉得＿＿。"
-        }
-      ],
-      "ai": [
-        {
-          "title": "赛力斯机器人即将正式发布！赛力斯手握三张ai品牌：AITO、AIVA、AIROB",
-          "url": "https://www.bilibili.com/video/BV1FxUPzQEAq",
-          "dur": 70,
-          "site": "B站",
-          "brief": "AI科技：赛力斯机器人即将正式发布！赛力斯手握三张ai品牌：AITO、AIVA、AIROB",
-          "words": [
-            "赛力斯机器人",
-            "正式发布",
-            "三张ai品牌",
-            "AITO",
-            "AIVA",
-            "AIROB"
-          ],
-          "frame": "「赛力斯机器人」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
-        },
-        {
-          "title": "赛力斯藏的够深啊？AIROB品牌正式官宣，12月17日联合火山引擎发布机器人",
-          "url": "https://www.bilibili.com/video/BV1rsUPzpEV7",
-          "dur": 66,
-          "site": "B站",
-          "brief": "AI科技：赛力斯藏的够深啊？AIROB品牌正式官宣，12月17日联合火山引擎发布机器人",
-          "words": [
-            "赛力斯",
-            "AIROB",
-            "官宣",
-            "火山引擎",
-            "机器人"
-          ],
-          "frame": "「赛力斯」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
-        },
-        {
-          "title": "彻底结束！！12月15日OpenAI发布Skydive，开口就能实时接管电脑，一个任务从11分钟压到2分钟，比人还快！最新进展终于明确，后续处理结果正式公布",
-          "url": "https://www.bilibili.com/video/BV1taUAzZEs1",
-          "dur": 98,
-          "site": "B站",
-          "brief": "AI科技：彻底结束！！12月15日OpenAI发布Skydive，开口就能实时接管电脑，一个任务从11分钟压到2分钟，比人还快！最新进展终于明确，后续处理结果正式公布",
-          "words": [
-            "OpenAI",
-            "电脑",
-            "任务",
-            "11分钟",
-            "2分钟"
-          ],
-          "frame": "「OpenAI」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。",
-          "orient": "h"
-        },
-        {
-          "title": "物理AI（6）-惯性传感器，敏芯股份vs华依科技",
-          "url": "https://www.bilibili.com/video/BV1xvUAzdEd5",
-          "dur": 313,
-          "site": "B站",
-          "brief": "AI科技：物理AI（6）-惯性传感器，敏芯股份vs华依科技",
-          "words": [
-            "惯性传感器",
-            "敏芯股份",
-            "华依科技",
-            "比较"
-          ],
-          "frame": "「惯性传感器」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
-        },
-        {
-          "title": "物理AI（5）-传感器，安培龙vs芯动联科",
-          "url": "https://www.bilibili.com/video/BV1ryUAzSEsz",
-          "dur": 241,
-          "site": "B站",
-          "brief": "AI科技：物理AI（5）-传感器，安培龙vs芯动联科",
-          "words": [
-            "安培龙",
-            "芯动联科",
-            "传感器",
-            "比较",
-            "科技",
-            "研究"
-          ],
-          "frame": "「安培龙」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
-        }
-      ],
-      "edu_math": [
-        {
-          "title": "一年级数学重点知识：4种排队问题",
-          "url": "https://www.bilibili.com/video/BV1tuCxz5EGY",
-          "dur": 177,
-          "site": "B站",
-          "brief": "数学：一年级数学重点知识：4种排队问题",
-          "words": [
-            "小明",
-            "队伍",
-            "站好",
-            "前面",
-            "后面",
-            "移动"
-          ],
-          "frame": "「小明」讲的是＿＿，生活中可以用来＿＿，我学会了＿＿。"
-        },
-        {
-          "title": "一年级数学思维练习-图形填数",
-          "url": "https://www.bilibili.com/video/BV1WSCyzfEeL",
-          "dur": 191,
-          "site": "B站",
-          "brief": "数学：一年级数学思维练习-图形填数"
-        }
-      ],
-      "edu_science": [
-        {
-          "title": "人为什么会打喷嚏？",
-          "url": "https://www.bilibili.com/video/BV19XC1z1EmS",
-          "dur": 39,
-          "site": "B站",
-          "brief": "自然科学：人为什么会打喷嚏？",
-          "words": [
-            "人打喷嚏",
-            "空气进鼻",
-            "刺激神经",
-            "身体反应"
-          ],
-          "frame": "「人打喷嚏」是怎么来的？因为＿＿，所以＿＿，真有趣。"
-        },
-        {
-          "title": "关于人体的冷知识！",
-          "url": "https://www.bilibili.com/video/BV1JeyPzrE42",
-          "dur": 61,
-          "site": "B站",
-          "brief": "自然科学：关于人体的冷知识！",
-          "words": [
-            "小明",
-            "眼睛",
-            "看世界",
-            "耳朵",
-            "听声音",
-            "鼻子",
-            "闻花香"
-          ],
-          "frame": "「小明」是怎么来的？因为＿＿，所以＿＿，真有趣。"
-        }
-      ],
-      "edu_english": [
-        {
-          "title": "磨耳朵短片·20秒",
-          "url": "https://m.iqiyi.com/v_2429karnvgo.html",
-          "dur": 20,
-          "site": "爱奇艺",
-          "brief": "英语绘本磨耳朵：磨耳朵短片·20秒",
-          "words": [
-            "小猫",
-            "耳朵",
-            "轻轻听",
-            "绘本",
-            "故事",
-            "学习"
-          ],
-          "frame": "今天学了「小猫」，它的意思是＿＿，我会用它说＿＿。",
-          "tvid": "7605033592915300",
-          "orient": "h"
-        },
-        {
-          "title": "磨耳朵短片·13秒",
-          "url": "https://m.iqiyi.com/v_x34jgj9v2g.html",
-          "dur": 13,
-          "site": "爱奇艺",
-          "brief": "英语绘本磨耳朵：磨耳朵短片·13秒",
-          "words": [
-            "小猫",
-            "耳朵",
-            "轻轻听",
-            "英语",
-            "绘本",
-            "学习"
-          ],
-          "frame": "今天学了「小猫」，它的意思是＿＿，我会用它说＿＿。",
-          "tvid": "3242855713148900",
-          "orient": "h"
         }
       ],
       "cctv_live": [
@@ -2604,6 +2997,180 @@
             "点开观看"
           ],
           "frame": "「电视直播」是＿＿，它能＿＿，我觉得＿＿。"
+        }
+      ],
+      "ai": [
+        {
+          "title": "赛力斯机器人即将正式发布！赛力斯手握三张ai品牌：AITO、AIVA、AIROB",
+          "url": "https://www.bilibili.com/video/BV1FxUPzQEAq",
+          "dur": 70,
+          "site": "B站",
+          "brief": "AI科技：赛力斯机器人即将正式发布！赛力斯手握三张ai品牌：AITO、AIVA、AIROB",
+          "words": [
+            "赛力斯机器人",
+            "正式发布",
+            "三张ai品牌",
+            "AITO",
+            "AIVA",
+            "AIROB"
+          ],
+          "frame": "「赛力斯机器人」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
+        },
+        {
+          "title": "赛力斯藏的够深啊？AIROB品牌正式官宣，12月17日联合火山引擎发布机器人",
+          "url": "https://www.bilibili.com/video/BV1rsUPzpEV7",
+          "dur": 66,
+          "site": "B站",
+          "brief": "AI科技：赛力斯藏的够深啊？AIROB品牌正式官宣，12月17日联合火山引擎发布机器人",
+          "words": [
+            "赛力斯",
+            "AIROB",
+            "官宣",
+            "火山引擎",
+            "机器人"
+          ],
+          "frame": "「赛力斯」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
+        },
+        {
+          "title": "彻底结束！！12月15日OpenAI发布Skydive，开口就能实时接管电脑，一个任务从11分钟压到2分钟，比人还快！最新进展终于明确，后续处理结果正式公布",
+          "url": "https://www.bilibili.com/video/BV1taUAzZEs1",
+          "dur": 98,
+          "site": "B站",
+          "brief": "AI科技：彻底结束！！12月15日OpenAI发布Skydive，开口就能实时接管电脑，一个任务从11分钟压到2分钟，比人还快！最新进展终于明确，后续处理结果正式公布",
+          "words": [
+            "OpenAI",
+            "电脑",
+            "任务",
+            "11分钟",
+            "2分钟"
+          ],
+          "frame": "「OpenAI」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
+        },
+        {
+          "title": "物理AI（6）-惯性传感器，敏芯股份vs华依科技",
+          "url": "https://www.bilibili.com/video/BV1xvUAzdEd5",
+          "dur": 313,
+          "site": "B站",
+          "brief": "AI科技：物理AI（6）-惯性传感器，敏芯股份vs华依科技",
+          "words": [
+            "惯性传感器",
+            "敏芯股份",
+            "华依科技",
+            "比较"
+          ],
+          "frame": "「惯性传感器」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
+        },
+        {
+          "title": "物理AI（5）-传感器，安培龙vs芯动联科",
+          "url": "https://www.bilibili.com/video/BV1ryUAzSEsz",
+          "dur": 241,
+          "site": "B站",
+          "brief": "AI科技：物理AI（5）-传感器，安培龙vs芯动联科",
+          "words": [
+            "安培龙",
+            "芯动联科",
+            "传感器",
+            "比较",
+            "科技",
+            "研究"
+          ],
+          "frame": "「安培龙」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
+        }
+      ],
+      "edu_math": [
+        {
+          "title": "一年级数学重点知识：4种排队问题",
+          "url": "https://www.bilibili.com/video/BV1tuCxz5EGY",
+          "dur": 177,
+          "site": "B站",
+          "brief": "数学：一年级数学重点知识：4种排队问题",
+          "words": [
+            "小明",
+            "队伍",
+            "站好",
+            "前面",
+            "后面",
+            "移动"
+          ],
+          "frame": "「小明」讲的是＿＿，生活中可以用来＿＿，我学会了＿＿。"
+        },
+        {
+          "title": "一年级数学思维练习-图形填数",
+          "url": "https://www.bilibili.com/video/BV1WSCyzfEeL",
+          "dur": 191,
+          "site": "B站",
+          "brief": "数学：一年级数学思维练习-图形填数"
+        }
+      ],
+      "edu_science": [
+        {
+          "title": "人为什么会打喷嚏？",
+          "url": "https://www.bilibili.com/video/BV19XC1z1EmS",
+          "dur": 39,
+          "site": "B站",
+          "brief": "自然科学：人为什么会打喷嚏？",
+          "words": [
+            "人打喷嚏",
+            "空气进鼻",
+            "刺激神经",
+            "身体反应"
+          ],
+          "frame": "「人打喷嚏」是怎么来的？因为＿＿，所以＿＿，真有趣。"
+        },
+        {
+          "title": "关于人体的冷知识！",
+          "url": "https://www.bilibili.com/video/BV1JeyPzrE42",
+          "dur": 61,
+          "site": "B站",
+          "brief": "自然科学：关于人体的冷知识！",
+          "words": [
+            "小明",
+            "眼睛",
+            "看世界",
+            "耳朵",
+            "听声音",
+            "鼻子",
+            "闻花香"
+          ],
+          "frame": "「小明」是怎么来的？因为＿＿，所以＿＿，真有趣。"
+        }
+      ],
+      "edu_english": [
+        {
+          "title": "磨耳朵短片·20秒",
+          "url": "https://m.iqiyi.com/v_2429karnvgo.html",
+          "dur": 20,
+          "site": "爱奇艺",
+          "brief": "英语绘本磨耳朵：磨耳朵短片·20秒",
+          "words": [
+            "小猫",
+            "耳朵",
+            "轻轻听",
+            "绘本",
+            "故事",
+            "学习"
+          ],
+          "frame": "今天学了「小猫」，它的意思是＿＿，我会用它说＿＿。",
+          "tvid": "7605033592915300",
+          "orient": "h"
+        },
+        {
+          "title": "磨耳朵短片·13秒",
+          "url": "https://m.iqiyi.com/v_x34jgj9v2g.html",
+          "dur": 13,
+          "site": "爱奇艺",
+          "brief": "英语绘本磨耳朵：磨耳朵短片·13秒",
+          "words": [
+            "小猫",
+            "耳朵",
+            "轻轻听",
+            "英语",
+            "绘本",
+            "学习"
+          ],
+          "frame": "今天学了「小猫」，它的意思是＿＿，我会用它说＿＿。",
+          "tvid": "3242855713148900",
+          "orient": "h"
         }
       ],
       "mech": [
@@ -3138,189 +3705,6 @@
           "brief": "珠海航展：舰载高超声速反舰导弹鹰击-20亮相珠海航展，记者惊叹：这是能让看的吗？2025年九三阅兵首次公开亮相，可打击敌方航母"
         }
       ],
-      "ai": [
-        {
-          "title": "你们的嘴是真严啊！大模型接进聊天折腾到今天，GitHub 上 DS-Bot把支持主机器人向子机器人互相发消息派活、当着你的面分工讨论并接力完成复杂任务全收了进来",
-          "url": "https://www.bilibili.com/video/BV1TPyTzfEe8",
-          "dur": 32,
-          "site": "B站",
-          "brief": "AI科技：你们的嘴是真严啊！大模型接进聊天折腾到今天，GitHub 上 DS-Bot把支持主机器人向子机器人互相发消息派活、当着你的面分工讨论并接力完成复杂任务全收了进来",
-          "words": [
-            "机器人",
-            "互相发消息",
-            "派活",
-            "分工讨论",
-            "接力完成",
-            "复杂任务"
-          ],
-          "frame": "「机器人」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
-        },
-        {
-          "title": "拥抱 AI 时代，把握机器人新机遇",
-          "url": "https://www.bilibili.com/video/BV1xjywzLEfa",
-          "dur": 37,
-          "site": "B站",
-          "brief": "AI科技：拥抱 AI 时代，把握机器人新机遇",
-          "words": [
-            "机器人",
-            "眼睛",
-            "看世界",
-            "动一动",
-            "走一走"
-          ],
-          "frame": "「机器人」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
-        },
-        {
-          "title": "AI巨头掀起收购潮！27年或成机器人放量元年",
-          "url": "https://www.bilibili.com/video/BV1UqyAzSEiu",
-          "dur": 135,
-          "site": "B站",
-          "brief": "AI科技：AI巨头掀起收购潮！27年或成机器人放量元年",
-          "words": [
-            "AI巨头",
-            "收购潮",
-            "机器人",
-            "27年",
-            "放量",
-            "元年"
-          ],
-          "frame": "「AI巨头」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
-        },
-        {
-          "title": "900亿融资VS517亿订单，人形机器人的皇帝新衣",
-          "url": "https://www.bilibili.com/video/BV1atyAzoEAn",
-          "dur": 323,
-          "site": "B站",
-          "brief": "AI科技：900亿融资VS517亿订单，人形机器人的皇帝新衣",
-          "words": [
-            "机器人",
-            "融资",
-            "订单",
-            "科技",
-            "人形",
-            "AI"
-          ],
-          "frame": "「机器人」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
-        },
-        {
-          "title": "外网X推特评论：中国人形机器人已经进了服装厂，现在又走进鞋厂",
-          "url": "https://www.bilibili.com/video/BV1b5yPzsEQi",
-          "dur": 176,
-          "site": "B站",
-          "brief": "AI科技：外网X推特评论：中国人形机器人已经进了服装厂，现在又走进鞋厂",
-          "words": [
-            "机器人",
-            "服装厂",
-            "鞋厂",
-            "工作"
-          ],
-          "frame": "「机器人」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
-        }
-      ],
-      "edu_math": [
-        {
-          "title": "找规律｜一年级数学：什么是规律、先找出一组、一组一组接着排、下一个是什么、颜色形状大小的规律、找出排错的｜找规律填空 图形规律 小学数学动画 儿童数学启蒙",
-          "url": "https://www.bilibili.com/video/BV1oV1rzCEyv",
-          "dur": 270,
-          "site": "B站",
-          "brief": "数学：找规律｜一年级数学：什么是规律、先找出一组、一组一组接着排、下一个是什么、颜色形状大小的规律、找出排错的｜找规律填空 图形规律 小学数学动画 儿童数学启蒙",
-          "words": [
-            "小猫排排站",
-            "卡片颜色多",
-            "大小形状看",
-            "排错要找出"
-          ],
-          "frame": "「小猫排排站」讲的是＿＿，生活中可以用来＿＿，我学会了＿＿。"
-        },
-        {
-          "title": "生活数学一年级第1课《我上学了（认识1）》P3",
-          "url": "https://www.bilibili.com/video/BV1UL1kzwE1B",
-          "dur": 287,
-          "site": "B站",
-          "brief": "数学：生活数学一年级第1课《我上学了（认识1）》P3",
-          "words": [
-            "小明",
-            "书包",
-            "上学",
-            "教室",
-            "书本",
-            "老师"
-          ],
-          "frame": "「小明」讲的是＿＿，生活中可以用来＿＿，我学会了＿＿。"
-        }
-      ],
-      "edu_science": [
-        {
-          "title": "【小米粒】为什么不能开着灯睡觉？人体睡眠科普",
-          "url": "https://www.bilibili.com/video/BV13PKV6zEye",
-          "dur": 71,
-          "site": "B站",
-          "brief": "自然科学：【小米粒】为什么不能开着灯睡觉？人体睡眠科普",
-          "words": [
-            "小米粒",
-            "眼睛",
-            "亮着",
-            "睡觉",
-            "影响",
-            "身体"
-          ],
-          "frame": "「小米粒」是怎么来的？因为＿＿，所以＿＿，真有趣。"
-        },
-        {
-          "title": "儿童科普《为什么指南针总是指向南方》",
-          "url": "https://www.bilibili.com/video/BV119tL6bEBh",
-          "dur": 76,
-          "site": "B站",
-          "brief": "自然科学：儿童科普《为什么指南针总是指向南方》",
-          "words": [
-            "指南针",
-            "磁针",
-            "转动",
-            "地球",
-            "南方",
-            "磁场"
-          ],
-          "frame": "「指南针」是怎么来的？因为＿＿，所以＿＿，真有趣。"
-        }
-      ],
-      "edu_english": [
-        {
-          "title": "磨耳朵短片·15秒",
-          "url": "https://m.iqiyi.com/v_pnylnagtwc.html",
-          "dur": 15,
-          "site": "爱奇艺",
-          "brief": "英语绘本磨耳朵：磨耳朵短片·15秒",
-          "words": [
-            "小鸟",
-            "羽毛",
-            "唱歌",
-            "树枝",
-            "飞来",
-            "飞去"
-          ],
-          "frame": "今天学了「小鸟」，它的意思是＿＿，我会用它说＿＿。",
-          "tvid": "2594705708529200",
-          "orient": "h"
-        },
-        {
-          "title": "磨耳朵短片·34秒",
-          "url": "https://m.iqiyi.com/v_wykbp89nto.html",
-          "dur": 34,
-          "site": "爱奇艺",
-          "brief": "英语绘本磨耳朵：磨耳朵短片·34秒",
-          "words": [
-            "小熊",
-            "耳朵",
-            "听故事",
-            "绘本",
-            "快乐",
-            "学习"
-          ],
-          "frame": "小熊有一对＿＿，它喜欢听＿＿，每次听＿＿都特别快乐，因为它在＿＿。",
-          "tvid": "3255690367073200",
-          "orient": "h"
-        }
-      ],
       "cctv_live": [
         {
           "title": "CCTV-1 综合",
@@ -3603,6 +3987,189 @@
             "点开"
           ],
           "frame": "CCTV-17是一种＿＿，它身上有＿＿，最厉害的是＿＿。"
+        }
+      ],
+      "ai": [
+        {
+          "title": "你们的嘴是真严啊！大模型接进聊天折腾到今天，GitHub 上 DS-Bot把支持主机器人向子机器人互相发消息派活、当着你的面分工讨论并接力完成复杂任务全收了进来",
+          "url": "https://www.bilibili.com/video/BV1TPyTzfEe8",
+          "dur": 32,
+          "site": "B站",
+          "brief": "AI科技：你们的嘴是真严啊！大模型接进聊天折腾到今天，GitHub 上 DS-Bot把支持主机器人向子机器人互相发消息派活、当着你的面分工讨论并接力完成复杂任务全收了进来",
+          "words": [
+            "机器人",
+            "互相发消息",
+            "派活",
+            "分工讨论",
+            "接力完成",
+            "复杂任务"
+          ],
+          "frame": "「机器人」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
+        },
+        {
+          "title": "拥抱 AI 时代，把握机器人新机遇",
+          "url": "https://www.bilibili.com/video/BV1xjywzLEfa",
+          "dur": 37,
+          "site": "B站",
+          "brief": "AI科技：拥抱 AI 时代，把握机器人新机遇",
+          "words": [
+            "机器人",
+            "眼睛",
+            "看世界",
+            "动一动",
+            "走一走"
+          ],
+          "frame": "「机器人」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
+        },
+        {
+          "title": "AI巨头掀起收购潮！27年或成机器人放量元年",
+          "url": "https://www.bilibili.com/video/BV1UqyAzSEiu",
+          "dur": 135,
+          "site": "B站",
+          "brief": "AI科技：AI巨头掀起收购潮！27年或成机器人放量元年",
+          "words": [
+            "AI巨头",
+            "收购潮",
+            "机器人",
+            "27年",
+            "放量",
+            "元年"
+          ],
+          "frame": "「AI巨头」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
+        },
+        {
+          "title": "900亿融资VS517亿订单，人形机器人的皇帝新衣",
+          "url": "https://www.bilibili.com/video/BV1atyAzoEAn",
+          "dur": 323,
+          "site": "B站",
+          "brief": "AI科技：900亿融资VS517亿订单，人形机器人的皇帝新衣",
+          "words": [
+            "机器人",
+            "融资",
+            "订单",
+            "科技",
+            "人形",
+            "AI"
+          ],
+          "frame": "「机器人」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
+        },
+        {
+          "title": "外网X推特评论：中国人形机器人已经进了服装厂，现在又走进鞋厂",
+          "url": "https://www.bilibili.com/video/BV1b5yPzsEQi",
+          "dur": 176,
+          "site": "B站",
+          "brief": "AI科技：外网X推特评论：中国人形机器人已经进了服装厂，现在又走进鞋厂",
+          "words": [
+            "机器人",
+            "服装厂",
+            "鞋厂",
+            "工作"
+          ],
+          "frame": "「机器人」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
+        }
+      ],
+      "edu_math": [
+        {
+          "title": "找规律｜一年级数学：什么是规律、先找出一组、一组一组接着排、下一个是什么、颜色形状大小的规律、找出排错的｜找规律填空 图形规律 小学数学动画 儿童数学启蒙",
+          "url": "https://www.bilibili.com/video/BV1oV1rzCEyv",
+          "dur": 270,
+          "site": "B站",
+          "brief": "数学：找规律｜一年级数学：什么是规律、先找出一组、一组一组接着排、下一个是什么、颜色形状大小的规律、找出排错的｜找规律填空 图形规律 小学数学动画 儿童数学启蒙",
+          "words": [
+            "小猫排排站",
+            "卡片颜色多",
+            "大小形状看",
+            "排错要找出"
+          ],
+          "frame": "「小猫排排站」讲的是＿＿，生活中可以用来＿＿，我学会了＿＿。"
+        },
+        {
+          "title": "生活数学一年级第1课《我上学了（认识1）》P3",
+          "url": "https://www.bilibili.com/video/BV1UL1kzwE1B",
+          "dur": 287,
+          "site": "B站",
+          "brief": "数学：生活数学一年级第1课《我上学了（认识1）》P3",
+          "words": [
+            "小明",
+            "书包",
+            "上学",
+            "教室",
+            "书本",
+            "老师"
+          ],
+          "frame": "「小明」讲的是＿＿，生活中可以用来＿＿，我学会了＿＿。"
+        }
+      ],
+      "edu_science": [
+        {
+          "title": "【小米粒】为什么不能开着灯睡觉？人体睡眠科普",
+          "url": "https://www.bilibili.com/video/BV13PKV6zEye",
+          "dur": 71,
+          "site": "B站",
+          "brief": "自然科学：【小米粒】为什么不能开着灯睡觉？人体睡眠科普",
+          "words": [
+            "小米粒",
+            "眼睛",
+            "亮着",
+            "睡觉",
+            "影响",
+            "身体"
+          ],
+          "frame": "「小米粒」是怎么来的？因为＿＿，所以＿＿，真有趣。"
+        },
+        {
+          "title": "儿童科普《为什么指南针总是指向南方》",
+          "url": "https://www.bilibili.com/video/BV119tL6bEBh",
+          "dur": 76,
+          "site": "B站",
+          "brief": "自然科学：儿童科普《为什么指南针总是指向南方》",
+          "words": [
+            "指南针",
+            "磁针",
+            "转动",
+            "地球",
+            "南方",
+            "磁场"
+          ],
+          "frame": "「指南针」是怎么来的？因为＿＿，所以＿＿，真有趣。"
+        }
+      ],
+      "edu_english": [
+        {
+          "title": "磨耳朵短片·15秒",
+          "url": "https://m.iqiyi.com/v_pnylnagtwc.html",
+          "dur": 15,
+          "site": "爱奇艺",
+          "brief": "英语绘本磨耳朵：磨耳朵短片·15秒",
+          "words": [
+            "小鸟",
+            "羽毛",
+            "唱歌",
+            "树枝",
+            "飞来",
+            "飞去"
+          ],
+          "frame": "今天学了「小鸟」，它的意思是＿＿，我会用它说＿＿。",
+          "tvid": "2594705708529200",
+          "orient": "h"
+        },
+        {
+          "title": "磨耳朵短片·34秒",
+          "url": "https://m.iqiyi.com/v_wykbp89nto.html",
+          "dur": 34,
+          "site": "爱奇艺",
+          "brief": "英语绘本磨耳朵：磨耳朵短片·34秒",
+          "words": [
+            "小熊",
+            "耳朵",
+            "听故事",
+            "绘本",
+            "快乐",
+            "学习"
+          ],
+          "frame": "小熊有一对＿＿，它喜欢听＿＿，每次听＿＿都特别快乐，因为它在＿＿。",
+          "tvid": "3255690367073200",
+          "orient": "h"
         }
       ],
       "mech": [
@@ -4067,188 +4634,6 @@
           "frame": "「勇士骑士队」是＿＿，它能＿＿，我觉得＿＿。"
         }
       ],
-      "ai": [
-        {
-          "title": "中国揭幕全球首款飞行人形机器人！机器实现变形并腾空而起| AI119",
-          "url": "https://www.bilibili.com/video/BV1kXyNz7EQ1",
-          "dur": 146,
-          "site": "B站",
-          "brief": "AI科技：中国揭幕全球首款飞行人形机器人！机器实现变形并腾空而起| AI119",
-          "words": [
-            "机器人",
-            "变形",
-            "腾空",
-            "而起"
-          ],
-          "frame": "「机器人」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
-        },
-        {
-          "title": "数学核战爆发：OpenAI击破沙努尔猜想等十二难题",
-          "url": "https://www.bilibili.com/video/BV1ytyKzWEhW",
-          "dur": 268,
-          "site": "B站",
-          "brief": "AI科技：数学核战爆发：OpenAI击破沙努尔猜想等十二难题",
-          "words": [
-            "OpenAI",
-            "沙努尔猜想",
-            "难题",
-            "击破",
-            "数学",
-            "科技"
-          ],
-          "frame": "「OpenAI」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
-        },
-        {
-          "title": "OpenAI再次杀死比赛，新模型标志着内容生产方式的重大转折",
-          "url": "https://www.bilibili.com/video/BV1BmCfz4ESJ",
-          "dur": 173,
-          "site": "B站",
-          "brief": "AI科技：OpenAI再次杀死比赛，新模型标志着内容生产方式的重大转折",
-          "words": [
-            "OpenAI",
-            "新模型",
-            "内容生产",
-            "方式",
-            "转折",
-            "比赛"
-          ],
-          "frame": "「OpenAI」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
-        },
-        {
-          "title": "别只盯人形机器人，这门生意暴利到吓人",
-          "url": "https://www.bilibili.com/video/BV1Lzywz8EGQ",
-          "dur": 120,
-          "site": "B站",
-          "brief": "AI科技：别只盯人形机器人，这门生意暴利到吓人",
-          "words": [
-            "机器人",
-            "人形",
-            "科技",
-            "赚钱"
-          ],
-          "frame": "「机器人」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
-        },
-        {
-          "title": "推一扇重门就翻车？揭秘人形机器人全身控制",
-          "url": "https://www.bilibili.com/video/BV1NkyAz7ES8",
-          "dur": 165,
-          "site": "B站",
-          "brief": "AI科技：推一扇重门就翻车？揭秘人形机器人全身控制",
-          "words": [
-            "机器人",
-            "全身",
-            "控制",
-            "推门",
-            "翻车",
-            "科技"
-          ],
-          "frame": "「机器人」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
-        }
-      ],
-      "edu_math": [
-        {
-          "title": "认识钟表一看就会",
-          "url": "https://www.bilibili.com/video/BV1ubWv6CEFu",
-          "dur": 175,
-          "site": "B站",
-          "brief": "数学：认识钟表一看就会",
-          "words": [
-            "钟表",
-            "指针",
-            "走动",
-            "秒针",
-            "分针",
-            "时针"
-          ],
-          "frame": "「钟表」讲的是＿＿，生活中可以用来＿＿，我学会了＿＿。"
-        },
-        {
-          "title": "加减混合运算｜一年级数学：有加又有减、从左往右算、一步一步算、看图列算式、顺序不能乱｜加减混合怎么算 运算顺序 10以内加减法 小学数学动画 儿童数学启蒙",
-          "url": "https://www.bilibili.com/video/BV1YY1izxEUb",
-          "dur": 239,
-          "site": "B站",
-          "brief": "数学：加减混合运算｜一年级数学：有加又有减、从左往右算、一步一步算、看图列算式、顺序不能乱｜加减混合怎么算 运算顺序 10以内加减法 小学数学动画 儿童数学启蒙",
-          "words": [
-            "小猫",
-            "尾巴",
-            "变长",
-            "变短",
-            "先加后减",
-            "一步一步"
-          ],
-          "frame": "「小猫」讲的是＿＿，生活中可以用来＿＿，我学会了＿＿。"
-        }
-      ],
-      "edu_science": [
-        {
-          "title": "【Vibe知识大赏】为什么有人一看太阳就想打喷嚏？原来是神经「串线」了！",
-          "url": "https://www.bilibili.com/video/BV1YCCtzfEt7",
-          "dur": 76,
-          "site": "B站",
-          "brief": "自然科学：【Vibe知识大赏】为什么有人一看太阳就想打喷嚏？原来是神经「串线」了！",
-          "words": [
-            "太阳光",
-            "眼睛里",
-            "神经线",
-            "串线了",
-            "打喷嚏",
-            "原来"
-          ],
-          "frame": "「太阳光」是怎么来的？因为＿＿，所以＿＿，真有趣。"
-        },
-        {
-          "title": "肯尼亚人为何播撒黑色小球？看看球内种子如何借着雨水发芽。",
-          "url": "https://www.bilibili.com/video/BV1xRCxzCE8M",
-          "dur": 44,
-          "site": "B站",
-          "brief": "自然科学：肯尼亚人为何播撒黑色小球？看看球内种子如何借着雨水发芽。",
-          "words": [
-            "肯尼亚人",
-            "黑色小球",
-            "种子",
-            "雨水",
-            "发芽"
-          ],
-          "frame": "肯尼亚人播撒了＿＿，里面装着种子，遇到雨水就能＿＿。"
-        }
-      ],
-      "edu_english": [
-        {
-          "title": "磨耳朵短片·57秒",
-          "url": "https://m.iqiyi.com/v_15wcgzqn25g.html",
-          "dur": 57,
-          "site": "爱奇艺",
-          "brief": "英语绘本磨耳朵：磨耳朵短片·57秒",
-          "words": [
-            "小熊",
-            "耳机",
-            "听故事",
-            "英语",
-            "绘本",
-            "学习"
-          ],
-          "frame": "今天学了「小熊」，它的意思是＿＿，我会用它说＿＿。",
-          "tvid": "4340218593171400",
-          "orient": "h"
-        },
-        {
-          "title": "磨耳朵短片·30秒",
-          "url": "https://m.iqiyi.com/v_2faha87xu6w.html",
-          "dur": 30,
-          "site": "爱奇艺",
-          "brief": "英语绘本磨耳朵：磨耳朵短片·30秒",
-          "words": [
-            "小熊",
-            "耳朵",
-            "绘本",
-            "英语",
-            "短片"
-          ],
-          "frame": "小熊喜欢用耳朵听＿＿，它喜欢读＿＿，最厉害的是它喜欢听＿＿的短片。",
-          "tvid": "8738493936048500",
-          "orient": "h"
-        }
-      ],
       "cctv_live": [
         {
           "title": "CCTV-1 综合",
@@ -4533,6 +4918,189 @@
             "点开观看"
           ],
           "frame": "「电视直播」是＿＿，它能＿＿，我觉得＿＿。"
+        }
+      ],
+      "ai": [
+        {
+          "title": "中国揭幕全球首款飞行人形机器人！机器实现变形并腾空而起| AI119",
+          "url": "https://www.bilibili.com/video/BV1kXyNz7EQ1",
+          "dur": 146,
+          "site": "B站",
+          "brief": "AI科技：中国揭幕全球首款飞行人形机器人！机器实现变形并腾空而起| AI119",
+          "words": [
+            "机器人",
+            "变形",
+            "腾空",
+            "而起"
+          ],
+          "frame": "「机器人」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
+        },
+        {
+          "title": "数学核战爆发：OpenAI击破沙努尔猜想等十二难题",
+          "url": "https://www.bilibili.com/video/BV1ytyKzWEhW",
+          "dur": 268,
+          "site": "B站",
+          "brief": "AI科技：数学核战爆发：OpenAI击破沙努尔猜想等十二难题",
+          "words": [
+            "OpenAI",
+            "沙努尔猜想",
+            "难题",
+            "击破",
+            "数学",
+            "科技"
+          ],
+          "frame": "「OpenAI」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
+        },
+        {
+          "title": "OpenAI再次杀死比赛，新模型标志着内容生产方式的重大转折",
+          "url": "https://www.bilibili.com/video/BV1BmCfz4ESJ",
+          "dur": 173,
+          "site": "B站",
+          "brief": "AI科技：OpenAI再次杀死比赛，新模型标志着内容生产方式的重大转折",
+          "words": [
+            "OpenAI",
+            "新模型",
+            "内容生产",
+            "方式",
+            "转折",
+            "比赛"
+          ],
+          "frame": "「OpenAI」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
+        },
+        {
+          "title": "别只盯人形机器人，这门生意暴利到吓人",
+          "url": "https://www.bilibili.com/video/BV1Lzywz8EGQ",
+          "dur": 120,
+          "site": "B站",
+          "brief": "AI科技：别只盯人形机器人，这门生意暴利到吓人",
+          "words": [
+            "机器人",
+            "人形",
+            "科技",
+            "赚钱"
+          ],
+          "frame": "「机器人」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
+        },
+        {
+          "title": "推一扇重门就翻车？揭秘人形机器人全身控制",
+          "url": "https://www.bilibili.com/video/BV1NkyAz7ES8",
+          "dur": 165,
+          "site": "B站",
+          "brief": "AI科技：推一扇重门就翻车？揭秘人形机器人全身控制",
+          "words": [
+            "机器人",
+            "全身",
+            "控制",
+            "推门",
+            "翻车",
+            "科技"
+          ],
+          "frame": "「机器人」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。",
+          "orient": "h"
+        }
+      ],
+      "edu_math": [
+        {
+          "title": "认识钟表一看就会",
+          "url": "https://www.bilibili.com/video/BV1ubWv6CEFu",
+          "dur": 175,
+          "site": "B站",
+          "brief": "数学：认识钟表一看就会",
+          "words": [
+            "钟表",
+            "指针",
+            "走动",
+            "秒针",
+            "分针",
+            "时针"
+          ],
+          "frame": "「钟表」讲的是＿＿，生活中可以用来＿＿，我学会了＿＿。"
+        },
+        {
+          "title": "加减混合运算｜一年级数学：有加又有减、从左往右算、一步一步算、看图列算式、顺序不能乱｜加减混合怎么算 运算顺序 10以内加减法 小学数学动画 儿童数学启蒙",
+          "url": "https://www.bilibili.com/video/BV1YY1izxEUb",
+          "dur": 239,
+          "site": "B站",
+          "brief": "数学：加减混合运算｜一年级数学：有加又有减、从左往右算、一步一步算、看图列算式、顺序不能乱｜加减混合怎么算 运算顺序 10以内加减法 小学数学动画 儿童数学启蒙",
+          "words": [
+            "小猫",
+            "尾巴",
+            "变长",
+            "变短",
+            "先加后减",
+            "一步一步"
+          ],
+          "frame": "「小猫」讲的是＿＿，生活中可以用来＿＿，我学会了＿＿。"
+        }
+      ],
+      "edu_science": [
+        {
+          "title": "【Vibe知识大赏】为什么有人一看太阳就想打喷嚏？原来是神经「串线」了！",
+          "url": "https://www.bilibili.com/video/BV1YCCtzfEt7",
+          "dur": 76,
+          "site": "B站",
+          "brief": "自然科学：【Vibe知识大赏】为什么有人一看太阳就想打喷嚏？原来是神经「串线」了！",
+          "words": [
+            "太阳光",
+            "眼睛里",
+            "神经线",
+            "串线了",
+            "打喷嚏",
+            "原来"
+          ],
+          "frame": "「太阳光」是怎么来的？因为＿＿，所以＿＿，真有趣。"
+        },
+        {
+          "title": "肯尼亚人为何播撒黑色小球？看看球内种子如何借着雨水发芽。",
+          "url": "https://www.bilibili.com/video/BV1xRCxzCE8M",
+          "dur": 44,
+          "site": "B站",
+          "brief": "自然科学：肯尼亚人为何播撒黑色小球？看看球内种子如何借着雨水发芽。",
+          "words": [
+            "肯尼亚人",
+            "黑色小球",
+            "种子",
+            "雨水",
+            "发芽"
+          ],
+          "frame": "肯尼亚人播撒了＿＿，里面装着种子，遇到雨水就能＿＿。"
+        }
+      ],
+      "edu_english": [
+        {
+          "title": "磨耳朵短片·57秒",
+          "url": "https://m.iqiyi.com/v_15wcgzqn25g.html",
+          "dur": 57,
+          "site": "爱奇艺",
+          "brief": "英语绘本磨耳朵：磨耳朵短片·57秒",
+          "words": [
+            "小熊",
+            "耳机",
+            "听故事",
+            "英语",
+            "绘本",
+            "学习"
+          ],
+          "frame": "今天学了「小熊」，它的意思是＿＿，我会用它说＿＿。",
+          "tvid": "4340218593171400",
+          "orient": "h"
+        },
+        {
+          "title": "磨耳朵短片·30秒",
+          "url": "https://m.iqiyi.com/v_2faha87xu6w.html",
+          "dur": 30,
+          "site": "爱奇艺",
+          "brief": "英语绘本磨耳朵：磨耳朵短片·30秒",
+          "words": [
+            "小熊",
+            "耳朵",
+            "绘本",
+            "英语",
+            "短片"
+          ],
+          "frame": "小熊喜欢用耳朵听＿＿，它喜欢读＿＿，最厉害的是它喜欢听＿＿的短片。",
+          "tvid": "8738493936048500",
+          "orient": "h"
         }
       ],
       "mech": [
@@ -4994,169 +5562,6 @@
           "frame": "「飞行表演队」是＿＿，它能＿＿，我觉得＿＿。"
         }
       ],
-      "ai": [
-        {
-          "title": "【与清华一起探秘科学】AI识别人类情感，难在何处？",
-          "url": "https://www.bilibili.com/video/BV15kCtz8EjZ",
-          "dur": 135,
-          "site": "B站",
-          "brief": "AI科技：【与清华一起探秘科学】AI识别人类情感，难在何处？",
-          "words": [
-            "AI",
-            "清华",
-            "科技",
-            "人类",
-            "情感",
-            "识别"
-          ],
-          "frame": "「AI」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
-        },
-        {
-          "title": "马斯克：未来每人都是富翁AI与机器人将重新定义财富",
-          "url": "https://www.bilibili.com/video/BV1LVCszXE15",
-          "dur": 129,
-          "site": "B站",
-          "brief": "AI科技：马斯克：未来每人都是富翁AI与机器人将重新定义财富",
-          "words": [
-            "AI科技",
-            "马斯克",
-            "未来",
-            "每人",
-            "富翁",
-            "机器人"
-          ],
-          "frame": "「AI科技」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
-        },
-        {
-          "title": "xQc看Speed在深圳与美女人形机器人对话 表示看起来有点吓人",
-          "url": "https://www.bilibili.com/video/BV1nsyFzwEiC",
-          "dur": 77,
-          "site": "B站",
-          "brief": "AI科技：xQc看Speed在深圳与美女人形机器人对话 表示看起来有点吓人",
-          "words": [
-            "对话",
-            "深圳",
-            "吓人"
-          ],
-          "frame": "「对话」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
-        },
-        {
-          "title": "GPT 6.3 Astra AI格斗评测，登顶最强大模型？",
-          "url": "https://www.bilibili.com/video/BV1k4ywzBE2z",
-          "dur": 166,
-          "site": "B站",
-          "brief": "AI科技：GPT 6.3 Astra AI格斗评测，登顶最强大模型？",
-          "words": [
-            "GPT6.3",
-            "格斗",
-            "评测",
-            "登顶",
-            "模型"
-          ],
-          "frame": "「GPT6.3」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
-        },
-        {
-          "title": "我买的竹马机器人睡一下怎么了！【AI全面制作人】",
-          "url": "https://www.bilibili.com/video/BV1psyFzwEAX",
-          "dur": 304,
-          "site": "B站",
-          "brief": "AI科技：我买的竹马机器人睡一下怎么了！【AI全面制作人】"
-        }
-      ],
-      "edu_math": [
-        {
-          "title": "一年级数学思维练习-图形求解1",
-          "url": "https://www.bilibili.com/video/BV1WhCFzPE5G",
-          "dur": 181,
-          "site": "B站",
-          "brief": "数学：一年级数学思维练习-图形求解1"
-        },
-        {
-          "title": "乘法的初步认识：几个几、连加改写成乘法、认识乘号｜数学启蒙动画｜二年级数学 | 4K超清",
-          "url": "https://www.bilibili.com/video/BV1D81uzkELY",
-          "dur": 304,
-          "site": "B站",
-          "brief": "数学：乘法的初步认识：几个几、连加改写成乘法、认识乘号｜数学启蒙动画｜二年级数学 | 4K超清",
-          "words": [
-            "小猫",
-            "苹果",
-            "5个",
-            "连加",
-            "乘号"
-          ],
-          "frame": "「小猫」讲的是＿＿，生活中可以用来＿＿，我学会了＿＿。"
-        }
-      ],
-      "edu_science": [
-        {
-          "title": "胆囊的心声 主人你好,我是你的胆囊,如果你在乎过我,能为我点个关注吗？我是你身体里的油脂特工队,是你消化食物的核武器。",
-          "url": "https://www.bilibili.com/video/BV1w2ev6tEeU",
-          "dur": 100,
-          "site": "B站",
-          "brief": "自然科学：胆囊的心声 主人你好,我是你的胆囊,如果你在乎过我,能为我点个关注吗？我是你身体里的油脂特工队,是你消化食物的核武器。",
-          "words": [
-            "胆囊",
-            "主人",
-            "身体",
-            "油脂",
-            "消化",
-            "食物"
-          ],
-          "frame": "「胆囊」是怎么来的？因为＿＿，所以＿＿，真有趣。"
-        },
-        {
-          "title": "第29集：动物为什么会冬眠？",
-          "url": "https://www.bilibili.com/video/BV1Yh6UBoEhH",
-          "dur": 85,
-          "site": "B站",
-          "brief": "自然科学：第29集：动物为什么会冬眠？",
-          "words": [
-            "小动物",
-            "冬天",
-            "睡觉",
-            "身体",
-            "变暖和",
-            "洞穴"
-          ],
-          "frame": "「小动物」是怎么来的？因为＿＿，所以＿＿，真有趣。"
-        }
-      ],
-      "edu_english": [
-        {
-          "title": "磨耳朵短片·9秒",
-          "url": "https://m.iqiyi.com/v_1efnjiokcno.html",
-          "dur": 9,
-          "site": "爱奇艺",
-          "brief": "英语绘本磨耳朵：磨耳朵短片·9秒",
-          "words": [
-            "小猫",
-            "耳朵",
-            "听英语",
-            "绘本"
-          ],
-          "frame": "今天学了「小猫」，它的意思是＿＿，我会用它说＿＿。",
-          "tvid": "5145593104263800",
-          "orient": "h"
-        },
-        {
-          "title": "磨耳朵短片·21秒",
-          "url": "https://m.iqiyi.com/v_23n7suvlez4.html",
-          "dur": 21,
-          "site": "爱奇艺",
-          "brief": "英语绘本磨耳朵：磨耳朵短片·21秒",
-          "words": [
-            "小熊",
-            "耳机",
-            "听故事",
-            "绘本",
-            "开心",
-            "学习"
-          ],
-          "frame": "今天学了「小熊」，它的意思是＿＿，我会用它说＿＿。",
-          "tvid": "7668404694815100",
-          "orient": "h"
-        }
-      ],
       "cctv_live": [
         {
           "title": "CCTV-1 综合",
@@ -5443,6 +5848,169 @@
           "frame": "CCTV-17是一种＿＿，它身上有＿＿，最厉害的是＿＿。"
         }
       ],
+      "ai": [
+        {
+          "title": "【与清华一起探秘科学】AI识别人类情感，难在何处？",
+          "url": "https://www.bilibili.com/video/BV15kCtz8EjZ",
+          "dur": 135,
+          "site": "B站",
+          "brief": "AI科技：【与清华一起探秘科学】AI识别人类情感，难在何处？",
+          "words": [
+            "AI",
+            "清华",
+            "科技",
+            "人类",
+            "情感",
+            "识别"
+          ],
+          "frame": "「AI」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
+        },
+        {
+          "title": "马斯克：未来每人都是富翁AI与机器人将重新定义财富",
+          "url": "https://www.bilibili.com/video/BV1LVCszXE15",
+          "dur": 129,
+          "site": "B站",
+          "brief": "AI科技：马斯克：未来每人都是富翁AI与机器人将重新定义财富",
+          "words": [
+            "AI科技",
+            "马斯克",
+            "未来",
+            "每人",
+            "富翁",
+            "机器人"
+          ],
+          "frame": "「AI科技」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
+        },
+        {
+          "title": "xQc看Speed在深圳与美女人形机器人对话 表示看起来有点吓人",
+          "url": "https://www.bilibili.com/video/BV1nsyFzwEiC",
+          "dur": 77,
+          "site": "B站",
+          "brief": "AI科技：xQc看Speed在深圳与美女人形机器人对话 表示看起来有点吓人",
+          "words": [
+            "对话",
+            "深圳",
+            "吓人"
+          ],
+          "frame": "「对话」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
+        },
+        {
+          "title": "GPT 6.3 Astra AI格斗评测，登顶最强大模型？",
+          "url": "https://www.bilibili.com/video/BV1k4ywzBE2z",
+          "dur": 166,
+          "site": "B站",
+          "brief": "AI科技：GPT 6.3 Astra AI格斗评测，登顶最强大模型？",
+          "words": [
+            "GPT6.3",
+            "格斗",
+            "评测",
+            "登顶",
+            "模型"
+          ],
+          "frame": "「GPT6.3」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
+        },
+        {
+          "title": "我买的竹马机器人睡一下怎么了！【AI全面制作人】",
+          "url": "https://www.bilibili.com/video/BV1psyFzwEAX",
+          "dur": 304,
+          "site": "B站",
+          "brief": "AI科技：我买的竹马机器人睡一下怎么了！【AI全面制作人】"
+        }
+      ],
+      "edu_math": [
+        {
+          "title": "一年级数学思维练习-图形求解1",
+          "url": "https://www.bilibili.com/video/BV1WhCFzPE5G",
+          "dur": 181,
+          "site": "B站",
+          "brief": "数学：一年级数学思维练习-图形求解1"
+        },
+        {
+          "title": "乘法的初步认识：几个几、连加改写成乘法、认识乘号｜数学启蒙动画｜二年级数学 | 4K超清",
+          "url": "https://www.bilibili.com/video/BV1D81uzkELY",
+          "dur": 304,
+          "site": "B站",
+          "brief": "数学：乘法的初步认识：几个几、连加改写成乘法、认识乘号｜数学启蒙动画｜二年级数学 | 4K超清",
+          "words": [
+            "小猫",
+            "苹果",
+            "5个",
+            "连加",
+            "乘号"
+          ],
+          "frame": "「小猫」讲的是＿＿，生活中可以用来＿＿，我学会了＿＿。"
+        }
+      ],
+      "edu_science": [
+        {
+          "title": "胆囊的心声 主人你好,我是你的胆囊,如果你在乎过我,能为我点个关注吗？我是你身体里的油脂特工队,是你消化食物的核武器。",
+          "url": "https://www.bilibili.com/video/BV1w2ev6tEeU",
+          "dur": 100,
+          "site": "B站",
+          "brief": "自然科学：胆囊的心声 主人你好,我是你的胆囊,如果你在乎过我,能为我点个关注吗？我是你身体里的油脂特工队,是你消化食物的核武器。",
+          "words": [
+            "胆囊",
+            "主人",
+            "身体",
+            "油脂",
+            "消化",
+            "食物"
+          ],
+          "frame": "「胆囊」是怎么来的？因为＿＿，所以＿＿，真有趣。"
+        },
+        {
+          "title": "第29集：动物为什么会冬眠？",
+          "url": "https://www.bilibili.com/video/BV1Yh6UBoEhH",
+          "dur": 85,
+          "site": "B站",
+          "brief": "自然科学：第29集：动物为什么会冬眠？",
+          "words": [
+            "小动物",
+            "冬天",
+            "睡觉",
+            "身体",
+            "变暖和",
+            "洞穴"
+          ],
+          "frame": "「小动物」是怎么来的？因为＿＿，所以＿＿，真有趣。"
+        }
+      ],
+      "edu_english": [
+        {
+          "title": "磨耳朵短片·9秒",
+          "url": "https://m.iqiyi.com/v_1efnjiokcno.html",
+          "dur": 9,
+          "site": "爱奇艺",
+          "brief": "英语绘本磨耳朵：磨耳朵短片·9秒",
+          "words": [
+            "小猫",
+            "耳朵",
+            "听英语",
+            "绘本"
+          ],
+          "frame": "今天学了「小猫」，它的意思是＿＿，我会用它说＿＿。",
+          "tvid": "5145593104263800",
+          "orient": "h"
+        },
+        {
+          "title": "磨耳朵短片·21秒",
+          "url": "https://m.iqiyi.com/v_23n7suvlez4.html",
+          "dur": 21,
+          "site": "爱奇艺",
+          "brief": "英语绘本磨耳朵：磨耳朵短片·21秒",
+          "words": [
+            "小熊",
+            "耳机",
+            "听故事",
+            "绘本",
+            "开心",
+            "学习"
+          ],
+          "frame": "今天学了「小熊」，它的意思是＿＿，我会用它说＿＿。",
+          "tvid": "7668404694815100",
+          "orient": "h"
+        }
+      ],
       "mech": [
         {
           "title": "医院几百个时钟为何全部分秒不差？子母钟授时系统原理讲解",
@@ -5518,7 +6086,8 @@
             "机械原理",
             "成像"
           ],
-          "frame": "「AR眼镜」是＿＿，它能＿＿，我觉得＿＿。"
+          "frame": "「AR眼镜」是＿＿，它能＿＿，我觉得＿＿。",
+          "orient": "h"
         }
       ],
       "zskp": [
@@ -5881,190 +6450,6 @@
           "frame": "「红翼前锋」是＿＿，它能＿＿，我觉得＿＿。"
         }
       ],
-      "ai": [
-        {
-          "title": "中国创新为何这么快？西方错过了什么？电动车、机器人与AI：中国产业如何改变竞争？西方用时间省钱，中国拿资本抢时间！中国具身智能崛起与欧洲产业生死的残酷抉择",
-          "url": "https://www.bilibili.com/video/BV13HCsz7EJL",
-          "dur": 925,
-          "site": "B站",
-          "brief": "AI科技：中国创新为何这么快？西方错过了什么？电动车、机器人与AI：中国产业如何改变竞争？西方用时间省钱，中国拿资本抢时间！中国具身智能崛起与欧洲产业生死的残酷抉择",
-          "words": [
-            "AI科技",
-            "电动车",
-            "机器人",
-            "中国产业",
-            "西方",
-            "竞争"
-          ],
-          "frame": "「AI科技」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
-        },
-        {
-          "title": "为什么具身智能AI后电机火了",
-          "url": "https://www.bilibili.com/video/BV1rACLzBEu7",
-          "dur": 138,
-          "site": "B站",
-          "brief": "AI科技：为什么具身智能AI后电机火了",
-          "words": [
-            "AI后电机",
-            "科技产品",
-            "功能强大",
-            "智能控制",
-            "广泛应用",
-            "研发热点"
-          ],
-          "frame": "「AI后电机」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
-        },
-        {
-          "title": "【开盖65】两千块的AI桌面机器人值不值？3D拆开对比EMO和LOOI，百元用ESP32+4颗金属舵机手搓桌面机器狗！",
-          "url": "https://www.bilibili.com/video/BV19jCszSEFi",
-          "dur": 293,
-          "site": "B站",
-          "brief": "AI科技：【开盖65】两千块的AI桌面机器人值不值？3D拆开对比EMO和LOOI，百元用ESP32+4颗金属舵机手搓桌面机器狗！",
-          "words": [
-            "机器人",
-            "开盖",
-            "对比",
-            "EMO",
-            "LOOI",
-            "金属舵机"
-          ],
-          "frame": "「机器人」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
-        },
-        {
-          "title": "我买的机器人睡一下怎么了！【AI全面制作人】",
-          "url": "https://www.bilibili.com/video/BV1SsCsz5EHg",
-          "dur": 128,
-          "site": "B站",
-          "brief": "AI科技：我买的机器人睡一下怎么了！【AI全面制作人】",
-          "words": [
-            "机器人",
-            "睡觉",
-            "我买",
-            "AI科技",
-            "全面制作"
-          ],
-          "frame": "「机器人」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
-        },
-        {
-          "title": "Speed直播与中国模仿机器人互动的切片在外网爆火，已超2000万浏览",
-          "url": "https://www.bilibili.com/video/BV1oGCszpEFm",
-          "dur": 126,
-          "site": "B站",
-          "brief": "AI科技：Speed直播与中国模仿机器人互动的切片在外网爆火，已超2000万浏览",
-          "words": [
-            "模仿机器人",
-            "互动",
-            "切片",
-            "外网",
-            "浏览"
-          ],
-          "frame": "「模仿机器人」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
-        }
-      ],
-      "edu_math": [
-        {
-          "title": "一年级数学思维练习-数字山峰填空",
-          "url": "https://www.bilibili.com/video/BV19ukUzUET1",
-          "dur": 183,
-          "site": "B站",
-          "brief": "数学：一年级数学思维练习-数字山峰填空",
-          "words": [
-            "小山山",
-            "小石头",
-            "填空格",
-            "数字卡",
-            "比一比",
-            "高又高"
-          ],
-          "frame": "「小山山」讲的是＿＿，生活中可以用来＿＿，我学会了＿＿。"
-        },
-        {
-          "title": "【中大班数学启蒙】20以内连续加减法绘本动画：《森林超市的神秘订单》",
-          "url": "https://www.bilibili.com/video/BV14LC8zdEYs",
-          "dur": 93,
-          "site": "B站",
-          "brief": "数学：【中大班数学启蒙】20以内连续加减法绘本动画：《森林超市的神秘订单》",
-          "words": [
-            "小熊",
-            "超市",
-            "订单",
-            "苹果",
-            "香蕉",
-            "计算"
-          ],
-          "frame": "小熊在超市接到一个神秘订单，它要买苹果和香蕉，需要＿＿来计算数量。"
-        }
-      ],
-      "edu_science": [
-        {
-          "title": "儿童科普动画：为什么伤口快好时很痒？",
-          "url": "https://www.bilibili.com/video/BV1vdtq6qEUD",
-          "dur": 93,
-          "site": "B站",
-          "brief": "自然科学：儿童科普动画：为什么伤口快好时很痒？",
-          "words": [
-            "小伤口",
-            "慢慢好",
-            "发痒",
-            "新肉皮",
-            "细胞活动",
-            "慢慢长"
-          ],
-          "frame": "「小伤口」是怎么来的？因为＿＿，所以＿＿，真有趣。"
-        },
-        {
-          "title": "少儿科普动画《超级镜头：大自然发脾气啦！》天空投弹手—冰雹",
-          "url": "https://www.bilibili.com/video/BV1tWYC6HEkC",
-          "dur": 188,
-          "site": "B站",
-          "brief": "自然科学：少儿科普动画《超级镜头：大自然发脾气啦！》天空投弹手—冰雹",
-          "words": [
-            "冰雹落下",
-            "天空投弹手",
-            "大自然发脾气",
-            "镜头捕捉",
-            "镜头里看",
-            "冰雹形成"
-          ],
-          "frame": "「冰雹落下」是怎么来的？因为＿＿，所以＿＿，真有趣。"
-        }
-      ],
-      "edu_english": [
-        {
-          "title": "请大数据把我推给想给娃英语启蒙的朋友们 0基础宝宝英语启蒙 当了妈一定要给娃看的英文动画片",
-          "url": "https://m.iqiyi.com/v_lwooq4scic.html",
-          "dur": 25,
-          "site": "爱奇艺",
-          "brief": "英语绘本磨耳朵：请大数据把我推给想给娃英语启蒙的朋友们 0基础宝宝英语启蒙 当了妈一定要给娃看的英文动画片",
-          "words": [
-            "宝宝",
-            "英语",
-            "动画片",
-            "妈妈",
-            "耳朵"
-          ],
-          "frame": "今天学了「宝宝」，它的意思是＿＿，我会用它说＿＿。",
-          "tvid": "2131856014425400",
-          "orient": "h"
-        },
-        {
-          "title": "磨耳朵短片·18秒",
-          "url": "https://m.iqiyi.com/v_2f53oxrw0ic.html",
-          "dur": 18,
-          "site": "爱奇艺",
-          "brief": "英语绘本磨耳朵：磨耳朵短片·18秒",
-          "words": [
-            "小鸟",
-            "翅膀",
-            "飞到",
-            "天空",
-            "唱歌"
-          ],
-          "frame": "今天学了「小鸟」，它的意思是＿＿，我会用它说＿＿。",
-          "tvid": "8730472277233400",
-          "orient": "h"
-        }
-      ],
       "cctv_live": [
         {
           "title": "CCTV-1 综合",
@@ -6337,6 +6722,191 @@
           "frame": "「电视直播」是＿＿，它能＿＿，我觉得＿＿。"
         }
       ],
+      "ai": [
+        {
+          "title": "中国创新为何这么快？西方错过了什么？电动车、机器人与AI：中国产业如何改变竞争？西方用时间省钱，中国拿资本抢时间！中国具身智能崛起与欧洲产业生死的残酷抉择",
+          "url": "https://www.bilibili.com/video/BV13HCsz7EJL",
+          "dur": 925,
+          "site": "B站",
+          "brief": "AI科技：中国创新为何这么快？西方错过了什么？电动车、机器人与AI：中国产业如何改变竞争？西方用时间省钱，中国拿资本抢时间！中国具身智能崛起与欧洲产业生死的残酷抉择",
+          "words": [
+            "AI科技",
+            "电动车",
+            "机器人",
+            "中国产业",
+            "西方",
+            "竞争"
+          ],
+          "frame": "「AI科技」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
+        },
+        {
+          "title": "为什么具身智能AI后电机火了",
+          "url": "https://www.bilibili.com/video/BV1rACLzBEu7",
+          "dur": 138,
+          "site": "B站",
+          "brief": "AI科技：为什么具身智能AI后电机火了",
+          "words": [
+            "AI后电机",
+            "科技产品",
+            "功能强大",
+            "智能控制",
+            "广泛应用",
+            "研发热点"
+          ],
+          "frame": "「AI后电机」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
+        },
+        {
+          "title": "【开盖65】两千块的AI桌面机器人值不值？3D拆开对比EMO和LOOI，百元用ESP32+4颗金属舵机手搓桌面机器狗！",
+          "url": "https://www.bilibili.com/video/BV19jCszSEFi",
+          "dur": 293,
+          "site": "B站",
+          "brief": "AI科技：【开盖65】两千块的AI桌面机器人值不值？3D拆开对比EMO和LOOI，百元用ESP32+4颗金属舵机手搓桌面机器狗！",
+          "words": [
+            "机器人",
+            "开盖",
+            "对比",
+            "EMO",
+            "LOOI",
+            "金属舵机"
+          ],
+          "frame": "「机器人」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
+        },
+        {
+          "title": "我买的机器人睡一下怎么了！【AI全面制作人】",
+          "url": "https://www.bilibili.com/video/BV1SsCsz5EHg",
+          "dur": 128,
+          "site": "B站",
+          "brief": "AI科技：我买的机器人睡一下怎么了！【AI全面制作人】",
+          "words": [
+            "机器人",
+            "睡觉",
+            "我买",
+            "AI科技",
+            "全面制作"
+          ],
+          "frame": "「机器人」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。",
+          "orient": "h"
+        },
+        {
+          "title": "Speed直播与中国模仿机器人互动的切片在外网爆火，已超2000万浏览",
+          "url": "https://www.bilibili.com/video/BV1oGCszpEFm",
+          "dur": 126,
+          "site": "B站",
+          "brief": "AI科技：Speed直播与中国模仿机器人互动的切片在外网爆火，已超2000万浏览",
+          "words": [
+            "模仿机器人",
+            "互动",
+            "切片",
+            "外网",
+            "浏览"
+          ],
+          "frame": "「模仿机器人」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
+        }
+      ],
+      "edu_math": [
+        {
+          "title": "一年级数学思维练习-数字山峰填空",
+          "url": "https://www.bilibili.com/video/BV19ukUzUET1",
+          "dur": 183,
+          "site": "B站",
+          "brief": "数学：一年级数学思维练习-数字山峰填空",
+          "words": [
+            "小山山",
+            "小石头",
+            "填空格",
+            "数字卡",
+            "比一比",
+            "高又高"
+          ],
+          "frame": "「小山山」讲的是＿＿，生活中可以用来＿＿，我学会了＿＿。"
+        },
+        {
+          "title": "【中大班数学启蒙】20以内连续加减法绘本动画：《森林超市的神秘订单》",
+          "url": "https://www.bilibili.com/video/BV14LC8zdEYs",
+          "dur": 93,
+          "site": "B站",
+          "brief": "数学：【中大班数学启蒙】20以内连续加减法绘本动画：《森林超市的神秘订单》",
+          "words": [
+            "小熊",
+            "超市",
+            "订单",
+            "苹果",
+            "香蕉",
+            "计算"
+          ],
+          "frame": "小熊在超市接到一个神秘订单，它要买苹果和香蕉，需要＿＿来计算数量。"
+        }
+      ],
+      "edu_science": [
+        {
+          "title": "儿童科普动画：为什么伤口快好时很痒？",
+          "url": "https://www.bilibili.com/video/BV1vdtq6qEUD",
+          "dur": 93,
+          "site": "B站",
+          "brief": "自然科学：儿童科普动画：为什么伤口快好时很痒？",
+          "words": [
+            "小伤口",
+            "慢慢好",
+            "发痒",
+            "新肉皮",
+            "细胞活动",
+            "慢慢长"
+          ],
+          "frame": "「小伤口」是怎么来的？因为＿＿，所以＿＿，真有趣。"
+        },
+        {
+          "title": "少儿科普动画《超级镜头：大自然发脾气啦！》天空投弹手—冰雹",
+          "url": "https://www.bilibili.com/video/BV1tWYC6HEkC",
+          "dur": 188,
+          "site": "B站",
+          "brief": "自然科学：少儿科普动画《超级镜头：大自然发脾气啦！》天空投弹手—冰雹",
+          "words": [
+            "冰雹落下",
+            "天空投弹手",
+            "大自然发脾气",
+            "镜头捕捉",
+            "镜头里看",
+            "冰雹形成"
+          ],
+          "frame": "「冰雹落下」是怎么来的？因为＿＿，所以＿＿，真有趣。"
+        }
+      ],
+      "edu_english": [
+        {
+          "title": "请大数据把我推给想给娃英语启蒙的朋友们 0基础宝宝英语启蒙 当了妈一定要给娃看的英文动画片",
+          "url": "https://m.iqiyi.com/v_lwooq4scic.html",
+          "dur": 25,
+          "site": "爱奇艺",
+          "brief": "英语绘本磨耳朵：请大数据把我推给想给娃英语启蒙的朋友们 0基础宝宝英语启蒙 当了妈一定要给娃看的英文动画片",
+          "words": [
+            "宝宝",
+            "英语",
+            "动画片",
+            "妈妈",
+            "耳朵"
+          ],
+          "frame": "今天学了「宝宝」，它的意思是＿＿，我会用它说＿＿。",
+          "tvid": "2131856014425400",
+          "orient": "h"
+        },
+        {
+          "title": "磨耳朵短片·18秒",
+          "url": "https://m.iqiyi.com/v_2f53oxrw0ic.html",
+          "dur": 18,
+          "site": "爱奇艺",
+          "brief": "英语绘本磨耳朵：磨耳朵短片·18秒",
+          "words": [
+            "小鸟",
+            "翅膀",
+            "飞到",
+            "天空",
+            "唱歌"
+          ],
+          "frame": "今天学了「小鸟」，它的意思是＿＿，我会用它说＿＿。",
+          "tvid": "8730472277233400",
+          "orient": "h"
+        }
+      ],
       "mech": [
         {
           "title": "了解拉链的工作原理",
@@ -6431,7 +7001,8 @@
             "相守",
             "白头"
           ],
-          "frame": "「夫妻」是＿＿，它能＿＿，我觉得＿＿。"
+          "frame": "「夫妻」是＿＿，它能＿＿，我觉得＿＿。",
+          "orient": "v"
         },
         {
           "title": "汉服怎么区分？看她换一遍就懂了！",
@@ -6778,168 +7349,6 @@
           "frame": "「试飞员」是＿＿，它能＿＿，我觉得＿＿。"
         }
       ],
-      "ai": [
-        {
-          "title": "中国下一代单兵步枪曝光：AI自动解算瞄准，3天成为神枪手！枪管自动旋转瞄准！未来或无需射击训练，枪支只是与机器人解放军联系的信息控制节点，单兵火力或超过美一个排",
-          "url": "https://www.bilibili.com/video/BV1ycCBzMEgk",
-          "dur": 525,
-          "site": "B站",
-          "brief": "AI科技：中国下一代单兵步枪曝光：AI自动解算瞄准，3天成为神枪手！枪管自动旋转瞄准！未来或无需射击训练，枪支只是与机器人解放军联系的信息控制节点，单兵火力或超过美一个排",
-          "words": [
-            "步枪",
-            "AI瞄准",
-            "枪管旋转",
-            "神枪手",
-            "机器人解放军",
-            "信息控制节点"
-          ],
-          "frame": "「步枪」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
-        },
-        {
-          "title": "挑战！AI 机器人！",
-          "url": "https://www.bilibili.com/video/BV1VHkCzKE1H",
-          "dur": 51,
-          "site": "B站",
-          "brief": "AI科技：挑战！AI 机器人！",
-          "words": [
-            "机器人",
-            "挑战",
-            "科技"
-          ],
-          "frame": "「机器人」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
-        },
-        {
-          "title": "AI服务器产线太卷了？爱普生这四台机器人专治各种不服！",
-          "url": "https://www.bilibili.com/video/BV1MTCvzqEAj",
-          "dur": 344,
-          "site": "B站",
-          "brief": "AI科技：AI服务器产线太卷了？爱普生这四台机器人专治各种不服！",
-          "words": [
-            "爱普生",
-            "机器人",
-            "生产",
-            "AI服务器",
-            "工作",
-            "厉害"
-          ],
-          "frame": "「爱普生」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
-        },
-        {
-          "title": "一个AI机器人的打工vlog",
-          "url": "https://www.bilibili.com/video/BV1WjCqzuErp",
-          "dur": 97,
-          "site": "B站",
-          "brief": "AI科技：一个AI机器人的打工vlog",
-          "words": [
-            "机器人",
-            "工厂",
-            "工作",
-            "机器臂",
-            "搬运",
-            "零件"
-          ],
-          "frame": "「机器人」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
-        },
-        {
-          "title": "对不起爸妈，我决定和机器人结婚了！",
-          "url": "https://www.bilibili.com/video/BV16tCjzgEG3",
-          "dur": 325,
-          "site": "B站",
-          "brief": "AI科技：对不起爸妈，我决定和机器人结婚了！"
-        }
-      ],
-      "edu_math": [
-        {
-          "title": "三角形内角和为何是180度2种方法证明三角形内角和是180度。4年级学三角形内角和是18度，8年级学如何证明。＃知其然，更要知其所以然。＃提升数学思维",
-          "url": "https://www.bilibili.com/video/BV1CwCBzqET9",
-          "dur": 137,
-          "site": "B站",
-          "brief": "数学：三角形内角和为何是180度2种方法证明三角形内角和是180度。4年级学三角形内角和是18度，8年级学如何证明。＃知其然，更要知其所以然。＃提升数学思维",
-          "words": [
-            "三角形",
-            "内角",
-            "180度",
-            "证明",
-            "方法"
-          ],
-          "frame": "「三角形」讲的是＿＿，生活中可以用来＿＿，我学会了＿＿。",
-          "orient": "h"
-        },
-        {
-          "title": "一年级数学思维练习-哪盒子装水果",
-          "url": "https://www.bilibili.com/video/BV1V3kUzEE3Y",
-          "dur": 126,
-          "site": "B站",
-          "brief": "数学：一年级数学思维练习-哪盒子装水果",
-          "words": [
-            "水果盒",
-            "小猫挑",
-            "苹果香蕉",
-            "颜色形状",
-            "装进去"
-          ],
-          "frame": "「水果盒」讲的是＿＿，生活中可以用来＿＿，我学会了＿＿。"
-        }
-      ],
-      "edu_science": [
-        {
-          "title": "为什么手指割破能长好，蛀牙却永远没法自愈？",
-          "url": "https://www.bilibili.com/video/BV1TNJq6PEm6",
-          "dur": 186,
-          "site": "B站",
-          "brief": "自然科学：为什么手指割破能长好，蛀牙却永远没法自愈？",
-          "words": [
-            "手指割破",
-            "长好",
-            "蛀牙",
-            "自愈"
-          ],
-          "frame": "「手指割破」是怎么来的？因为＿＿，所以＿＿，真有趣。"
-        },
-        {
-          "title": "为什么一抬头看太阳就忍不住打喷嚏？",
-          "url": "https://www.bilibili.com/video/BV1h91Hz1ED8",
-          "dur": 105,
-          "site": "B站",
-          "brief": "自然科学：为什么一抬头看太阳就忍不住打喷嚏？"
-        }
-      ],
-      "edu_english": [
-        {
-          "title": "磨耳朵短片·60秒",
-          "url": "https://m.iqiyi.com/v_fbaiy3wysc.html",
-          "dur": 60,
-          "site": "爱奇艺",
-          "brief": "英语绘本磨耳朵：磨耳朵短片·60秒",
-          "words": [
-            "小熊",
-            "耳朵",
-            "绘本",
-            "读故事",
-            "快乐",
-            "学习"
-          ],
-          "frame": "小熊有一对＿＿，它喜欢看＿＿，每天读故事都很快乐，这样它就能＿＿了。",
-          "tvid": "1674621481100400",
-          "orient": "h"
-        },
-        {
-          "title": "磨耳朵短片·16秒",
-          "url": "https://m.iqiyi.com/v_e95gvsa6z4.html",
-          "dur": 16,
-          "site": "爱奇艺",
-          "brief": "英语绘本磨耳朵：磨耳朵短片·16秒",
-          "words": [
-            "小熊",
-            "耳朵",
-            "绘本",
-            "英语"
-          ],
-          "frame": "今天学了「小熊」，它的意思是＿＿，我会用它说＿＿。",
-          "tvid": "1497342828519100",
-          "orient": "h"
-        }
-      ],
       "cctv_live": [
         {
           "title": "CCTV-1 综合",
@@ -7222,6 +7631,167 @@
             "点开"
           ],
           "frame": "CCTV-17是一种＿＿，它身上有＿＿，最厉害的是＿＿。"
+        }
+      ],
+      "ai": [
+        {
+          "title": "中国下一代单兵步枪曝光：AI自动解算瞄准，3天成为神枪手！枪管自动旋转瞄准！未来或无需射击训练，枪支只是与机器人解放军联系的信息控制节点，单兵火力或超过美一个排",
+          "url": "https://www.bilibili.com/video/BV1ycCBzMEgk",
+          "dur": 525,
+          "site": "B站",
+          "brief": "AI科技：中国下一代单兵步枪曝光：AI自动解算瞄准，3天成为神枪手！枪管自动旋转瞄准！未来或无需射击训练，枪支只是与机器人解放军联系的信息控制节点，单兵火力或超过美一个排",
+          "words": [
+            "步枪",
+            "AI瞄准",
+            "枪管旋转",
+            "神枪手",
+            "机器人解放军",
+            "信息控制节点"
+          ],
+          "frame": "「步枪」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
+        },
+        {
+          "title": "挑战！AI 机器人！",
+          "url": "https://www.bilibili.com/video/BV1VHkCzKE1H",
+          "dur": 51,
+          "site": "B站",
+          "brief": "AI科技：挑战！AI 机器人！",
+          "words": [
+            "机器人",
+            "挑战",
+            "科技"
+          ],
+          "frame": "「机器人」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
+        },
+        {
+          "title": "AI服务器产线太卷了？爱普生这四台机器人专治各种不服！",
+          "url": "https://www.bilibili.com/video/BV1MTCvzqEAj",
+          "dur": 344,
+          "site": "B站",
+          "brief": "AI科技：AI服务器产线太卷了？爱普生这四台机器人专治各种不服！",
+          "words": [
+            "爱普生",
+            "机器人",
+            "生产",
+            "AI服务器",
+            "工作",
+            "厉害"
+          ],
+          "frame": "「爱普生」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
+        },
+        {
+          "title": "一个AI机器人的打工vlog",
+          "url": "https://www.bilibili.com/video/BV1WjCqzuErp",
+          "dur": 97,
+          "site": "B站",
+          "brief": "AI科技：一个AI机器人的打工vlog",
+          "words": [
+            "机器人",
+            "工厂",
+            "工作",
+            "机器臂",
+            "搬运",
+            "零件"
+          ],
+          "frame": "「机器人」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
+        },
+        {
+          "title": "对不起爸妈，我决定和机器人结婚了！",
+          "url": "https://www.bilibili.com/video/BV16tCjzgEG3",
+          "dur": 325,
+          "site": "B站",
+          "brief": "AI科技：对不起爸妈，我决定和机器人结婚了！"
+        }
+      ],
+      "edu_math": [
+        {
+          "title": "三角形内角和为何是180度2种方法证明三角形内角和是180度。4年级学三角形内角和是18度，8年级学如何证明。＃知其然，更要知其所以然。＃提升数学思维",
+          "url": "https://www.bilibili.com/video/BV1CwCBzqET9",
+          "dur": 137,
+          "site": "B站",
+          "brief": "数学：三角形内角和为何是180度2种方法证明三角形内角和是180度。4年级学三角形内角和是18度，8年级学如何证明。＃知其然，更要知其所以然。＃提升数学思维",
+          "words": [
+            "三角形",
+            "内角",
+            "180度",
+            "证明",
+            "方法"
+          ],
+          "frame": "「三角形」讲的是＿＿，生活中可以用来＿＿，我学会了＿＿。"
+        },
+        {
+          "title": "一年级数学思维练习-哪盒子装水果",
+          "url": "https://www.bilibili.com/video/BV1V3kUzEE3Y",
+          "dur": 126,
+          "site": "B站",
+          "brief": "数学：一年级数学思维练习-哪盒子装水果",
+          "words": [
+            "水果盒",
+            "小猫挑",
+            "苹果香蕉",
+            "颜色形状",
+            "装进去"
+          ],
+          "frame": "「水果盒」讲的是＿＿，生活中可以用来＿＿，我学会了＿＿。"
+        }
+      ],
+      "edu_science": [
+        {
+          "title": "为什么手指割破能长好，蛀牙却永远没法自愈？",
+          "url": "https://www.bilibili.com/video/BV1TNJq6PEm6",
+          "dur": 186,
+          "site": "B站",
+          "brief": "自然科学：为什么手指割破能长好，蛀牙却永远没法自愈？",
+          "words": [
+            "手指割破",
+            "长好",
+            "蛀牙",
+            "自愈"
+          ],
+          "frame": "「手指割破」是怎么来的？因为＿＿，所以＿＿，真有趣。"
+        },
+        {
+          "title": "为什么一抬头看太阳就忍不住打喷嚏？",
+          "url": "https://www.bilibili.com/video/BV1h91Hz1ED8",
+          "dur": 105,
+          "site": "B站",
+          "brief": "自然科学：为什么一抬头看太阳就忍不住打喷嚏？"
+        }
+      ],
+      "edu_english": [
+        {
+          "title": "磨耳朵短片·60秒",
+          "url": "https://m.iqiyi.com/v_fbaiy3wysc.html",
+          "dur": 60,
+          "site": "爱奇艺",
+          "brief": "英语绘本磨耳朵：磨耳朵短片·60秒",
+          "words": [
+            "小熊",
+            "耳朵",
+            "绘本",
+            "读故事",
+            "快乐",
+            "学习"
+          ],
+          "frame": "小熊有一对＿＿，它喜欢看＿＿，每天读故事都很快乐，这样它就能＿＿了。",
+          "tvid": "1674621481100400",
+          "orient": "h"
+        },
+        {
+          "title": "磨耳朵短片·16秒",
+          "url": "https://m.iqiyi.com/v_e95gvsa6z4.html",
+          "dur": 16,
+          "site": "爱奇艺",
+          "brief": "英语绘本磨耳朵：磨耳朵短片·16秒",
+          "words": [
+            "小熊",
+            "耳朵",
+            "绘本",
+            "英语"
+          ],
+          "frame": "今天学了「小熊」，它的意思是＿＿，我会用它说＿＿。",
+          "tvid": "1497342828519100",
+          "orient": "h"
         }
       ],
       "mech": [
@@ -7668,183 +8238,7 @@
             "时隔12年",
             "首演"
           ],
-          "frame": "「阿联酋骑士队」是＿＿，它能＿＿，我觉得＿＿。",
-          "orient": "v"
-        }
-      ],
-      "ai": [
-        {
-          "title": "疯狂的机器狗691钢卷车吴家村",
-          "url": "https://www.bilibili.com/video/BV1m1CczkE2E",
-          "dur": 63,
-          "site": "B站",
-          "brief": "AI科技：疯狂的机器狗691钢卷车吴家村",
-          "words": [
-            "机器狗",
-            "691钢卷车",
-            "吴家村",
-            "科技"
-          ],
-          "frame": "「机器狗」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
-        },
-        {
-          "title": "Bin＆Chovy：机器人与来自太空的少女【ai小剧场】",
-          "url": "https://www.bilibili.com/video/BV13FCvzGEWs",
-          "dur": 191,
-          "site": "B站",
-          "brief": "AI科技：Bin＆Chovy：机器人与来自太空的少女【ai小剧场】",
-          "words": [
-            "机器人",
-            "来自太空",
-            "少女",
-            "AI科技",
-            "小剧场"
-          ],
-          "frame": "「机器人」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
-        },
-        {
-          "title": "机器人版本大更新！生化狗来喽！腰带位来喽！红战备会跟玩家喽！【绝地潜兵2】",
-          "url": "https://www.bilibili.com/video/BV1YRCFzmEvL",
-          "dur": 120,
-          "site": "B站",
-          "brief": "AI科技：机器人版本大更新！生化狗来喽！腰带位来喽！红战备会跟玩家喽！【绝地潜兵2】",
-          "words": [
-            "机器人",
-            "更新",
-            "生化狗",
-            "腰带",
-            "红战备",
-            "玩家"
-          ],
-          "frame": "「机器人」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
-        },
-        {
-          "title": "尖塔2 NoSL AI 的机器人先删双放的解释",
-          "url": "https://www.bilibili.com/video/BV1LmCFzpEoY",
-          "dur": 607,
-          "site": "B站",
-          "brief": "AI科技：尖塔2 NoSL AI 的机器人先删双放的解释",
-          "words": [
-            "机器人",
-            "尖塔2",
-            "AI",
-            "删双放"
-          ],
-          "frame": "「机器人」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
-        },
-        {
-          "title": "AI 机器人自动回复系统",
-          "url": "https://www.bilibili.com/video/BV1YgCFzmEzR",
-          "dur": 86,
-          "site": "B站",
-          "brief": "AI科技：AI 机器人自动回复系统",
-          "words": [
-            "机器人",
-            "自动",
-            "回复",
-            "系统",
-            "科技",
-            "AI"
-          ],
-          "frame": "「机器人」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
-        }
-      ],
-      "edu_math": [
-        {
-          "title": "光脚的不怕穿鞋的：1949年，投机商赌人民币不保值",
-          "url": "https://www.bilibili.com/video/BV1PKkfzaE2o",
-          "dur": 137,
-          "site": "B站",
-          "brief": "数学：光脚的不怕穿鞋的：1949年，投机商赌人民币不保值",
-          "words": [
-            "投机商",
-            "赌人民币",
-            "不保值"
-          ],
-          "frame": "「投机商」讲的是＿＿，生活中可以用来＿＿，我学会了＿＿。"
-        },
-        {
-          "title": "04.计算简单的经过的时间--26春人教数学二下同步课程动画 二年级下册数学课程同步动画视频 寒假提前学必看 数学预习",
-          "url": "https://www.bilibili.com/video/BV1SPFMzQEbm",
-          "dur": 197,
-          "site": "B站",
-          "brief": "数学：04.计算简单的经过的时间--26春人教数学二下同步课程动画 二年级下册数学课程同步动画视频 寒假提前学必看 数学预习",
-          "words": [
-            "小兔",
-            "钟表",
-            "跳过",
-            "秒针",
-            "分针",
-            "跑动",
-            "时间"
-          ],
-          "frame": "小兔看钟表，秒针分针跑动，它跳过＿＿，最厉害的是＿＿。"
-        }
-      ],
-      "edu_science": [
-        {
-          "title": "准备祖传省服！个位数温度，极品湿冷还下雨",
-          "url": "https://www.bilibili.com/video/BV15kkdzgEFA",
-          "dur": 120,
-          "site": "B站",
-          "brief": "自然科学：准备祖传省服！个位数温度，极品湿冷还下雨",
-          "words": [
-            "省服",
-            "温度低",
-            "湿冷",
-            "下雨"
-          ],
-          "frame": "「省服」是怎么来的？因为＿＿，所以＿＿，真有趣。"
-        },
-        {
-          "title": "一颗蛀牙可能会导致患者死亡",
-          "url": "https://www.bilibili.com/video/BV1SFCcz5Eio",
-          "dur": 73,
-          "site": "B站",
-          "brief": "自然科学：一颗蛀牙可能会导致患者死亡",
-          "words": [
-            "蛀牙",
-            "患者",
-            "死亡"
-          ],
-          "frame": "「蛀牙」是怎么来的？因为＿＿，所以＿＿，真有趣。"
-        }
-      ],
-      "edu_english": [
-        {
-          "title": "磨耳朵短片·60秒",
-          "url": "https://m.iqiyi.com/v_16069wolbv4.html",
-          "dur": 60,
-          "site": "爱奇艺",
-          "brief": "英语绘本磨耳朵：磨耳朵短片·60秒",
-          "words": [
-            "小鸟",
-            "羽毛",
-            "唱歌",
-            "森林",
-            "飞过",
-            "天空"
-          ],
-          "frame": "今天学了「小鸟」，它的意思是＿＿，我会用它说＿＿。",
-          "tvid": "4312944954224700",
-          "orient": "h"
-        },
-        {
-          "title": "磨耳朵短片·15秒",
-          "url": "https://m.iqiyi.com/v_1k74um3ilhw.html",
-          "dur": 15,
-          "site": "爱奇艺",
-          "brief": "英语绘本磨耳朵：磨耳朵短片·15秒",
-          "words": [
-            "小熊",
-            "耳机",
-            "听故事",
-            "英语绘本",
-            "学习"
-          ],
-          "frame": "今天学了「小熊」，它的意思是＿＿，我会用它说＿＿。",
-          "tvid": "5686252885606200",
-          "orient": "h"
+          "frame": "「阿联酋骑士队」是＿＿，它能＿＿，我觉得＿＿。"
         }
       ],
       "cctv_live": [
@@ -8117,6 +8511,181 @@
             "点开观看"
           ],
           "frame": "「电视直播」是＿＿，它能＿＿，我觉得＿＿。"
+        }
+      ],
+      "ai": [
+        {
+          "title": "疯狂的机器狗691钢卷车吴家村",
+          "url": "https://www.bilibili.com/video/BV1m1CczkE2E",
+          "dur": 63,
+          "site": "B站",
+          "brief": "AI科技：疯狂的机器狗691钢卷车吴家村",
+          "words": [
+            "机器狗",
+            "691钢卷车",
+            "吴家村",
+            "科技"
+          ],
+          "frame": "「机器狗」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
+        },
+        {
+          "title": "Bin＆Chovy：机器人与来自太空的少女【ai小剧场】",
+          "url": "https://www.bilibili.com/video/BV13FCvzGEWs",
+          "dur": 191,
+          "site": "B站",
+          "brief": "AI科技：Bin＆Chovy：机器人与来自太空的少女【ai小剧场】",
+          "words": [
+            "机器人",
+            "来自太空",
+            "少女",
+            "AI科技",
+            "小剧场"
+          ],
+          "frame": "「机器人」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
+        },
+        {
+          "title": "机器人版本大更新！生化狗来喽！腰带位来喽！红战备会跟玩家喽！【绝地潜兵2】",
+          "url": "https://www.bilibili.com/video/BV1YRCFzmEvL",
+          "dur": 120,
+          "site": "B站",
+          "brief": "AI科技：机器人版本大更新！生化狗来喽！腰带位来喽！红战备会跟玩家喽！【绝地潜兵2】",
+          "words": [
+            "机器人",
+            "更新",
+            "生化狗",
+            "腰带",
+            "红战备",
+            "玩家"
+          ],
+          "frame": "「机器人」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
+        },
+        {
+          "title": "尖塔2 NoSL AI 的机器人先删双放的解释",
+          "url": "https://www.bilibili.com/video/BV1LmCFzpEoY",
+          "dur": 607,
+          "site": "B站",
+          "brief": "AI科技：尖塔2 NoSL AI 的机器人先删双放的解释",
+          "words": [
+            "机器人",
+            "尖塔2",
+            "AI",
+            "删双放"
+          ],
+          "frame": "「机器人」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
+        },
+        {
+          "title": "AI 机器人自动回复系统",
+          "url": "https://www.bilibili.com/video/BV1YgCFzmEzR",
+          "dur": 86,
+          "site": "B站",
+          "brief": "AI科技：AI 机器人自动回复系统",
+          "words": [
+            "机器人",
+            "自动",
+            "回复",
+            "系统",
+            "科技",
+            "AI"
+          ],
+          "frame": "「机器人」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
+        }
+      ],
+      "edu_math": [
+        {
+          "title": "光脚的不怕穿鞋的：1949年，投机商赌人民币不保值",
+          "url": "https://www.bilibili.com/video/BV1PKkfzaE2o",
+          "dur": 137,
+          "site": "B站",
+          "brief": "数学：光脚的不怕穿鞋的：1949年，投机商赌人民币不保值",
+          "words": [
+            "投机商",
+            "赌人民币",
+            "不保值"
+          ],
+          "frame": "「投机商」讲的是＿＿，生活中可以用来＿＿，我学会了＿＿。"
+        },
+        {
+          "title": "04.计算简单的经过的时间--26春人教数学二下同步课程动画 二年级下册数学课程同步动画视频 寒假提前学必看 数学预习",
+          "url": "https://www.bilibili.com/video/BV1SPFMzQEbm",
+          "dur": 197,
+          "site": "B站",
+          "brief": "数学：04.计算简单的经过的时间--26春人教数学二下同步课程动画 二年级下册数学课程同步动画视频 寒假提前学必看 数学预习",
+          "words": [
+            "小兔",
+            "钟表",
+            "跳过",
+            "秒针",
+            "分针",
+            "跑动",
+            "时间"
+          ],
+          "frame": "小兔看钟表，秒针分针跑动，它跳过＿＿，最厉害的是＿＿。"
+        }
+      ],
+      "edu_science": [
+        {
+          "title": "准备祖传省服！个位数温度，极品湿冷还下雨",
+          "url": "https://www.bilibili.com/video/BV15kkdzgEFA",
+          "dur": 120,
+          "site": "B站",
+          "brief": "自然科学：准备祖传省服！个位数温度，极品湿冷还下雨",
+          "words": [
+            "省服",
+            "温度低",
+            "湿冷",
+            "下雨"
+          ],
+          "frame": "「省服」是怎么来的？因为＿＿，所以＿＿，真有趣。"
+        },
+        {
+          "title": "一颗蛀牙可能会导致患者死亡",
+          "url": "https://www.bilibili.com/video/BV1SFCcz5Eio",
+          "dur": 73,
+          "site": "B站",
+          "brief": "自然科学：一颗蛀牙可能会导致患者死亡",
+          "words": [
+            "蛀牙",
+            "患者",
+            "死亡"
+          ],
+          "frame": "「蛀牙」是怎么来的？因为＿＿，所以＿＿，真有趣。"
+        }
+      ],
+      "edu_english": [
+        {
+          "title": "磨耳朵短片·60秒",
+          "url": "https://m.iqiyi.com/v_16069wolbv4.html",
+          "dur": 60,
+          "site": "爱奇艺",
+          "brief": "英语绘本磨耳朵：磨耳朵短片·60秒",
+          "words": [
+            "小鸟",
+            "羽毛",
+            "唱歌",
+            "森林",
+            "飞过",
+            "天空"
+          ],
+          "frame": "今天学了「小鸟」，它的意思是＿＿，我会用它说＿＿。",
+          "tvid": "4312944954224700",
+          "orient": "h"
+        },
+        {
+          "title": "磨耳朵短片·15秒",
+          "url": "https://m.iqiyi.com/v_1k74um3ilhw.html",
+          "dur": 15,
+          "site": "爱奇艺",
+          "brief": "英语绘本磨耳朵：磨耳朵短片·15秒",
+          "words": [
+            "小熊",
+            "耳机",
+            "听故事",
+            "英语绘本",
+            "学习"
+          ],
+          "frame": "今天学了「小熊」，它的意思是＿＿，我会用它说＿＿。",
+          "tvid": "5686252885606200",
+          "orient": "h"
         }
       ],
       "mech": [
@@ -8595,182 +9164,6 @@
           "frame": "「勇士飞行队」是＿＿，它能＿＿，我觉得＿＿。"
         }
       ],
-      "ai": [
-        {
-          "title": "Anthropic CEO称若我国参与，将支持全球暂停前沿AI开发；DeepSeek运营主体入股机器人公司 | 12.7 AI晚报",
-          "url": "https://www.bilibili.com/video/BV13nkXzZEYh",
-          "dur": 175,
-          "site": "B站",
-          "brief": "AI科技：Anthropic CEO称若我国参与，将支持全球暂停前沿AI开发；DeepSeek运营主体入股机器人公司 | 12.7 AI晚报",
-          "words": [
-            "全球暂停",
-            "前沿AI",
-            "入股",
-            "机器人公司"
-          ],
-          "frame": "「全球暂停」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
-        },
-        {
-          "title": "【人工智能百年史E02】会拉屎的机械鸭 弗兰肯斯坦和大都会 早就写好了AI的剧本",
-          "url": "https://www.bilibili.com/video/BV1jvk9zTEEH",
-          "dur": 530,
-          "site": "B站",
-          "brief": "AI科技：【人工智能百年史E02】会拉屎的机械鸭 弗兰肯斯坦和大都会 早就写好了AI的剧本",
-          "words": [
-            "机械鸭",
-            "拉屎",
-            "弗兰肯斯坦",
-            "剧本"
-          ],
-          "frame": "「机械鸭」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
-        },
-        {
-          "title": "卡塔尔报道：中国机器人士兵！太可怕了！",
-          "url": "https://www.bilibili.com/video/BV1jikdz5EQP",
-          "dur": 273,
-          "site": "B站",
-          "brief": "AI科技：卡塔尔报道：中国机器人士兵！太可怕了！",
-          "words": [
-            "机器人士兵",
-            "中国制造",
-            "AI科技",
-            "卡塔尔报道"
-          ],
-          "frame": "「机器人士兵」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
-        },
-        {
-          "title": "中国军用机器人大赏：哪种更适合未来战场？",
-          "url": "https://www.bilibili.com/video/BV1CokQz5Eyv",
-          "dur": 68,
-          "site": "B站",
-          "brief": "AI科技：中国军用机器人大赏：哪种更适合未来战场？",
-          "words": [
-            "机器人",
-            "AI科技",
-            "未来战场"
-          ],
-          "frame": "「机器人」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
-        },
-        {
-          "title": "新生代奥特怪兽拟人化计划AI补完（支援怪兽,机器人,宇宙人篇）【银河奥特曼~提欧奥特曼】",
-          "url": "https://www.bilibili.com/video/BV1qRkRzGEiL",
-          "dur": 97,
-          "site": "B站",
-          "brief": "AI科技：新生代奥特怪兽拟人化计划AI补完（支援怪兽,机器人,宇宙人篇）【银河奥特曼~提欧奥特曼】",
-          "words": [
-            "怪兽",
-            "机器人",
-            "宇宙人",
-            "奥特曼",
-            "提欧奥特曼",
-            "AI科技"
-          ],
-          "frame": "「怪兽」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
-        }
-      ],
-      "edu_math": [
-        {
-          "title": "认识人民币｜二年级数学 参加欢乐购物活动：认识纸币和硬币、元角分、1元=10角、1角=10分、换零钱、付钱找钱｜人民币换算 认识钱币 小学数学动画 儿童数学启蒙",
-          "url": "https://www.bilibili.com/video/BV17wC3zXEAi",
-          "dur": 278,
-          "site": "B站",
-          "brief": "数学：认识人民币｜二年级数学 参加欢乐购物活动：认识纸币和硬币、元角分、1元=10角、1角=10分、换零钱、付钱找钱｜人民币换算 认识钱币 小学数学动画 儿童数学启蒙",
-          "words": [
-            "人民币",
-            "纸币",
-            "硬币",
-            "换算",
-            "付钱",
-            "找钱"
-          ],
-          "frame": "「人民币」讲的是＿＿，生活中可以用来＿＿，我学会了＿＿。"
-        },
-        {
-          "title": "倍的认识｜二年级数学 数一数与乘法：先找一份、2倍不是多2、求一个数的几倍是多少、画一画圈一圈｜认识倍 什么是倍 倍的意义 小学数学动画 儿童数学启蒙",
-          "url": "https://www.bilibili.com/video/BV1NcCMzoE6r",
-          "dur": 243,
-          "site": "B站",
-          "brief": "数学：倍的认识｜二年级数学 数一数与乘法：先找一份、2倍不是多2、求一个数的几倍是多少、画一画圈一圈｜认识倍 什么是倍 倍的意义 小学数学动画 儿童数学启蒙",
-          "words": [
-            "一份",
-            "2倍",
-            "不是",
-            "多2",
-            "求几倍",
-            "画圈圈"
-          ],
-          "frame": "「一份」讲的是＿＿，生活中可以用来＿＿，我学会了＿＿。"
-        }
-      ],
-      "edu_science": [
-        {
-          "title": "为什么动物从来不刷牙，却很少得蛀牙？",
-          "url": "https://www.bilibili.com/video/BV1tKkQzEEJS",
-          "dur": 218,
-          "site": "B站",
-          "brief": "自然科学：为什么动物从来不刷牙，却很少得蛀牙？",
-          "words": [
-            "动物",
-            "牙齿",
-            "很少",
-            "蛀牙",
-            "刷牙",
-            "原因"
-          ],
-          "frame": "「动物」是怎么来的？因为＿＿，所以＿＿，真有趣。"
-        },
-        {
-          "title": "漫威电影里的冷知识，毒液吃下的食物竟然是靠唾液消化！)",
-          "url": "https://www.bilibili.com/video/BV1m9kYzYEXr",
-          "dur": 53,
-          "site": "B站",
-          "brief": "自然科学：漫威电影里的冷知识，毒液吃下的食物竟然是靠唾液消化！)",
-          "words": [
-            "毒液",
-            "食物",
-            "唾液",
-            "消化",
-            "竟然"
-          ],
-          "frame": "「毒液」是怎么来的？因为＿＿，所以＿＿，真有趣。"
-        }
-      ],
-      "edu_english": [
-        {
-          "title": "磨耳朵短片·15秒",
-          "url": "https://m.iqiyi.com/v_vx0ul91cbc.html",
-          "dur": 15,
-          "site": "爱奇艺",
-          "brief": "英语绘本磨耳朵：磨耳朵短片·15秒",
-          "words": [
-            "小熊",
-            "耳朵",
-            "绘本",
-            "英语"
-          ],
-          "frame": "今天学了「小熊」，它的意思是＿＿，我会用它说＿＿。",
-          "tvid": "3361576258541300",
-          "orient": "h"
-        },
-        {
-          "title": "磨耳朵短片·15秒",
-          "url": "https://m.iqiyi.com/v_10602ebovf8.html",
-          "dur": 15,
-          "site": "爱奇艺",
-          "brief": "英语绘本磨耳朵：磨耳朵短片·15秒",
-          "words": [
-            "绘本故事",
-            "小猫耳朵",
-            "轻轻磨",
-            "英语学习",
-            "有趣声音",
-            "快乐听"
-          ],
-          "frame": "今天学了「绘本故事」，它的意思是＿＿，我会用它说＿＿。",
-          "tvid": "3793141484609400",
-          "orient": "h"
-        }
-      ],
       "cctv_live": [
         {
           "title": "CCTV-1 综合",
@@ -9047,6 +9440,182 @@
             "点开"
           ],
           "frame": "CCTV-17是一种＿＿，它身上有＿＿，最厉害的是＿＿。"
+        }
+      ],
+      "ai": [
+        {
+          "title": "Anthropic CEO称若我国参与，将支持全球暂停前沿AI开发；DeepSeek运营主体入股机器人公司 | 12.7 AI晚报",
+          "url": "https://www.bilibili.com/video/BV13nkXzZEYh",
+          "dur": 175,
+          "site": "B站",
+          "brief": "AI科技：Anthropic CEO称若我国参与，将支持全球暂停前沿AI开发；DeepSeek运营主体入股机器人公司 | 12.7 AI晚报",
+          "words": [
+            "全球暂停",
+            "前沿AI",
+            "入股",
+            "机器人公司"
+          ],
+          "frame": "「全球暂停」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
+        },
+        {
+          "title": "【人工智能百年史E02】会拉屎的机械鸭 弗兰肯斯坦和大都会 早就写好了AI的剧本",
+          "url": "https://www.bilibili.com/video/BV1jvk9zTEEH",
+          "dur": 530,
+          "site": "B站",
+          "brief": "AI科技：【人工智能百年史E02】会拉屎的机械鸭 弗兰肯斯坦和大都会 早就写好了AI的剧本",
+          "words": [
+            "机械鸭",
+            "拉屎",
+            "弗兰肯斯坦",
+            "剧本"
+          ],
+          "frame": "「机械鸭」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
+        },
+        {
+          "title": "卡塔尔报道：中国机器人士兵！太可怕了！",
+          "url": "https://www.bilibili.com/video/BV1jikdz5EQP",
+          "dur": 273,
+          "site": "B站",
+          "brief": "AI科技：卡塔尔报道：中国机器人士兵！太可怕了！",
+          "words": [
+            "机器人士兵",
+            "中国制造",
+            "AI科技",
+            "卡塔尔报道"
+          ],
+          "frame": "「机器人士兵」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
+        },
+        {
+          "title": "中国军用机器人大赏：哪种更适合未来战场？",
+          "url": "https://www.bilibili.com/video/BV1CokQz5Eyv",
+          "dur": 68,
+          "site": "B站",
+          "brief": "AI科技：中国军用机器人大赏：哪种更适合未来战场？",
+          "words": [
+            "机器人",
+            "AI科技",
+            "未来战场"
+          ],
+          "frame": "「机器人」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
+        },
+        {
+          "title": "新生代奥特怪兽拟人化计划AI补完（支援怪兽,机器人,宇宙人篇）【银河奥特曼~提欧奥特曼】",
+          "url": "https://www.bilibili.com/video/BV1qRkRzGEiL",
+          "dur": 97,
+          "site": "B站",
+          "brief": "AI科技：新生代奥特怪兽拟人化计划AI补完（支援怪兽,机器人,宇宙人篇）【银河奥特曼~提欧奥特曼】",
+          "words": [
+            "怪兽",
+            "机器人",
+            "宇宙人",
+            "奥特曼",
+            "提欧奥特曼",
+            "AI科技"
+          ],
+          "frame": "「怪兽」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
+        }
+      ],
+      "edu_math": [
+        {
+          "title": "认识人民币｜二年级数学 参加欢乐购物活动：认识纸币和硬币、元角分、1元=10角、1角=10分、换零钱、付钱找钱｜人民币换算 认识钱币 小学数学动画 儿童数学启蒙",
+          "url": "https://www.bilibili.com/video/BV17wC3zXEAi",
+          "dur": 278,
+          "site": "B站",
+          "brief": "数学：认识人民币｜二年级数学 参加欢乐购物活动：认识纸币和硬币、元角分、1元=10角、1角=10分、换零钱、付钱找钱｜人民币换算 认识钱币 小学数学动画 儿童数学启蒙",
+          "words": [
+            "人民币",
+            "纸币",
+            "硬币",
+            "换算",
+            "付钱",
+            "找钱"
+          ],
+          "frame": "「人民币」讲的是＿＿，生活中可以用来＿＿，我学会了＿＿。"
+        },
+        {
+          "title": "倍的认识｜二年级数学 数一数与乘法：先找一份、2倍不是多2、求一个数的几倍是多少、画一画圈一圈｜认识倍 什么是倍 倍的意义 小学数学动画 儿童数学启蒙",
+          "url": "https://www.bilibili.com/video/BV1NcCMzoE6r",
+          "dur": 243,
+          "site": "B站",
+          "brief": "数学：倍的认识｜二年级数学 数一数与乘法：先找一份、2倍不是多2、求一个数的几倍是多少、画一画圈一圈｜认识倍 什么是倍 倍的意义 小学数学动画 儿童数学启蒙",
+          "words": [
+            "一份",
+            "2倍",
+            "不是",
+            "多2",
+            "求几倍",
+            "画圈圈"
+          ],
+          "frame": "「一份」讲的是＿＿，生活中可以用来＿＿，我学会了＿＿。"
+        }
+      ],
+      "edu_science": [
+        {
+          "title": "为什么动物从来不刷牙，却很少得蛀牙？",
+          "url": "https://www.bilibili.com/video/BV1tKkQzEEJS",
+          "dur": 218,
+          "site": "B站",
+          "brief": "自然科学：为什么动物从来不刷牙，却很少得蛀牙？",
+          "words": [
+            "动物",
+            "牙齿",
+            "很少",
+            "蛀牙",
+            "刷牙",
+            "原因"
+          ],
+          "frame": "「动物」是怎么来的？因为＿＿，所以＿＿，真有趣。"
+        },
+        {
+          "title": "漫威电影里的冷知识，毒液吃下的食物竟然是靠唾液消化！)",
+          "url": "https://www.bilibili.com/video/BV1m9kYzYEXr",
+          "dur": 53,
+          "site": "B站",
+          "brief": "自然科学：漫威电影里的冷知识，毒液吃下的食物竟然是靠唾液消化！)",
+          "words": [
+            "毒液",
+            "食物",
+            "唾液",
+            "消化",
+            "竟然"
+          ],
+          "frame": "「毒液」是怎么来的？因为＿＿，所以＿＿，真有趣。"
+        }
+      ],
+      "edu_english": [
+        {
+          "title": "磨耳朵短片·15秒",
+          "url": "https://m.iqiyi.com/v_vx0ul91cbc.html",
+          "dur": 15,
+          "site": "爱奇艺",
+          "brief": "英语绘本磨耳朵：磨耳朵短片·15秒",
+          "words": [
+            "小熊",
+            "耳朵",
+            "绘本",
+            "英语"
+          ],
+          "frame": "今天学了「小熊」，它的意思是＿＿，我会用它说＿＿。",
+          "tvid": "3361576258541300",
+          "orient": "h"
+        },
+        {
+          "title": "磨耳朵短片·15秒",
+          "url": "https://m.iqiyi.com/v_10602ebovf8.html",
+          "dur": 15,
+          "site": "爱奇艺",
+          "brief": "英语绘本磨耳朵：磨耳朵短片·15秒",
+          "words": [
+            "绘本故事",
+            "小猫耳朵",
+            "轻轻磨",
+            "英语学习",
+            "有趣声音",
+            "快乐听"
+          ],
+          "frame": "今天学了「绘本故事」，它的意思是＿＿，我会用它说＿＿。",
+          "tvid": "3793141484609400",
+          "orient": "h"
         }
       ],
       "mech": [
@@ -9440,193 +10009,6 @@
           "frame": "「珠海航展」是＿＿，它能＿＿，我觉得＿＿。"
         }
       ],
-      "ai": [
-        {
-          "title": "甲亢姐：中国新规：禁止与机器人谈恋爱！",
-          "url": "https://www.bilibili.com/video/BV1vzkyzkEZw",
-          "dur": 257,
-          "site": "B站",
-          "brief": "AI科技：甲亢姐：中国新规：禁止与机器人谈恋爱！",
-          "words": [
-            "甲亢姐",
-            "AI科技",
-            "中国新规",
-            "禁止",
-            "机器人",
-            "谈恋爱"
-          ],
-          "frame": "「甲亢姐」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
-        },
-        {
-          "title": "腿式机器人出口管制：拆解国产具身智能成本与供应链账本【时光的博弈】",
-          "url": "https://www.bilibili.com/video/BV1KzkpzPE1D",
-          "dur": 199,
-          "site": "B站",
-          "brief": "AI科技：腿式机器人出口管制：拆解国产具身智能成本与供应链账本【时光的博弈】",
-          "words": [
-            "机器人",
-            "出口",
-            "拆解",
-            "成本",
-            "供应链",
-            "账本"
-          ],
-          "frame": "「机器人」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
-        },
-        {
-          "title": "日媒报道：中国人形机器人首次投入军事运用并可与机器狼互联",
-          "url": "https://www.bilibili.com/video/BV1FGksz8E2m",
-          "dur": 41,
-          "site": "B站",
-          "brief": "AI科技：日媒报道：中国人形机器人首次投入军事运用并可与机器狼互联",
-          "words": [
-            "机器人",
-            "首次",
-            "军事",
-            "运用",
-            "机器狼",
-            "互联"
-          ],
-          "frame": "「机器人」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
-        },
-        {
-          "title": "用户为什么不愿意购买人形机器人？业内人士：现在买就是“负资产”",
-          "url": "https://www.bilibili.com/video/BV1bEkxz5EQ8",
-          "dur": 57,
-          "site": "B站",
-          "brief": "AI科技：用户为什么不愿意购买人形机器人？业内人士：现在买就是“负资产”",
-          "words": [
-            "机器人",
-            "人形",
-            "购买",
-            "不愿意",
-            "负资产",
-            "AI科技"
-          ],
-          "frame": "「机器人」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
-        },
-        {
-          "title": "马斯克：特斯拉人形机器人预计明年量产",
-          "url": "https://www.bilibili.com/video/BV1ockxzdEvx",
-          "dur": 36,
-          "site": "B站",
-          "brief": "AI科技：马斯克：特斯拉人形机器人预计明年量产",
-          "words": [
-            "马斯克",
-            "特斯拉",
-            "机器人",
-            "明年",
-            "量产",
-            "AI科技"
-          ],
-          "frame": "「马斯克」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
-        }
-      ],
-      "edu_math": [
-        {
-          "title": "认识钟表：整时和半时｜一年级数学 · 米米数学思维 第二级第9课",
-          "url": "https://www.bilibili.com/video/BV1fmsD6zEZB",
-          "dur": 267,
-          "site": "B站",
-          "brief": "数学：认识钟表：整时和半时｜一年级数学 · 米米数学思维 第二级第9课",
-          "words": [
-            "米米",
-            "钟表",
-            "指针",
-            "跳到",
-            "12点",
-            "半点"
-          ],
-          "frame": "「米米」讲的是＿＿，生活中可以用来＿＿，我学会了＿＿。"
-        },
-        {
-          "title": "百分号%居然是变形的100？加减乘除分数12个日常符号大揭秘（第2集）｜柿子学数学",
-          "url": "https://www.bilibili.com/video/BV11b1vzuEaU",
-          "dur": 268,
-          "site": "B站",
-          "brief": "数学：百分号%居然是变形的100？加减乘除分数12个日常符号大揭秘（第2集）｜柿子学数学",
-          "words": [
-            "百分号",
-            "变形",
-            "100",
-            "加减乘除",
-            "分数",
-            "符号"
-          ],
-          "frame": "「百分号」讲的是＿＿，生活中可以用来＿＿，我学会了＿＿。"
-        }
-      ],
-      "edu_science": [
-        {
-          "title": "少儿科普动画《喵喵队：十万个为什么自然现象篇》揭秘天气中闪电是怎么形成的！",
-          "url": "https://www.bilibili.com/video/BV1krWy6xEYu",
-          "dur": 288,
-          "site": "B站",
-          "brief": "自然科学：少儿科普动画《喵喵队：十万个为什么自然现象篇》揭秘天气中闪电是怎么形成的！",
-          "words": [
-            "喵喵队",
-            "云朵",
-            "聚集",
-            "带电",
-            "碰撞",
-            "闪电"
-          ],
-          "frame": "「喵喵队」是怎么来的？因为＿＿，所以＿＿，真有趣。"
-        },
-        {
-          "title": "儿童科普《为什么有些动物要冬眠?》",
-          "url": "https://www.bilibili.com/video/BV1iesM6EEmJ",
-          "dur": 75,
-          "site": "B站",
-          "brief": "自然科学：儿童科普《为什么有些动物要冬眠?》",
-          "words": [
-            "小动物",
-            "冬天",
-            "睡觉",
-            "变冷",
-            "吃食物",
-            "变暖"
-          ],
-          "frame": "「小动物」是怎么来的？因为＿＿，所以＿＿，真有趣。"
-        }
-      ],
-      "edu_english": [
-        {
-          "title": "磨耳朵短片·17秒",
-          "url": "https://m.iqiyi.com/v_kep7sl53m4.html",
-          "dur": 17,
-          "site": "爱奇艺",
-          "brief": "英语绘本磨耳朵：磨耳朵短片·17秒",
-          "words": [
-            "小鸟",
-            "羽毛",
-            "唱歌",
-            "树枝",
-            "飞来飞去"
-          ],
-          "frame": "今天学了「小鸟」，它的意思是＿＿，我会用它说＿＿。",
-          "tvid": "2014739800658400",
-          "orient": "h"
-        },
-        {
-          "title": "磨耳朵短片·15秒",
-          "url": "https://m.iqiyi.com/v_1rme1icuhqw.html",
-          "dur": 15,
-          "site": "爱奇艺",
-          "brief": "英语绘本磨耳朵：磨耳朵短片·15秒",
-          "words": [
-            "绘本故事",
-            "小熊耳朵",
-            "轻轻磨",
-            "快乐听",
-            "英语学习",
-            "有趣声"
-          ],
-          "frame": "今天学了「绘本故事」，它的意思是＿＿，我会用它说＿＿。",
-          "tvid": "6335205055938100",
-          "orient": "h"
-        }
-      ],
       "cctv_live": [
         {
           "title": "CCTV-1 综合",
@@ -9906,6 +10288,193 @@
           "frame": "CCTV-17是一种＿＿，它身上有＿＿，最厉害的是＿＿。"
         }
       ],
+      "ai": [
+        {
+          "title": "甲亢姐：中国新规：禁止与机器人谈恋爱！",
+          "url": "https://www.bilibili.com/video/BV1vzkyzkEZw",
+          "dur": 257,
+          "site": "B站",
+          "brief": "AI科技：甲亢姐：中国新规：禁止与机器人谈恋爱！",
+          "words": [
+            "甲亢姐",
+            "AI科技",
+            "中国新规",
+            "禁止",
+            "机器人",
+            "谈恋爱"
+          ],
+          "frame": "「甲亢姐」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
+        },
+        {
+          "title": "腿式机器人出口管制：拆解国产具身智能成本与供应链账本【时光的博弈】",
+          "url": "https://www.bilibili.com/video/BV1KzkpzPE1D",
+          "dur": 199,
+          "site": "B站",
+          "brief": "AI科技：腿式机器人出口管制：拆解国产具身智能成本与供应链账本【时光的博弈】",
+          "words": [
+            "机器人",
+            "出口",
+            "拆解",
+            "成本",
+            "供应链",
+            "账本"
+          ],
+          "frame": "「机器人」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
+        },
+        {
+          "title": "日媒报道：中国人形机器人首次投入军事运用并可与机器狼互联",
+          "url": "https://www.bilibili.com/video/BV1FGksz8E2m",
+          "dur": 41,
+          "site": "B站",
+          "brief": "AI科技：日媒报道：中国人形机器人首次投入军事运用并可与机器狼互联",
+          "words": [
+            "机器人",
+            "首次",
+            "军事",
+            "运用",
+            "机器狼",
+            "互联"
+          ],
+          "frame": "「机器人」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
+        },
+        {
+          "title": "用户为什么不愿意购买人形机器人？业内人士：现在买就是“负资产”",
+          "url": "https://www.bilibili.com/video/BV1bEkxz5EQ8",
+          "dur": 57,
+          "site": "B站",
+          "brief": "AI科技：用户为什么不愿意购买人形机器人？业内人士：现在买就是“负资产”",
+          "words": [
+            "机器人",
+            "人形",
+            "购买",
+            "不愿意",
+            "负资产",
+            "AI科技"
+          ],
+          "frame": "「机器人」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
+        },
+        {
+          "title": "马斯克：特斯拉人形机器人预计明年量产",
+          "url": "https://www.bilibili.com/video/BV1ockxzdEvx",
+          "dur": 36,
+          "site": "B站",
+          "brief": "AI科技：马斯克：特斯拉人形机器人预计明年量产",
+          "words": [
+            "马斯克",
+            "特斯拉",
+            "机器人",
+            "明年",
+            "量产",
+            "AI科技"
+          ],
+          "frame": "「马斯克」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
+        }
+      ],
+      "edu_math": [
+        {
+          "title": "认识钟表：整时和半时｜一年级数学 · 米米数学思维 第二级第9课",
+          "url": "https://www.bilibili.com/video/BV1fmsD6zEZB",
+          "dur": 267,
+          "site": "B站",
+          "brief": "数学：认识钟表：整时和半时｜一年级数学 · 米米数学思维 第二级第9课",
+          "words": [
+            "米米",
+            "钟表",
+            "指针",
+            "跳到",
+            "12点",
+            "半点"
+          ],
+          "frame": "「米米」讲的是＿＿，生活中可以用来＿＿，我学会了＿＿。"
+        },
+        {
+          "title": "百分号%居然是变形的100？加减乘除分数12个日常符号大揭秘（第2集）｜柿子学数学",
+          "url": "https://www.bilibili.com/video/BV11b1vzuEaU",
+          "dur": 268,
+          "site": "B站",
+          "brief": "数学：百分号%居然是变形的100？加减乘除分数12个日常符号大揭秘（第2集）｜柿子学数学",
+          "words": [
+            "百分号",
+            "变形",
+            "100",
+            "加减乘除",
+            "分数",
+            "符号"
+          ],
+          "frame": "「百分号」讲的是＿＿，生活中可以用来＿＿，我学会了＿＿。"
+        }
+      ],
+      "edu_science": [
+        {
+          "title": "少儿科普动画《喵喵队：十万个为什么自然现象篇》揭秘天气中闪电是怎么形成的！",
+          "url": "https://www.bilibili.com/video/BV1krWy6xEYu",
+          "dur": 288,
+          "site": "B站",
+          "brief": "自然科学：少儿科普动画《喵喵队：十万个为什么自然现象篇》揭秘天气中闪电是怎么形成的！",
+          "words": [
+            "喵喵队",
+            "云朵",
+            "聚集",
+            "带电",
+            "碰撞",
+            "闪电"
+          ],
+          "frame": "「喵喵队」是怎么来的？因为＿＿，所以＿＿，真有趣。"
+        },
+        {
+          "title": "儿童科普《为什么有些动物要冬眠?》",
+          "url": "https://www.bilibili.com/video/BV1iesM6EEmJ",
+          "dur": 75,
+          "site": "B站",
+          "brief": "自然科学：儿童科普《为什么有些动物要冬眠?》",
+          "words": [
+            "小动物",
+            "冬天",
+            "睡觉",
+            "变冷",
+            "吃食物",
+            "变暖"
+          ],
+          "frame": "「小动物」是怎么来的？因为＿＿，所以＿＿，真有趣。"
+        }
+      ],
+      "edu_english": [
+        {
+          "title": "磨耳朵短片·17秒",
+          "url": "https://m.iqiyi.com/v_kep7sl53m4.html",
+          "dur": 17,
+          "site": "爱奇艺",
+          "brief": "英语绘本磨耳朵：磨耳朵短片·17秒",
+          "words": [
+            "小鸟",
+            "羽毛",
+            "唱歌",
+            "树枝",
+            "飞来飞去"
+          ],
+          "frame": "今天学了「小鸟」，它的意思是＿＿，我会用它说＿＿。",
+          "tvid": "2014739800658400",
+          "orient": "h"
+        },
+        {
+          "title": "磨耳朵短片·15秒",
+          "url": "https://m.iqiyi.com/v_1rme1icuhqw.html",
+          "dur": 15,
+          "site": "爱奇艺",
+          "brief": "英语绘本磨耳朵：磨耳朵短片·15秒",
+          "words": [
+            "绘本故事",
+            "小熊耳朵",
+            "轻轻磨",
+            "快乐听",
+            "英语学习",
+            "有趣声"
+          ],
+          "frame": "今天学了「绘本故事」，它的意思是＿＿，我会用它说＿＿。",
+          "tvid": "6335205055938100",
+          "orient": "h"
+        }
+      ],
       "mech": [
         {
           "title": "教科书式的设计，挖掘机是如何工作的？越简单的问题越值得思考！",
@@ -10180,177 +10749,6 @@
             "中国"
           ],
           "frame": "「王小谟」是一位＿＿，他做过＿＿，最让我佩服的是＿＿。"
-        }
-      ],
-      "ai": [
-        {
-          "title": "不演了！中国军用人形机器人公开亮相！",
-          "url": "https://www.bilibili.com/video/BV1bCk6zWEXL",
-          "dur": 45,
-          "site": "B站",
-          "brief": "AI科技：不演了！中国军用人形机器人公开亮相！",
-          "words": [
-            "机器人",
-            "公开",
-            "亮相"
-          ],
-          "frame": "「机器人」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
-        },
-        {
-          "title": "【用小学知识学懂AI】《涌现系列》第二集：从大模型到智能体的发展过程中，涌现出哪些命名规则？",
-          "url": "https://www.bilibili.com/video/BV1cCkrzVEvB",
-          "dur": 1111,
-          "site": "B站",
-          "brief": "AI科技：【用小学知识学懂AI】《涌现系列》第二集：从大模型到智能体的发展过程中，涌现出哪些命名规则？",
-          "words": [
-            "大模型",
-            "智能体",
-            "发展",
-            "命名规则",
-            "涌现",
-            "过程"
-          ],
-          "frame": "「大模型」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
-        },
-        {
-          "title": "人形机器兵：航展直接公开展示？与机器狗如何协同？",
-          "url": "https://www.bilibili.com/video/BV1qokCzGEYg",
-          "dur": 125,
-          "site": "B站",
-          "brief": "AI科技：人形机器兵：航展直接公开展示？与机器狗如何协同？",
-          "words": [
-            "机器兵",
-            "航展",
-            "展示",
-            "机器狗",
-            "协同"
-          ],
-          "frame": "「机器兵」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
-        },
-        {
-          "title": "山东大学机器人中心 | 人形/四足/轮足机器人征战首届CMG机器人登泰山大赛",
-          "url": "https://www.bilibili.com/video/BV1eKkxzpERh",
-          "dur": 266,
-          "site": "B站",
-          "brief": "AI科技：山东大学机器人中心 | 人形/四足/轮足机器人征战首届CMG机器人登泰山大赛",
-          "words": [
-            "机器人",
-            "山东大学",
-            "登泰山",
-            "比赛"
-          ],
-          "frame": "「机器人」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
-        },
-        {
-          "title": "台湾新闻报道：恐怖！大陆亮相人形机械兵，能匍匐前进放置爆破物",
-          "url": "https://www.bilibili.com/video/BV1X4kpz3E75",
-          "dur": 90,
-          "site": "B站",
-          "brief": "AI科技：台湾新闻报道：恐怖！大陆亮相人形机械兵，能匍匐前进放置爆破物",
-          "words": [
-            "机械兵",
-            "匍匐前进",
-            "放置",
-            "爆破物"
-          ],
-          "frame": "「机械兵」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
-        }
-      ],
-      "edu_math": [
-        {
-          "title": "三年级暑假数学思维训练要抓紧，数学开窍推荐一本的数学思维训练",
-          "url": "https://www.bilibili.com/video/BV1qqkHz1EBA",
-          "dur": 83,
-          "site": "B站",
-          "brief": "数学：三年级暑假数学思维训练要抓紧，数学开窍推荐一本的数学思维训练",
-          "words": [
-            "小明",
-            "卡片",
-            "翻看",
-            "发现",
-            "数学题",
-            "开心"
-          ],
-          "frame": "「小明」讲的是＿＿，生活中可以用来＿＿，我学会了＿＿。"
-        },
-        {
-          "title": "1到5的认识｜一年级数学：认识数字1到5、数字儿歌、一个一个地数、数到几就用几来表示、看东西说数字、看数字说是几｜5以内数的认识 幼小衔接 小学数学动画",
-          "url": "https://www.bilibili.com/video/BV1MV1kzeEB2",
-          "dur": 258,
-          "site": "B站",
-          "brief": "数学：1到5的认识｜一年级数学：认识数字1到5、数字儿歌、一个一个地数、数到几就用几来表示、看东西说数字、看数字说是几｜5以内数的认识 幼小衔接 小学数学动画",
-          "words": [
-            "小猫",
-            "卡片",
-            "一个",
-            "数数",
-            "数字",
-            "表示"
-          ],
-          "frame": "「小猫」讲的是＿＿，生活中可以用来＿＿，我学会了＿＿。"
-        }
-      ],
-      "edu_science": [
-        {
-          "title": "为什么打喷嚏时会闭眼？",
-          "url": "https://www.bilibili.com/video/BV1KYJM6pEXD",
-          "dur": 66,
-          "site": "B站",
-          "brief": "自然科学：为什么打喷嚏时会闭眼？",
-          "words": [
-            "喷嚏",
-            "眼睛",
-            "紧闭",
-            "空气",
-            "进入",
-            "鼻子"
-          ],
-          "frame": "「喷嚏」是怎么来的？因为＿＿，所以＿＿，真有趣。"
-        },
-        {
-          "title": "少儿百科《为什么花粉会引起打喷嚏？》",
-          "url": "https://www.bilibili.com/video/BV1YGGm6XE7Y",
-          "dur": 69,
-          "site": "B站",
-          "brief": "自然科学：少儿百科《为什么花粉会引起打喷嚏？》"
-        }
-      ],
-      "edu_english": [
-        {
-          "title": "磨耳朵短片·100秒",
-          "url": "https://m.iqiyi.com/v_1udm05p3uqw.html",
-          "dur": 100,
-          "site": "爱奇艺",
-          "brief": "英语绘本磨耳朵：磨耳朵短片·100秒",
-          "words": [
-            "小熊",
-            "耳朵",
-            "听故事",
-            "绘本",
-            "读英语",
-            "学单词"
-          ],
-          "frame": "今天学了「小熊」，它的意思是＿＿，我会用它说＿＿。",
-          "tvid": "6621578263940100",
-          "orient": "h"
-        },
-        {
-          "title": "磨耳朵短片·15秒",
-          "url": "https://m.iqiyi.com/v_msm0fab474.html",
-          "dur": 15,
-          "site": "爱奇艺",
-          "brief": "英语绘本磨耳朵：磨耳朵短片·15秒",
-          "words": [
-            "小熊",
-            "耳机",
-            "听故事",
-            "绘本",
-            "英语",
-            "学习"
-          ],
-          "frame": "今天学了「小熊」，它的意思是＿＿，我会用它说＿＿。",
-          "tvid": "2336408305153900",
-          "orient": "h"
         }
       ],
       "cctv_live": [
@@ -10641,6 +11039,177 @@
           "frame": "CCTV-17是一种＿＿，它身上有＿＿，最厉害的是它正在直播农业和农村的景象。"
         }
       ],
+      "ai": [
+        {
+          "title": "不演了！中国军用人形机器人公开亮相！",
+          "url": "https://www.bilibili.com/video/BV1bCk6zWEXL",
+          "dur": 45,
+          "site": "B站",
+          "brief": "AI科技：不演了！中国军用人形机器人公开亮相！",
+          "words": [
+            "机器人",
+            "公开",
+            "亮相"
+          ],
+          "frame": "「机器人」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
+        },
+        {
+          "title": "【用小学知识学懂AI】《涌现系列》第二集：从大模型到智能体的发展过程中，涌现出哪些命名规则？",
+          "url": "https://www.bilibili.com/video/BV1cCkrzVEvB",
+          "dur": 1111,
+          "site": "B站",
+          "brief": "AI科技：【用小学知识学懂AI】《涌现系列》第二集：从大模型到智能体的发展过程中，涌现出哪些命名规则？",
+          "words": [
+            "大模型",
+            "智能体",
+            "发展",
+            "命名规则",
+            "涌现",
+            "过程"
+          ],
+          "frame": "「大模型」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
+        },
+        {
+          "title": "人形机器兵：航展直接公开展示？与机器狗如何协同？",
+          "url": "https://www.bilibili.com/video/BV1qokCzGEYg",
+          "dur": 125,
+          "site": "B站",
+          "brief": "AI科技：人形机器兵：航展直接公开展示？与机器狗如何协同？",
+          "words": [
+            "机器兵",
+            "航展",
+            "展示",
+            "机器狗",
+            "协同"
+          ],
+          "frame": "「机器兵」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
+        },
+        {
+          "title": "山东大学机器人中心 | 人形/四足/轮足机器人征战首届CMG机器人登泰山大赛",
+          "url": "https://www.bilibili.com/video/BV1eKkxzpERh",
+          "dur": 266,
+          "site": "B站",
+          "brief": "AI科技：山东大学机器人中心 | 人形/四足/轮足机器人征战首届CMG机器人登泰山大赛",
+          "words": [
+            "机器人",
+            "山东大学",
+            "登泰山",
+            "比赛"
+          ],
+          "frame": "「机器人」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
+        },
+        {
+          "title": "台湾新闻报道：恐怖！大陆亮相人形机械兵，能匍匐前进放置爆破物",
+          "url": "https://www.bilibili.com/video/BV1X4kpz3E75",
+          "dur": 90,
+          "site": "B站",
+          "brief": "AI科技：台湾新闻报道：恐怖！大陆亮相人形机械兵，能匍匐前进放置爆破物",
+          "words": [
+            "机械兵",
+            "匍匐前进",
+            "放置",
+            "爆破物"
+          ],
+          "frame": "「机械兵」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
+        }
+      ],
+      "edu_math": [
+        {
+          "title": "三年级暑假数学思维训练要抓紧，数学开窍推荐一本的数学思维训练",
+          "url": "https://www.bilibili.com/video/BV1qqkHz1EBA",
+          "dur": 83,
+          "site": "B站",
+          "brief": "数学：三年级暑假数学思维训练要抓紧，数学开窍推荐一本的数学思维训练",
+          "words": [
+            "小明",
+            "卡片",
+            "翻看",
+            "发现",
+            "数学题",
+            "开心"
+          ],
+          "frame": "「小明」讲的是＿＿，生活中可以用来＿＿，我学会了＿＿。"
+        },
+        {
+          "title": "1到5的认识｜一年级数学：认识数字1到5、数字儿歌、一个一个地数、数到几就用几来表示、看东西说数字、看数字说是几｜5以内数的认识 幼小衔接 小学数学动画",
+          "url": "https://www.bilibili.com/video/BV1MV1kzeEB2",
+          "dur": 258,
+          "site": "B站",
+          "brief": "数学：1到5的认识｜一年级数学：认识数字1到5、数字儿歌、一个一个地数、数到几就用几来表示、看东西说数字、看数字说是几｜5以内数的认识 幼小衔接 小学数学动画",
+          "words": [
+            "小猫",
+            "卡片",
+            "一个",
+            "数数",
+            "数字",
+            "表示"
+          ],
+          "frame": "「小猫」讲的是＿＿，生活中可以用来＿＿，我学会了＿＿。"
+        }
+      ],
+      "edu_science": [
+        {
+          "title": "为什么打喷嚏时会闭眼？",
+          "url": "https://www.bilibili.com/video/BV1KYJM6pEXD",
+          "dur": 66,
+          "site": "B站",
+          "brief": "自然科学：为什么打喷嚏时会闭眼？",
+          "words": [
+            "喷嚏",
+            "眼睛",
+            "紧闭",
+            "空气",
+            "进入",
+            "鼻子"
+          ],
+          "frame": "「喷嚏」是怎么来的？因为＿＿，所以＿＿，真有趣。"
+        },
+        {
+          "title": "少儿百科《为什么花粉会引起打喷嚏？》",
+          "url": "https://www.bilibili.com/video/BV1YGGm6XE7Y",
+          "dur": 69,
+          "site": "B站",
+          "brief": "自然科学：少儿百科《为什么花粉会引起打喷嚏？》"
+        }
+      ],
+      "edu_english": [
+        {
+          "title": "磨耳朵短片·100秒",
+          "url": "https://m.iqiyi.com/v_1udm05p3uqw.html",
+          "dur": 100,
+          "site": "爱奇艺",
+          "brief": "英语绘本磨耳朵：磨耳朵短片·100秒",
+          "words": [
+            "小熊",
+            "耳朵",
+            "听故事",
+            "绘本",
+            "读英语",
+            "学单词"
+          ],
+          "frame": "今天学了「小熊」，它的意思是＿＿，我会用它说＿＿。",
+          "tvid": "6621578263940100",
+          "orient": "h"
+        },
+        {
+          "title": "磨耳朵短片·15秒",
+          "url": "https://m.iqiyi.com/v_msm0fab474.html",
+          "dur": 15,
+          "site": "爱奇艺",
+          "brief": "英语绘本磨耳朵：磨耳朵短片·15秒",
+          "words": [
+            "小熊",
+            "耳机",
+            "听故事",
+            "绘本",
+            "英语",
+            "学习"
+          ],
+          "frame": "今天学了「小熊」，它的意思是＿＿，我会用它说＿＿。",
+          "tvid": "2336408305153900",
+          "orient": "h"
+        }
+      ],
       "mech": [
         {
           "title": "山东漫咖传媒有限公司：红绿灯工作原理动画",
@@ -10868,7 +11437,8 @@
             "装备",
             "行动"
           ],
-          "frame": "「机器狗」是一种＿＿，它身上有＿＿，最厉害的是＿＿。"
+          "frame": "「机器狗」是一种＿＿，它身上有＿＿，最厉害的是＿＿。",
+          "orient": "h"
         }
       ]
     },
@@ -10925,180 +11495,6 @@
             "织布"
           ],
           "frame": "「孙思邈」是一位＿＿，他做过＿＿，最让我佩服的是＿＿。"
-        }
-      ],
-      "ai": [
-        {
-          "title": "具身智能算法工程师，有未来吗？",
-          "url": "https://www.bilibili.com/video/BV1eAkWz2Ewq",
-          "dur": 90,
-          "site": "B站",
-          "brief": "AI科技：具身智能算法工程师，有未来吗？",
-          "words": [
-            "工程师",
-            "AI科技",
-            "算法",
-            "未来"
-          ],
-          "frame": "「工程师」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
-        },
-        {
-          "title": "9527又来搞事情啦！AI实验科幻短片-一次选择引发的灾难",
-          "url": "https://www.bilibili.com/video/BV1qdkpzHE2Z",
-          "dur": 265,
-          "site": "B站",
-          "brief": "AI科技：9527又来搞事情啦！AI实验科幻短片-一次选择引发的灾难",
-          "words": [
-            "机器人",
-            "做出选择",
-            "引发灾难"
-          ],
-          "frame": "「机器人」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
-        },
-        {
-          "title": "车企跨界押注AI具身智能，产业资本布局的底层逻辑是什么？",
-          "url": "https://www.bilibili.com/video/BV1k2kpztENk",
-          "dur": 50,
-          "site": "B站",
-          "brief": "AI科技：车企跨界押注AI具身智能，产业资本布局的底层逻辑是什么？",
-          "words": [
-            "车企",
-            "AI具身智能",
-            "押注",
-            "产业资本",
-            "布局",
-            "底层逻辑"
-          ],
-          "frame": "「车企」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
-        },
-        {
-          "title": "中国人形机器人已经nextlevel？日媒报道中国机器人迅猛发展的现状，甚至强到开始出口管制。",
-          "url": "https://www.bilibili.com/video/BV1DukyzAEDm",
-          "dur": 247,
-          "site": "B站",
-          "brief": "AI科技：中国人形机器人已经nextlevel？日媒报道中国机器人迅猛发展的现状，甚至强到开始出口管制。",
-          "words": [
-            "机器人",
-            "中国造",
-            "跑得快",
-            "出口管",
-            "AI技术",
-            "日媒说"
-          ],
-          "frame": "「机器人」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
-        },
-        {
-          "title": "中国人形机器兵首秀！未来已来？",
-          "url": "https://www.bilibili.com/video/BV191kvz2EHB",
-          "dur": 219,
-          "site": "B站",
-          "brief": "AI科技：中国人形机器兵首秀！未来已来？",
-          "words": [
-            "机器兵",
-            "AI科技",
-            "展示",
-            "舞台",
-            "动作",
-            "未来"
-          ],
-          "frame": "「机器兵」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
-        }
-      ],
-      "edu_math": [
-        {
-          "title": "加减法的初步认识｜一年级数学：合起来用加法、去掉用减法、认识加号减号等号、读写加减法算式｜加法和减法的区别 什么时候用加法 5以内加减法 小学数学动画",
-          "url": "https://www.bilibili.com/video/BV11VkkzQEa5",
-          "dur": 285,
-          "site": "B站",
-          "brief": "数学：加减法的初步认识｜一年级数学：合起来用加法、去掉用减法、认识加号减号等号、读写加减法算式｜加法和减法的区别 什么时候用加法 5以内加减法 小学数学动画"
-        },
-        {
-          "title": "相邻数｜一年级数学 生活中的数：挨着的两个数叫相邻数、退一格少1跳一格多1、相邻的两个数相差1、知道两边猜中间、知道中间找两边｜找相邻数 幼小衔接 小学数学动画",
-          "url": "https://www.bilibili.com/video/BV1xjkHzFEsK",
-          "dur": 183,
-          "site": "B站",
-          "brief": "数学：相邻数｜一年级数学 生活中的数：挨着的两个数叫相邻数、退一格少1跳一格多1、相邻的两个数相差1、知道两边猜中间、知道中间找两边｜找相邻数 幼小衔接 小学数学动画",
-          "words": [
-            "小猫",
-            "跳格",
-            "退格",
-            "相差1",
-            "猜中间",
-            "找两边"
-          ],
-          "frame": "「小猫」讲的是＿＿，生活中可以用来＿＿，我学会了＿＿。"
-        }
-      ],
-      "edu_science": [
-        {
-          "title": "科普知识",
-          "url": "https://www.bilibili.com/video/BV1YPkHzMEHg",
-          "dur": 114,
-          "site": "B站",
-          "brief": "自然科学：科普知识",
-          "words": [
-            "小猫头鹰",
-            "眼睛",
-            "看东西",
-            "很清楚",
-            "夜晚",
-            "捉老鼠"
-          ],
-          "frame": "「小猫头鹰」是怎么来的？因为＿＿，所以＿＿，真有趣。"
-        },
-        {
-          "title": "儿童百科知识动画《轮船为什么不会沉下去》",
-          "url": "https://www.bilibili.com/video/BV1j9Q2BWEeM",
-          "dur": 86,
-          "site": "B站",
-          "brief": "自然科学：儿童百科知识动画《轮船为什么不会沉下去》",
-          "words": [
-            "轮船",
-            "浮在水上",
-            "船体",
-            "空心",
-            "重物",
-            "不会沉"
-          ],
-          "frame": "「轮船」是怎么来的？因为＿＿，所以＿＿，真有趣。"
-        }
-      ],
-      "edu_english": [
-        {
-          "title": "磨耳朵短片·16秒",
-          "url": "https://m.iqiyi.com/v_1ky3yyoucvk.html",
-          "dur": 16,
-          "site": "爱奇艺",
-          "brief": "英语绘本磨耳朵：磨耳朵短片·16秒",
-          "words": [
-            "绘本故事",
-            "小耳朵",
-            "听一听",
-            "故事里",
-            "英语说",
-            "开心学"
-          ],
-          "frame": "今天学了「绘本故事」，它的意思是＿＿，我会用它说＿＿。",
-          "tvid": "5903639829953500",
-          "orient": "h"
-        },
-        {
-          "title": "磨耳朵短片·30秒",
-          "url": "https://m.iqiyi.com/v_jmb5tks10s.html",
-          "dur": 30,
-          "site": "爱奇艺",
-          "brief": "英语绘本磨耳朵：磨耳朵短片·30秒",
-          "words": [
-            "小熊",
-            "耳机",
-            "听故事",
-            "绘本",
-            "英语",
-            "学习"
-          ],
-          "frame": "今天学了「小熊」，它的意思是＿＿，我会用它说＿＿。",
-          "tvid": "2077308736392000",
-          "orient": "h"
         }
       ],
       "cctv_live": [
@@ -11383,6 +11779,180 @@
           "frame": "CCTV-17是一种＿＿，它身上有＿＿，最厉害的是＿＿。"
         }
       ],
+      "ai": [
+        {
+          "title": "具身智能算法工程师，有未来吗？",
+          "url": "https://www.bilibili.com/video/BV1eAkWz2Ewq",
+          "dur": 90,
+          "site": "B站",
+          "brief": "AI科技：具身智能算法工程师，有未来吗？",
+          "words": [
+            "工程师",
+            "AI科技",
+            "算法",
+            "未来"
+          ],
+          "frame": "「工程师」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
+        },
+        {
+          "title": "9527又来搞事情啦！AI实验科幻短片-一次选择引发的灾难",
+          "url": "https://www.bilibili.com/video/BV1qdkpzHE2Z",
+          "dur": 265,
+          "site": "B站",
+          "brief": "AI科技：9527又来搞事情啦！AI实验科幻短片-一次选择引发的灾难",
+          "words": [
+            "机器人",
+            "做出选择",
+            "引发灾难"
+          ],
+          "frame": "「机器人」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
+        },
+        {
+          "title": "车企跨界押注AI具身智能，产业资本布局的底层逻辑是什么？",
+          "url": "https://www.bilibili.com/video/BV1k2kpztENk",
+          "dur": 50,
+          "site": "B站",
+          "brief": "AI科技：车企跨界押注AI具身智能，产业资本布局的底层逻辑是什么？",
+          "words": [
+            "车企",
+            "AI具身智能",
+            "押注",
+            "产业资本",
+            "布局",
+            "底层逻辑"
+          ],
+          "frame": "「车企」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
+        },
+        {
+          "title": "中国人形机器人已经nextlevel？日媒报道中国机器人迅猛发展的现状，甚至强到开始出口管制。",
+          "url": "https://www.bilibili.com/video/BV1DukyzAEDm",
+          "dur": 247,
+          "site": "B站",
+          "brief": "AI科技：中国人形机器人已经nextlevel？日媒报道中国机器人迅猛发展的现状，甚至强到开始出口管制。",
+          "words": [
+            "机器人",
+            "中国造",
+            "跑得快",
+            "出口管",
+            "AI技术",
+            "日媒说"
+          ],
+          "frame": "「机器人」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
+        },
+        {
+          "title": "中国人形机器兵首秀！未来已来？",
+          "url": "https://www.bilibili.com/video/BV191kvz2EHB",
+          "dur": 219,
+          "site": "B站",
+          "brief": "AI科技：中国人形机器兵首秀！未来已来？",
+          "words": [
+            "机器兵",
+            "AI科技",
+            "展示",
+            "舞台",
+            "动作",
+            "未来"
+          ],
+          "frame": "「机器兵」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
+        }
+      ],
+      "edu_math": [
+        {
+          "title": "加减法的初步认识｜一年级数学：合起来用加法、去掉用减法、认识加号减号等号、读写加减法算式｜加法和减法的区别 什么时候用加法 5以内加减法 小学数学动画",
+          "url": "https://www.bilibili.com/video/BV11VkkzQEa5",
+          "dur": 285,
+          "site": "B站",
+          "brief": "数学：加减法的初步认识｜一年级数学：合起来用加法、去掉用减法、认识加号减号等号、读写加减法算式｜加法和减法的区别 什么时候用加法 5以内加减法 小学数学动画"
+        },
+        {
+          "title": "相邻数｜一年级数学 生活中的数：挨着的两个数叫相邻数、退一格少1跳一格多1、相邻的两个数相差1、知道两边猜中间、知道中间找两边｜找相邻数 幼小衔接 小学数学动画",
+          "url": "https://www.bilibili.com/video/BV1xjkHzFEsK",
+          "dur": 183,
+          "site": "B站",
+          "brief": "数学：相邻数｜一年级数学 生活中的数：挨着的两个数叫相邻数、退一格少1跳一格多1、相邻的两个数相差1、知道两边猜中间、知道中间找两边｜找相邻数 幼小衔接 小学数学动画",
+          "words": [
+            "小猫",
+            "跳格",
+            "退格",
+            "相差1",
+            "猜中间",
+            "找两边"
+          ],
+          "frame": "「小猫」讲的是＿＿，生活中可以用来＿＿，我学会了＿＿。"
+        }
+      ],
+      "edu_science": [
+        {
+          "title": "科普知识",
+          "url": "https://www.bilibili.com/video/BV1YPkHzMEHg",
+          "dur": 114,
+          "site": "B站",
+          "brief": "自然科学：科普知识",
+          "words": [
+            "小猫头鹰",
+            "眼睛",
+            "看东西",
+            "很清楚",
+            "夜晚",
+            "捉老鼠"
+          ],
+          "frame": "「小猫头鹰」是怎么来的？因为＿＿，所以＿＿，真有趣。"
+        },
+        {
+          "title": "儿童百科知识动画《轮船为什么不会沉下去》",
+          "url": "https://www.bilibili.com/video/BV1j9Q2BWEeM",
+          "dur": 86,
+          "site": "B站",
+          "brief": "自然科学：儿童百科知识动画《轮船为什么不会沉下去》",
+          "words": [
+            "轮船",
+            "浮在水上",
+            "船体",
+            "空心",
+            "重物",
+            "不会沉"
+          ],
+          "frame": "「轮船」是怎么来的？因为＿＿，所以＿＿，真有趣。"
+        }
+      ],
+      "edu_english": [
+        {
+          "title": "磨耳朵短片·16秒",
+          "url": "https://m.iqiyi.com/v_1ky3yyoucvk.html",
+          "dur": 16,
+          "site": "爱奇艺",
+          "brief": "英语绘本磨耳朵：磨耳朵短片·16秒",
+          "words": [
+            "绘本故事",
+            "小耳朵",
+            "听一听",
+            "故事里",
+            "英语说",
+            "开心学"
+          ],
+          "frame": "今天学了「绘本故事」，它的意思是＿＿，我会用它说＿＿。",
+          "tvid": "5903639829953500",
+          "orient": "h"
+        },
+        {
+          "title": "磨耳朵短片·30秒",
+          "url": "https://m.iqiyi.com/v_jmb5tks10s.html",
+          "dur": 30,
+          "site": "爱奇艺",
+          "brief": "英语绘本磨耳朵：磨耳朵短片·30秒",
+          "words": [
+            "小熊",
+            "耳机",
+            "听故事",
+            "绘本",
+            "英语",
+            "学习"
+          ],
+          "frame": "今天学了「小熊」，它的意思是＿＿，我会用它说＿＿。",
+          "tvid": "2077308736392000",
+          "orient": "h"
+        }
+      ],
       "mech": [
         {
           "title": "拉链终结者，单手就能轻松拉上拉链，原理是什么？",
@@ -11619,747 +12189,6 @@
           ],
           "frame": "「冻伤」是一种＿＿，它身上有＿＿，最厉害的是＿＿。",
           "orient": "h"
-        }
-      ]
-    },
-    "2026-12-04": {
-      "edu_chinese": [
-        {
-          "title": "【一年级语文】重点知识课堂笔记",
-          "url": "https://www.bilibili.com/video/BV1vyPDzFEWy",
-          "dur": 188,
-          "site": "B站",
-          "brief": "语文：【一年级语文】重点知识课堂笔记",
-          "words": [
-            "小猫",
-            "书本",
-            "翻开",
-            "学习",
-            "知识",
-            "记下来"
-          ],
-          "frame": "小猫喜欢看＿＿，它把书本＿＿，里面有很多有趣的知识，小猫都记下来了。"
-        },
-        {
-          "title": "《神笔马良》寓言故事",
-          "url": "https://www.bilibili.com/video/BV1zJPYzpEeB",
-          "dur": 322,
-          "site": "B站",
-          "brief": "语文：《神笔马良》寓言故事",
-          "words": [
-            "马良",
-            "神笔",
-            "画画",
-            "画龙",
-            "说话",
-            "森林"
-          ],
-          "frame": "这个故事叫「马良」，它的意思是＿＿，我学会了＿＿。"
-        }
-      ],
-      "scientist": [
-        {
-          "title": "墨子，中国古代最接近科学家的人。",
-          "url": "https://www.bilibili.com/video/BV1E4xd6pEEw",
-          "dur": 363,
-          "site": "B站",
-          "brief": "今日科学家·墨子：墨子，中国古代最接近科学家的人。",
-          "words": [
-            "墨子",
-            "古代",
-            "科学家",
-            "观察",
-            "研究",
-            "发明"
-          ],
-          "frame": "「墨子」是一位＿＿，他做过＿＿，最让我佩服的是＿＿。"
-        }
-      ],
-      "ai": [
-        {
-          "title": "让朋友去家里取电脑，看机器人怎么“招待”她",
-          "url": "https://www.bilibili.com/video/BV1yZ17z4E9e",
-          "dur": 189,
-          "site": "B站",
-          "brief": "AI科技：让朋友去家里取电脑，看机器人怎么“招待”她",
-          "words": [
-            "机器人",
-            "朋友",
-            "家里",
-            "电脑",
-            "招待",
-            "取走"
-          ],
-          "frame": "「机器人」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
-        },
-        {
-          "title": "吕礼诗：机器狗都要设出海的门槛了，为什么要出口管制？机器人博弈解析",
-          "url": "https://www.bilibili.com/video/BV1Kk1ezrEQR",
-          "dur": 444,
-          "site": "B站",
-          "brief": "AI科技：吕礼诗：机器狗都要设出海的门槛了，为什么要出口管制？机器人博弈解析",
-          "words": [
-            "机器狗",
-            "设门槛",
-            "出口管制",
-            "AI科技"
-          ],
-          "frame": "「机器狗」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
-        },
-        {
-          "title": "【中英字幕】带全家来中国，第一站爬长城！机器狗、糖葫芦、缆车，还有长城脚下的鸡肉三明治",
-          "url": "https://www.bilibili.com/video/BV1LW1ez9ErN",
-          "dur": 88,
-          "site": "B站",
-          "brief": "AI科技：【中英字幕】带全家来中国，第一站爬长城！机器狗、糖葫芦、缆车，还有长城脚下的鸡肉三明治",
-          "words": [
-            "全家",
-            "机器狗",
-            "长城",
-            "缆车",
-            "糖葫芦",
-            "三明治"
-          ],
-          "frame": "「全家」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
-        },
-        {
-          "title": "机器人也能爬山？！",
-          "url": "https://www.bilibili.com/video/BV1Ub1TzvEU2",
-          "dur": 139,
-          "site": "B站",
-          "brief": "AI科技：机器人也能爬山？！",
-          "words": [
-            "机器人",
-            "爬山",
-            "AI科技"
-          ],
-          "frame": "「机器人」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。",
-          "orient": "v"
-        },
-        {
-          "title": "铃木自研【机器人之足】2027年2月起出货",
-          "url": "https://www.bilibili.com/video/BV1Kk1ezrEoG",
-          "dur": 99,
-          "site": "B站",
-          "brief": "AI科技：铃木自研【机器人之足】2027年2月起出货",
-          "words": [
-            "机器人",
-            "铃木",
-            "自研",
-            "科技",
-            "足部",
-            "出货"
-          ],
-          "frame": "「机器人」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
-        }
-      ],
-      "edu_math": [
-        {
-          "title": "认识钟表｜一年级数学：整点和半点、认识钟面、分清时针和分针、两步看钟、几点整几点半｜怎么看钟表 看时间 认识时间 整时和半时 小学数学动画 儿童数学启蒙",
-          "url": "https://www.bilibili.com/video/BV1SB1VzXEis",
-          "dur": 376,
-          "site": "B站",
-          "brief": "数学：认识钟表｜一年级数学：整点和半点、认识钟面、分清时针和分针、两步看钟、几点整几点半｜怎么看钟表 看时间 认识时间 整时和半时 小学数学动画 儿童数学启蒙",
-          "words": [
-            "钟表",
-            "钟面",
-            "时针",
-            "分针",
-            "整点",
-            "半点"
-          ],
-          "frame": "「钟表」讲的是＿＿，生活中可以用来＿＿，我学会了＿＿。"
-        },
-        {
-          "title": "平均分和除法｜二年级数学：一个一个地分、每份同样多、认识除号、读写除法算式、用乘法想除法｜认识除法 除法的初步认识 什么是平均分 小学数学动画 儿童数学启蒙",
-          "url": "https://www.bilibili.com/video/BV1Mf1yz6EL9",
-          "dur": 297,
-          "site": "B站",
-          "brief": "数学：平均分和除法｜二年级数学：一个一个地分、每份同样多、认识除号、读写除法算式、用乘法想除法｜认识除法 除法的初步认识 什么是平均分 小学数学动画 儿童数学启蒙",
-          "words": [
-            "小明",
-            "苹果",
-            "切分",
-            "除号",
-            "算式",
-            "乘法"
-          ],
-          "frame": "「小明」讲的是＿＿，生活中可以用来＿＿，我学会了＿＿。"
-        }
-      ],
-      "edu_science": [
-        {
-          "title": "儿童百科知识动画《为什么气球会飞上天》",
-          "url": "https://www.bilibili.com/video/BV1aPkcBZEVm",
-          "dur": 77,
-          "site": "B站",
-          "brief": "自然科学：儿童百科知识动画《为什么气球会飞上天》",
-          "words": [
-            "气球",
-            "飞上天",
-            "空气",
-            "上升",
-            "重量"
-          ],
-          "frame": "「气球」是怎么来的？因为＿＿，所以＿＿，真有趣。"
-        },
-        {
-          "title": "少儿科普动画《喵喵队：身体里的为什么》放屁的气体从哪里来？",
-          "url": "https://www.bilibili.com/video/BV1qQeM6uEpF",
-          "dur": 203,
-          "site": "B站",
-          "brief": "自然科学：少儿科普动画《喵喵队：身体里的为什么》放屁的气体从哪里来？",
-          "words": [
-            "喵喵队",
-            "身体里",
-            "放屁",
-            "气体",
-            "哪里来"
-          ],
-          "frame": "「喵喵队」是怎么来的？因为＿＿，所以＿＿，真有趣。"
-        }
-      ],
-      "edu_english": [
-        {
-          "title": "磨耳朵短片·54秒",
-          "url": "https://m.iqiyi.com/v_pgfanxnp48.html",
-          "dur": 54,
-          "site": "爱奇艺",
-          "brief": "英语绘本磨耳朵：磨耳朵短片·54秒",
-          "words": [
-            "小熊",
-            "耳朵",
-            "音乐盒",
-            "转动",
-            "跳舞",
-            "快乐"
-          ],
-          "frame": "小熊有一对＿＿，它喜欢听＿＿，当音乐盒被＿＿时，小熊就会＿＿起来，非常＿＿。",
-          "tvid": "2632407503264900",
-          "orient": "h"
-        },
-        {
-          "title": "磨耳朵短片·41秒",
-          "url": "https://m.iqiyi.com/v_2frny7qk95g.html",
-          "dur": 41,
-          "site": "爱奇艺",
-          "brief": "英语绘本磨耳朵：磨耳朵短片·41秒",
-          "words": [
-            "小熊",
-            "耳朵",
-            "听故事",
-            "绘本",
-            "英语"
-          ],
-          "frame": "小熊的耳朵很特别，它喜欢听＿＿，尤其是英语绘本里的故事，最厉害的是它通过听来学习英语，这就是所谓的＿＿。",
-          "tvid": "8970319866054200",
-          "orient": "h"
-        }
-      ],
-      "cctv_live": [
-        {
-          "title": "CCTV-1 综合",
-          "url": "https://tv.cctv.com/live/cctv1/?spm=C28340.PALq7Iyxwdh3.ExidtyEJcS5K.1",
-          "dur": null,
-          "site": "央视",
-          "brief": "CCTV-1 综合：正在直播，点开即看",
-          "words": [
-            "电视直播",
-            "打开电视",
-            "观看节目"
-          ],
-          "frame": "「电视直播」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "CCTV-2 财经",
-          "url": "https://tv.cctv.com/live/cctv2/",
-          "dur": null,
-          "site": "央视",
-          "brief": "CCTV-2 财经：正在直播，点开即看",
-          "words": [
-            "CCTV2",
-            "财经",
-            "直播",
-            "点开"
-          ],
-          "frame": "「CCTV2」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "CCTV-3 综艺",
-          "url": "https://tv.cctv.com/live/cctv3/",
-          "dur": null,
-          "site": "央视",
-          "brief": "CCTV-3 综艺：正在直播，点开即看",
-          "words": [
-            "电视直播",
-            "CCTV3",
-            "点开",
-            "看节目"
-          ],
-          "frame": "「电视直播」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "CCTV-4 中文国际（亚）",
-          "url": "https://tv.cctv.com/live/cctv4/",
-          "dur": null,
-          "site": "央视",
-          "brief": "CCTV-4 中文国际（亚）：正在直播，点开即看",
-          "words": [
-            "CCTV4",
-            "直播",
-            "点开",
-            "国际",
-            "频道"
-          ],
-          "frame": "CCTV-4 是一个 ＿＿，它身上有 ＿＿，最厉害的是 ＿＿。"
-        },
-        {
-          "title": "CCTV-4 中文国际（欧）",
-          "url": "https://tv.cctv.com/live/cctveurope/",
-          "dur": null,
-          "site": "央视",
-          "brief": "CCTV-4 中文国际（欧）：正在直播，点开即看",
-          "words": [
-            "CCTV4",
-            "直播",
-            "点开"
-          ],
-          "frame": "「CCTV4」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "CCTV-4 中文国际（美）",
-          "url": "https://tv.cctv.com/live/cctvamerica/",
-          "dur": null,
-          "site": "央视",
-          "brief": "CCTV-4 中文国际（美）：正在直播，点开即看",
-          "words": [
-            "CCTV4",
-            "直播",
-            "点开",
-            "国际",
-            "频道"
-          ],
-          "frame": "CCTV-4 是一个 ＿＿，它 ＿＿，点开 ＿＿就可以 ＿＿，它是一个 ＿＿的 ＿＿。"
-        },
-        {
-          "title": "CCTV-5 体育",
-          "url": "https://tv.cctv.com/live/cctv5/",
-          "dur": null,
-          "site": "央视",
-          "brief": "CCTV-5 体育：正在直播，点开即看",
-          "words": [
-            "电视直播",
-            "CCTV5",
-            "体育节目",
-            "点开",
-            "观看"
-          ],
-          "frame": "「电视直播」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "CCTV-5+ 体育赛事",
-          "url": "https://tv.cctv.com/live/cctv5plus/",
-          "dur": null,
-          "site": "央视",
-          "brief": "CCTV-5+ 体育赛事：正在直播，点开即看",
-          "words": [
-            "CCTV5+",
-            "直播",
-            "点开"
-          ],
-          "frame": "CCTV-5+是一种＿＿，它身上有＿＿，最厉害的是＿＿。"
-        },
-        {
-          "title": "CCTV-6 电影",
-          "url": "https://tv.cctv.com/live/cctv6/",
-          "dur": null,
-          "site": "央视",
-          "brief": "CCTV-6 电影：正在直播，点开即看",
-          "words": [
-            "电影频道",
-            "直播中",
-            "点开看"
-          ],
-          "frame": "「电影频道」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "CCTV-7 国防军事",
-          "url": "https://tv.cctv.com/live/cctv7/",
-          "dur": null,
-          "site": "央视",
-          "brief": "CCTV-7 国防军事：正在直播，点开即看",
-          "words": [
-            "电视直播",
-            "国防军事",
-            "点开看"
-          ],
-          "frame": "「电视直播」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "CCTV-8 电视剧",
-          "url": "https://tv.cctv.com/live/cctv8/",
-          "dur": null,
-          "site": "央视",
-          "brief": "CCTV-8 电视剧：正在直播，点开即看",
-          "words": [
-            "CCTV8",
-            "电视剧",
-            "直播",
-            "点开"
-          ],
-          "frame": "「CCTV8」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "CCTV-9 纪录",
-          "url": "https://tv.cctv.com/live/cctvjilu/",
-          "dur": null,
-          "site": "央视",
-          "brief": "CCTV-9 纪录：正在直播，点开即看",
-          "words": [
-            "CCTV9",
-            "直播",
-            "点开"
-          ],
-          "frame": "「CCTV9」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "CCTV-10 科教",
-          "url": "https://tv.cctv.com/live/cctv10/",
-          "dur": null,
-          "site": "央视",
-          "brief": "CCTV-10 科教：正在直播，点开即看",
-          "words": [
-            "电视直播",
-            "屏幕亮了",
-            "手指一点",
-            "画面出现",
-            "科普知识",
-            "讲解详细"
-          ],
-          "frame": "「电视直播」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "CCTV-11 戏曲",
-          "url": "https://tv.cctv.com/live/cctv11/",
-          "dur": null,
-          "site": "央视",
-          "brief": "CCTV-11 戏曲：正在直播，点开即看",
-          "words": [
-            "戏曲直播",
-            "CCTV11",
-            "点开看"
-          ],
-          "frame": "「戏曲直播」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "CCTV-12 社会与法",
-          "url": "https://tv.cctv.com/live/cctv12/",
-          "dur": null,
-          "site": "央视",
-          "brief": "CCTV-12 社会与法：正在直播，点开即看",
-          "words": [
-            "电视直播",
-            "CCTV12",
-            "社会与法",
-            "点开看"
-          ],
-          "frame": "「电视直播」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "CCTV-13 新闻",
-          "url": "https://tv.cctv.com/live/cctv13/",
-          "dur": null,
-          "site": "央视",
-          "brief": "CCTV-13 新闻：正在直播，点开即看",
-          "words": [
-            "电视直播",
-            "屏幕亮了",
-            "新闻播报"
-          ],
-          "frame": "「电视直播」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "CCTV-14 少儿",
-          "url": "https://tv.cctv.com/live/cctvchild/",
-          "dur": null,
-          "site": "央视",
-          "brief": "CCTV-14 少儿：正在直播，点开即看"
-        },
-        {
-          "title": "CCTV-15 音乐",
-          "url": "https://tv.cctv.com/live/cctv15/",
-          "dur": null,
-          "site": "央视",
-          "brief": "CCTV-15 音乐：正在直播，点开即看",
-          "words": [
-            "CCTV15",
-            "音乐台",
-            "正在直播",
-            "点开看"
-          ],
-          "frame": "「CCTV15」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "CCTV-16 奥林匹克",
-          "url": "https://tv.cctv.com/live/cctv16/",
-          "dur": null,
-          "site": "央视",
-          "brief": "CCTV-16 奥林匹克：正在直播，点开即看",
-          "words": [
-            "电视直播",
-            "运动员",
-            "比赛项目",
-            "精彩瞬间",
-            "观看"
-          ],
-          "frame": "「电视直播」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "CCTV-17 农业农村",
-          "url": "https://tv.cctv.com/live/cctv17/",
-          "dur": null,
-          "site": "央视",
-          "brief": "CCTV-17 农业农村：正在直播，点开即看",
-          "words": [
-            "CCTV17",
-            "直播",
-            "点开"
-          ],
-          "frame": "CCTV-17是一种＿＿，它身上有＿＿，最厉害的是＿＿。"
-        }
-      ],
-      "mech": [
-        {
-          "title": "加一根导线将灯泡变成二极管，电子管原来如此简单！电子管的发明与工作原理",
-          "url": "https://www.bilibili.com/video/BV1sU4y1C744",
-          "dur": 329,
-          "site": "B站",
-          "brief": "机械原理：加一根导线将灯泡变成二极管，电子管原来如此简单！电子管的发明与工作原理",
-          "words": [
-            "灯泡",
-            "导线",
-            "二极管",
-            "电子管",
-            "发明",
-            "原理"
-          ],
-          "frame": "「灯泡」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "拆解45块钱的轨道插座，结果很意外很意外",
-          "url": "https://www.bilibili.com/video/BV16wcteuEWZ",
-          "dur": 232,
-          "site": "B站",
-          "brief": "机械原理：拆解45块钱的轨道插座，结果很意外很意外",
-          "words": [
-            "轨道插座",
-            "拆解",
-            "机械原理"
-          ],
-          "frame": "「轨道插座」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "2分钟揭秘核电池的工作原理，真能续航上百年？",
-          "url": "https://www.bilibili.com/video/BV1hNQNYiE85",
-          "dur": 160,
-          "site": "B站",
-          "brief": "机械原理：2分钟揭秘核电池的工作原理，真能续航上百年？",
-          "words": [
-            "核电池",
-            "工作原理",
-            "机械原理",
-            "续航",
-            "上百年",
-            "揭秘"
-          ],
-          "frame": "「核电池」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "一分钟看懂水龙头工作原理",
-          "url": "https://www.bilibili.com/video/BV1dG411L7cJ",
-          "dur": 79,
-          "site": "B站",
-          "brief": "机械原理：一分钟看懂水龙头工作原理",
-          "words": [
-            "水龙头",
-            "开关",
-            "转动",
-            "机械",
-            "原理",
-            "流出"
-          ],
-          "frame": "「水龙头」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "无电无发条，凭水实现全自动时钟，比摆钟早1900年，克特西比乌斯水钟工作原理",
-          "url": "https://www.bilibili.com/video/BV118CmBJEpF",
-          "dur": 199,
-          "site": "B站",
-          "brief": "机械原理：无电无发条，凭水实现全自动时钟，比摆钟早1900年，克特西比乌斯水钟工作原理",
-          "words": [
-            "水钟",
-            "机械",
-            "自动",
-            "流动",
-            "齿轮",
-            "转动"
-          ],
-          "frame": "「水钟」是＿＿，它能＿＿，我觉得＿＿。"
-        }
-      ],
-      "zskp": [
-        {
-          "title": "第74集丨3D动画演示电动车窗的工作原理",
-          "url": "https://www.bilibili.com/video/BV1Dr421n71Z",
-          "dur": 127,
-          "site": "B站",
-          "brief": "智识科普：第74集丨3D动画演示电动车窗的工作原理",
-          "words": [
-            "电动车窗",
-            "开关",
-            "按钮",
-            "电机",
-            "拉动",
-            "玻璃"
-          ],
-          "frame": "「电动车窗」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "第73集丨3D动画演示ABS防抱死制动系统的工作原理",
-          "url": "https://www.bilibili.com/video/BV1vD421j7ke",
-          "dur": 167,
-          "site": "B站",
-          "brief": "智识科普：第73集丨3D动画演示ABS防抱死制动系统的工作原理",
-          "words": [
-            "汽车",
-            "轮子",
-            "传感器",
-            "电脑",
-            "控制",
-            "刹车"
-          ],
-          "frame": "「汽车」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "第71集丨为什么自行车无法反向骑行？原来是棘轮机构原理",
-          "url": "https://www.bilibili.com/video/BV1UZ421h7KE",
-          "dur": 73,
-          "site": "B站",
-          "brief": "智识科普：第71集丨为什么自行车无法反向骑行？原来是棘轮机构原理",
-          "words": [
-            "自行车",
-            "棘轮机构",
-            "原理",
-            "无法",
-            "反向",
-            "骑行"
-          ],
-          "frame": "「自行车」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "第75集丨3D动画演示魔方的内部结构原理",
-          "url": "https://www.bilibili.com/video/BV12p421m7dR",
-          "dur": 93,
-          "site": "B站",
-          "brief": "智识科普：第75集丨3D动画演示魔方的内部结构原理",
-          "words": [
-            "魔方",
-            "小块",
-            "拼在一起",
-            "转起来",
-            "颜色块",
-            "转动"
-          ],
-          "frame": "「魔方」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "一匹马，六个成语，也许就是你一生的全过程！",
-          "url": "https://www.bilibili.com/video/BV1exap6iEED",
-          "dur": 60,
-          "site": "B站",
-          "brief": "智识科普：一匹马，六个成语，也许就是你一生的全过程！",
-          "words": [
-            "小马",
-            "学习",
-            "跌倒",
-            "爬起",
-            "成长",
-            "成功"
-          ],
-          "frame": "「小马」是＿＿，它能＿＿，我觉得＿＿。"
-        }
-      ],
-      "military": [
-        {
-          "title": "红𣄃29登场，2分钟双杀！中国防空反导底牌全公开",
-          "url": "https://www.bilibili.com/video/BV1M11iz7E77",
-          "dur": 148,
-          "site": "B站",
-          "brief": "军事科普：红𣄃29登场，2分钟双杀！中国防空反导底牌全公开",
-          "words": [
-            "红𣄃29",
-            "登场",
-            "2分钟",
-            "双杀",
-            "防空反导",
-            "底牌"
-          ],
-          "frame": "「红𣄃29」是一种＿＿，它身上有＿＿，最厉害的是＿＿。"
-        },
-        {
-          "title": "12.1中国：🪖攻击-11新画面曝光！直-20K上演“神兵天降”！轰-6K齐射导弹了！🎖️中国空军最新宣传片《寻根逐梦 砥砺奋飞》重磅发布",
-          "url": "https://www.bilibili.com/video/BV1zC1qzqEjz",
-          "dur": 198,
-          "site": "B站",
-          "brief": "军事科普：12.1中国：🪖攻击-11新画面曝光！直-20K上演“神兵天降”！轰-6K齐射导弹了！🎖️中国空军最新宣传片《寻根逐梦 砥砺奋飞》重磅发布",
-          "words": [
-            "攻击11",
-            "直20K",
-            "神兵天降",
-            "轰6K",
-            "导弹",
-            "齐射"
-          ],
-          "frame": "「攻击11」是一种＿＿，它身上有＿＿，最厉害的是＿＿。"
-        },
-        {
-          "title": "大量Kh-101导弹也击中了桥梁的另一部分。",
-          "url": "https://www.bilibili.com/video/BV17a16zkEWZ",
-          "dur": 56,
-          "site": "B站",
-          "brief": "军事科普：大量Kh-101导弹也击中了桥梁的另一部分。"
-        },
-        {
-          "title": "攻击11让印度陷入了焦虑，但赢学派马上拿出S400防空系统",
-          "url": "https://www.bilibili.com/video/BV1oZ1rzCE41",
-          "dur": 300,
-          "site": "B站",
-          "brief": "军事科普：攻击11让印度陷入了焦虑，但赢学派马上拿出S400防空系统",
-          "words": [
-            "攻击11",
-            "印度",
-            "焦虑",
-            "赢学派",
-            "S400",
-            "防空系统"
-          ],
-          "frame": "「攻击11」是一种＿＿，它身上有＿＿，最厉害的是＿＿。"
-        },
-        {
-          "title": "红箭10 反坦克导弹，是落后还是藏着杀招？",
-          "url": "https://www.bilibili.com/video/BV1c612zaELV",
-          "dur": 783,
-          "site": "B站",
-          "brief": "军事科普：红箭10 反坦克导弹，是落后还是藏着杀招？",
-          "words": [
-            "红箭10",
-            "导弹",
-            "发射筒",
-            "瞄准",
-            "锁定",
-            "坦克"
-          ],
-          "frame": "「红箭10」是一种＿＿，它身上有＿＿，最厉害的是＿＿。"
         }
       ]
     }
