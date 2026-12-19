@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19 20:38",
+  "generated": "2026-12-20 04:36",
   "cats": [
     {
       "key": "cctv_live",
@@ -77,6 +77,7 @@
     }
   ],
   "dates": [
+    "2026-12-20",
     "2026-12-19",
     "2026-12-18",
     "2026-12-17",
@@ -89,11 +90,671 @@
     "2026-12-10",
     "2026-12-09",
     "2026-12-08",
-    "2026-12-07",
-    "2026-12-06"
+    "2026-12-07"
   ],
   "data": {
+    "2026-12-20": {
+      "airshow": [
+        {
+          "title": "运20B首次飞行表演各种高难度机动震撼全场2026珠海航展",
+          "url": "https://www.bilibili.com/video/BV1uMCNzsEDL",
+          "dur": 325,
+          "site": "B站",
+          "brief": "珠海航展：运20B首次飞行表演各种高难度机动震撼全场2026珠海航展"
+        },
+        {
+          "title": "2026珠海航展 飞行表演队联合试飞 ①",
+          "url": "https://www.bilibili.com/video/BV1moCTzbEZp",
+          "dur": 158,
+          "site": "B站",
+          "brief": "珠海航展：2026珠海航展 飞行表演队联合试飞 ①"
+        },
+        {
+          "title": "305E亮相中国珠海航展，俄罗斯实战验证的直升机远程制导导弹，14.5公里外狙杀目标",
+          "url": "https://www.bilibili.com/video/BV1wrkrzyEuv",
+          "dur": 572,
+          "site": "B站",
+          "brief": "珠海航展：305E亮相中国珠海航展，俄罗斯实战验证的直升机远程制导导弹，14.5公里外狙杀目标"
+        },
+        {
+          "title": "歼-20A首次国际航展飞行表演！",
+          "url": "https://www.bilibili.com/video/BV14NkSz3EKY",
+          "dur": 31,
+          "site": "B站",
+          "brief": "珠海航展：歼-20A首次国际航展飞行表演！"
+        },
+        {
+          "title": "全部就位珠海航展介绍，陆海空新装备首秀首展多。军种兵器飞机、直升机、歼击机。看亮点有。明天7日开幕，第十六届航展。中国国际航空博览会科技。2026年12月5日。",
+          "url": "https://www.bilibili.com/video/BV1J1CPzgEy5",
+          "dur": 837,
+          "site": "B站",
+          "brief": "珠海航展：全部就位珠海航展介绍，陆海空新装备首秀首展多。军种兵器飞机、直升机、歼击机。看亮点有。明天7日开幕，第十六届航展。中国国际航空博览会科技。2026年12月5日。"
+        },
+        {
+          "title": "新型无人僚机亮相珠海航展，专给歼20提供空空导弹火力支援",
+          "url": "https://www.bilibili.com/video/BV1y11Cz8EBR",
+          "dur": 512,
+          "site": "B站",
+          "brief": "珠海航展：新型无人僚机亮相珠海航展，专给歼20提供空空导弹火力支援"
+        },
+        {
+          "title": "【配音】中国为歼-10C公开新型远程高超音速导弹",
+          "url": "https://www.bilibili.com/video/BV1RyCTzBEV5",
+          "dur": 271,
+          "site": "B站",
+          "brief": "珠海航展：【配音】中国为歼-10C公开新型远程高超音速导弹"
+        },
+        {
+          "title": "印防务频道：珠海航展上歼10c挂载新型导弹，这种导弹不能卖给巴基斯坦",
+          "url": "https://www.bilibili.com/video/BV1cKkpzdEQw",
+          "dur": 336,
+          "site": "B站",
+          "brief": "珠海航展：印防务频道：珠海航展上歼10c挂载新型导弹，这种导弹不能卖给巴基斯坦"
+        },
+        {
+          "title": "大国重器天地双鲨：歼-35×红旗G919蓝鲨同框首秀",
+          "url": "https://www.bilibili.com/video/BV1wxCTzDE6q",
+          "dur": 47,
+          "site": "B站",
+          "brief": "珠海航展：大国重器天地双鲨：歼-35×红旗G919蓝鲨同框首秀"
+        },
+        {
+          "title": "直-20T中国航展首秀！可以挂载导弹等武器装备",
+          "url": "https://www.bilibili.com/video/BV1WYkzzGEsT",
+          "dur": 21,
+          "site": "B站",
+          "brief": "珠海航展：直-20T中国航展首秀！可以挂载导弹等武器装备"
+        },
+        {
+          "title": "攻击12航展亮明身份，能装一吨级钻地弹，搭配歼20S还能打霹雳17",
+          "url": "https://www.bilibili.com/video/BV1yRkbzjEqD",
+          "dur": 279,
+          "site": "B站",
+          "brief": "珠海航展：攻击12航展亮明身份，能装一吨级钻地弹，搭配歼20S还能打霹雳17"
+        },
+        {
+          "title": "沙特参展商仔细研究中国红旗16 FE等防空导弹以及远程巡飞导弹",
+          "url": "https://www.bilibili.com/video/BV1z6kUztE4i",
+          "dur": 11,
+          "site": "B站",
+          "brief": "珠海航展：沙特参展商仔细研究中国红旗16 FE等防空导弹以及远程巡飞导弹"
+        }
+      ],
+      "zskp": [
+        {
+          "title": "原来“二十四节气”是这么区分！",
+          "url": "https://www.bilibili.com/video/BV1hMWm61Ed6",
+          "dur": 123,
+          "site": "B站",
+          "brief": "智识科普：原来“二十四节气”是这么区分！"
+        },
+        {
+          "title": "从作茧自缚，到前程似锦！",
+          "url": "https://www.bilibili.com/video/BV1fyps6ZEWP",
+          "dur": 43,
+          "site": "B站",
+          "brief": "智识科普：从作茧自缚，到前程似锦！"
+        },
+        {
+          "title": "以卵击石！",
+          "url": "https://www.bilibili.com/video/BV1bgYx6MEbs",
+          "dur": 58,
+          "site": "B站",
+          "brief": "智识科普：以卵击石！"
+        }
+      ],
+      "edu_math": [
+        {
+          "title": "小学数学一年级上第七单元认识钟表",
+          "url": "https://www.bilibili.com/video/BV1vyHMehE2o",
+          "dur": 202,
+          "site": "B站",
+          "brief": "数学：小学数学一年级上第七单元认识钟表"
+        },
+        {
+          "title": "小学数学教师资格证面试 时间三部曲《认识钟表》人教版一年级上册",
+          "url": "https://www.bilibili.com/video/BV1eE411w7Hx",
+          "dur": 479,
+          "site": "B站",
+          "brief": "数学：小学数学教师资格证面试 时间三部曲《认识钟表》人教版一年级上册"
+        }
+      ],
+      "scientist": [
+        {
+          "title": "中国科学家张弥曼获颁“世界杰出女科学家奖” 60多年致力古生物学研究",
+          "url": "https://www.bilibili.com/video/BV1BW411M7yh",
+          "dur": 346,
+          "site": "B站",
+          "brief": "今日科学家·张弥曼：中国科学家张弥曼获颁“世界杰出女科学家奖” 60多年致力古生物学研究"
+        }
+      ],
+      "ai": [
+        {
+          "title": "NBC：中国公布人形机器人士兵！评论区：我打赌这里面全是英伟达芯片！",
+          "url": "https://www.bilibili.com/video/BV1NYCVzgEXB",
+          "dur": 292,
+          "site": "B站",
+          "brief": "AI科技：NBC：中国公布人形机器人士兵！评论区：我打赌这里面全是英伟达芯片！"
+        },
+        {
+          "title": "盘点一周AI大事(12月6日)｜年度最强大模型曝光",
+          "url": "https://www.bilibili.com/video/BV1SBCgzuEJD",
+          "dur": 221,
+          "site": "B站",
+          "brief": "AI科技：盘点一周AI大事(12月6日)｜年度最强大模型曝光"
+        },
+        {
+          "title": "商务部和海关总署对人形机器人、四足机器人等实施出口管制，相关物项应具备军民两用属性，列入管制清单。(红乡12/2）",
+          "url": "https://www.bilibili.com/video/BV1ykCMzZE9x",
+          "dur": 548,
+          "site": "B站",
+          "brief": "AI科技：商务部和海关总署对人形机器人、四足机器人等实施出口管制，相关物项应具备军民两用属性，列入管制清单。(红乡12/2）"
+        },
+        {
+          "title": "叫一声机器人，帮你做任何事：四足机器狗与人形机器人的真实互动",
+          "url": "https://www.bilibili.com/video/BV1aq1izXEAr",
+          "dur": 297,
+          "site": "B站",
+          "brief": "AI科技：叫一声机器人，帮你做任何事：四足机器狗与人形机器人的真实互动"
+        },
+        {
+          "title": "【配音】泰媒报道珠海航展：都在关注军事机器人啊",
+          "url": "https://www.bilibili.com/video/BV1UKC5z2EdG",
+          "dur": 253,
+          "site": "B站",
+          "brief": "AI科技：【配音】泰媒报道珠海航展：都在关注军事机器人啊"
+        }
+      ],
+      "edu_chinese": [
+        {
+          "title": "小学语文一年级上册拼音练习一aieiui",
+          "url": "https://www.bilibili.com/video/BV1je4y1E7CG",
+          "dur": 111,
+          "site": "B站",
+          "brief": "语文：小学语文一年级上册拼音练习一aieiui"
+        },
+        {
+          "title": "小学一年级语文拼音an、en、in、un、ün详细讲解",
+          "url": "https://www.bilibili.com/video/BV1ie411977Y",
+          "dur": 83,
+          "site": "B站",
+          "brief": "语文：小学一年级语文拼音an、en、in、un、ün详细讲解"
+        }
+      ],
+      "cctv_live": [
+        {
+          "title": "CCTV-1 综合",
+          "url": "https://tv.cctv.com/live/cctv1/?spm=C28340.PALq7Iyxwdh3.ExidtyEJcS5K.1",
+          "dur": null,
+          "site": "央视",
+          "brief": "CCTV-1 综合：正在直播，点开即看",
+          "words": [
+            "电视直播",
+            "屏幕亮了",
+            "点开看"
+          ],
+          "frame": "「电视直播」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "CCTV-2 财经",
+          "url": "https://tv.cctv.com/live/cctv2/",
+          "dur": null,
+          "site": "央视",
+          "brief": "CCTV-2 财经：正在直播，点开即看",
+          "words": [
+            "CCTV2",
+            "财经",
+            "直播",
+            "点开"
+          ],
+          "frame": "「CCTV2」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "CCTV-3 综艺",
+          "url": "https://tv.cctv.com/live/cctv3/",
+          "dur": null,
+          "site": "央视",
+          "brief": "CCTV-3 综艺：正在直播，点开即看",
+          "words": [
+            "电视直播",
+            "CCTV3",
+            "点开看"
+          ],
+          "frame": "「电视直播」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "CCTV-4 中文国际（亚）",
+          "url": "https://tv.cctv.com/live/cctv4/",
+          "dur": null,
+          "site": "央视",
+          "brief": "CCTV-4 中文国际（亚）：正在直播，点开即看",
+          "words": [
+            "CCTV4",
+            "直播",
+            "点开"
+          ],
+          "frame": "「CCTV4」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "CCTV-4 中文国际（欧）",
+          "url": "https://tv.cctv.com/live/cctveurope/",
+          "dur": null,
+          "site": "央视",
+          "brief": "CCTV-4 中文国际（欧）：正在直播，点开即看",
+          "words": [
+            "CCTV4",
+            "直播",
+            "点开",
+            "国际",
+            "频道"
+          ],
+          "frame": "CCTV-4 是一个 ＿＿，它 ＿＿，点开 ＿＿就能 ＿＿，它是一个 ＿＿的 ＿＿。"
+        },
+        {
+          "title": "CCTV-4 中文国际（美）",
+          "url": "https://tv.cctv.com/live/cctvamerica/",
+          "dur": null,
+          "site": "央视",
+          "brief": "CCTV-4 中文国际（美）：正在直播，点开即看",
+          "words": [
+            "CCTV4",
+            "直播",
+            "点开",
+            "国际",
+            "频道"
+          ],
+          "frame": "CCTV-4 是一个 ＿＿，它 ＿＿，点开 ＿＿就能 ＿＿，它是一个 ＿＿的 ＿＿。"
+        },
+        {
+          "title": "CCTV-5 体育",
+          "url": "https://tv.cctv.com/live/cctv5/",
+          "dur": null,
+          "site": "央视",
+          "brief": "CCTV-5 体育：正在直播，点开即看",
+          "words": [
+            "CCTV5",
+            "体育",
+            "直播",
+            "点开",
+            "正在"
+          ],
+          "frame": "CCTV-5 是一个 ＿＿，它专门播放 ＿＿，现在 ＿＿，我们 ＿＿就能 ＿＿。"
+        },
+        {
+          "title": "CCTV-5+ 体育赛事",
+          "url": "https://tv.cctv.com/live/cctv5plus/",
+          "dur": null,
+          "site": "央视",
+          "brief": "CCTV-5+ 体育赛事：正在直播，点开即看",
+          "words": [
+            "CCTV5+",
+            "直播",
+            "体育赛事",
+            "点开",
+            "即看"
+          ],
+          "frame": "「CCTV5+」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "CCTV-6 电影",
+          "url": "https://tv.cctv.com/live/cctv6/",
+          "dur": null,
+          "site": "央视",
+          "brief": "CCTV-6 电影：正在直播，点开即看",
+          "words": [
+            "电影频道",
+            "直播中",
+            "点开看"
+          ],
+          "frame": "「电影频道」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "CCTV-7 国防军事",
+          "url": "https://tv.cctv.com/live/cctv7/",
+          "dur": null,
+          "site": "央视",
+          "brief": "CCTV-7 国防军事：正在直播，点开即看",
+          "words": [
+            "电视直播",
+            "国防军事",
+            "点开看"
+          ],
+          "frame": "「电视直播」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "CCTV-8 电视剧",
+          "url": "https://tv.cctv.com/live/cctv8/",
+          "dur": null,
+          "site": "央视",
+          "brief": "CCTV-8 电视剧：正在直播，点开即看",
+          "words": [
+            "CCTV8",
+            "直播",
+            "点开"
+          ],
+          "frame": "「CCTV8」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "CCTV-9 纪录",
+          "url": "https://tv.cctv.com/live/cctvjilu/",
+          "dur": null,
+          "site": "央视",
+          "brief": "CCTV-9 纪录：正在直播，点开即看",
+          "words": [
+            "电视直播",
+            "屏幕亮了",
+            "手指一点",
+            "画面出现",
+            "世界新闻",
+            "地球转"
+          ],
+          "frame": "「电视直播」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "CCTV-10 科教",
+          "url": "https://tv.cctv.com/live/cctv10/",
+          "dur": null,
+          "site": "央视",
+          "brief": "CCTV-10 科教：正在直播，点开即看",
+          "words": [
+            "电视直播",
+            "屏幕打开",
+            "画面出现"
+          ],
+          "frame": "「电视直播」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "CCTV-11 戏曲",
+          "url": "https://tv.cctv.com/live/cctv11/",
+          "dur": null,
+          "site": "央视",
+          "brief": "CCTV-11 戏曲：正在直播，点开即看",
+          "words": [
+            "戏曲直播",
+            "CCTV11",
+            "点开看"
+          ],
+          "frame": "「戏曲直播」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "CCTV-12 社会与法",
+          "url": "https://tv.cctv.com/live/cctv12/",
+          "dur": null,
+          "site": "央视",
+          "brief": "CCTV-12 社会与法：正在直播，点开即看",
+          "words": [
+            "电视直播",
+            "CCTV12",
+            "点开看"
+          ],
+          "frame": "「电视直播」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "CCTV-13 新闻",
+          "url": "https://tv.cctv.com/live/cctv13/",
+          "dur": null,
+          "site": "央视",
+          "brief": "CCTV-13 新闻：正在直播，点开即看",
+          "words": [
+            "CCTV13",
+            "直播",
+            "点开"
+          ],
+          "frame": "CCTV-13是一种＿＿，它身上有＿＿，最厉害的是＿＿。"
+        },
+        {
+          "title": "CCTV-14 少儿",
+          "url": "https://tv.cctv.com/live/cctvchild/",
+          "dur": null,
+          "site": "央视",
+          "brief": "CCTV-14 少儿：正在直播，点开即看",
+          "words": [
+            "电视直播",
+            "CCTV14",
+            "少儿频道",
+            "点开",
+            "观看",
+            "快乐"
+          ],
+          "frame": "「电视直播」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "CCTV-15 音乐",
+          "url": "https://tv.cctv.com/live/cctv15/",
+          "dur": null,
+          "site": "央视",
+          "brief": "CCTV-15 音乐：正在直播，点开即看",
+          "words": [
+            "音乐频道",
+            "直播",
+            "点开"
+          ],
+          "frame": "「音乐频道」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "CCTV-16 奥林匹克",
+          "url": "https://tv.cctv.com/live/cctv16/",
+          "dur": null,
+          "site": "央视",
+          "brief": "CCTV-16 奥林匹克：正在直播，点开即看",
+          "words": [
+            "CCTV16",
+            "直播",
+            "奥林匹克",
+            "点开",
+            "正在"
+          ],
+          "frame": "「CCTV16」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "CCTV-17 农业农村",
+          "url": "https://tv.cctv.com/live/cctv17/",
+          "dur": null,
+          "site": "央视",
+          "brief": "CCTV-17 农业农村：正在直播，点开即看",
+          "words": [
+            "CCTV17",
+            "直播",
+            "点开"
+          ],
+          "frame": "CCTV-17是一种＿＿，它身上有＿＿，最厉害的是＿＿。"
+        }
+      ],
+      "edu_science": [
+        {
+          "title": "植物小百科，让孩子热爱大自然，种子是怎样来的，启蒙动画片，孩子都爱看！",
+          "url": "https://www.bilibili.com/video/BV1fr4y1s73R",
+          "dur": 204,
+          "site": "B站",
+          "brief": "自然科学：植物小百科，让孩子热爱大自然，种子是怎样来的，启蒙动画片，孩子都爱看！"
+        },
+        {
+          "title": "少儿百科《为什么会有一年四季？》",
+          "url": "https://www.bilibili.com/video/BV1bfF5zuEJp",
+          "dur": 68,
+          "site": "B站",
+          "brief": "自然科学：少儿百科《为什么会有一年四季？》"
+        }
+      ],
+      "military": [
+        {
+          "title": "“东风17”无法被拦截的乘波体高超音速导弹",
+          "url": "https://www.bilibili.com/video/BV1nWyoBuEra",
+          "dur": 190,
+          "site": "B站",
+          "brief": "军事科普：“东风17”无法被拦截的乘波体高超音速导弹"
+        },
+        {
+          "title": "史无前例，咱们从太空发射拦截导弹，亚洲的金穹计划，巴基斯坦金矿被劫持人质，50多人死亡，数十人国外工人成为人质，美军F16战机在霍尔木兹海峡坠毁，飞行员弹射",
+          "url": "https://www.bilibili.com/video/BV1WKkezxEju",
+          "dur": 264,
+          "site": "B站",
+          "brief": "军事科普：史无前例，咱们从太空发射拦截导弹，亚洲的金穹计划，巴基斯坦金矿被劫持人质，50多人死亡，数十人国外工人成为人质，美军F16战机在霍尔木兹海峡坠毁，飞行员弹射"
+        },
+        {
+          "title": "航展亮相“CH-9”这款无人机！航程一万多公里：能挂高超音速导弹、能飞到美国本土",
+          "url": "https://www.bilibili.com/video/BV1Y5C3zyEvx",
+          "dur": 41,
+          "site": "B站",
+          "brief": "军事科普：航展亮相“CH-9”这款无人机！航程一万多公里：能挂高超音速导弹、能飞到美国本土"
+        },
+        {
+          "title": "英国防空部队对来袭的德国V-1导弹进行射击",
+          "url": "https://www.bilibili.com/video/BV1qJCMzCEns",
+          "dur": 123,
+          "site": "B站",
+          "brief": "军事科普：英国防空部队对来袭的德国V-1导弹进行射击"
+        },
+        {
+          "title": "过于落后，可以展示的无侦 7 和无侦 8还有几十万一架的小涡喷自杀式无人机，中航大喇叭疯狂营销：“你一枚拦截导弹上百万美金，我只有百分之几，数量就是优势！”",
+          "url": "https://www.bilibili.com/video/BV1zrkUzoEYv",
+          "dur": 173,
+          "site": "B站",
+          "brief": "军事科普：过于落后，可以展示的无侦 7 和无侦 8还有几十万一架的小涡喷自杀式无人机，中航大喇叭疯狂营销：“你一枚拦截导弹上百万美金，我只有百分之几，数量就是优势！”"
+        }
+      ],
+      "mech": [
+        {
+          "title": "避震器的正负压基本原理 避震渗漏油的锅能不能给正压避震扣上？",
+          "url": "https://www.bilibili.com/video/BV19u4y1J7xu",
+          "dur": 557,
+          "site": "B站",
+          "brief": "机械原理：避震器的正负压基本原理 避震渗漏油的锅能不能给正压避震扣上？"
+        },
+        {
+          "title": "钢笔尖一压就张开，这到底是什么原理？",
+          "url": "https://www.bilibili.com/video/BV1iRtA6gEK9",
+          "dur": 63,
+          "site": "B站",
+          "brief": "机械原理：钢笔尖一压就张开，这到底是什么原理？"
+        },
+        {
+          "title": "【拆】拆解一个神奇品牌的牙刷消毒干燥机 004",
+          "url": "https://www.bilibili.com/video/BV1xL4y1H71G",
+          "dur": 248,
+          "site": "B站",
+          "brief": "机械原理：【拆】拆解一个神奇品牌的牙刷消毒干燥机 004"
+        },
+        {
+          "title": "电风扇是如何控制摇头的，3D动画展示其原理，多年的疑惑被解开了",
+          "url": "https://www.bilibili.com/video/BV1m7411G7nA",
+          "dur": 248,
+          "site": "B站",
+          "brief": "机械原理：电风扇是如何控制摇头的，3D动画展示其原理，多年的疑惑被解开了"
+        },
+        {
+          "title": "[51]3D动画演示“手扶电梯”工作原理和内部结构",
+          "url": "https://www.bilibili.com/video/BV1Tj411E7g2",
+          "dur": 49,
+          "site": "B站",
+          "brief": "机械原理：[51]3D动画演示“手扶电梯”工作原理和内部结构"
+        }
+      ],
+      "edu_english": [
+        {
+          "title": "英语启蒙：读绘本学Tiger，深度记单词。超可爱宝宝学的英语绘本！读绘本，学英语动物单词Tiger老虎",
+          "url": "https://www.bilibili.com/video/BV13wnbzTEa1",
+          "dur": 78,
+          "site": "B站",
+          "brief": "动物英语对白：英语启蒙：读绘本学Tiger，深度记单词。超可爱宝宝学的英语绘本！读绘本，学英语动物单词Tiger老虎"
+        },
+        {
+          "title": "读绘本学科普，学英语单词Elephant，动物单词亲子英语启蒙Animals",
+          "url": "https://www.bilibili.com/video/BV1RMhdzVEVQ",
+          "dur": 45,
+          "site": "B站",
+          "brief": "动物英语对白：读绘本学科普，学英语单词Elephant，动物单词亲子英语启蒙Animals"
+        }
+      ]
+    },
     "2026-12-19": {
+      "airshow": [
+        {
+          "title": "丁亢姐：印度陆军展示自研机器人士兵、机器狗与无人艇",
+          "url": "https://www.bilibili.com/video/BV1QqUezREky",
+          "dur": 300,
+          "site": "B站",
+          "brief": "珠海航展：丁亢姐：印度陆军展示自研机器人士兵、机器狗与无人艇"
+        },
+        {
+          "title": "歼-16D电子战飞机挂载霹雳-15结束珠海航展归建「一伙拍飞机的人」",
+          "url": "https://www.bilibili.com/video/BV1wTUzzQEYk",
+          "dur": 86,
+          "site": "B站",
+          "brief": "珠海航展：歼-16D电子战飞机挂载霹雳-15结束珠海航展归建「一伙拍飞机的人」"
+        },
+        {
+          "title": "我国两款五代机飞行表演对比，歼20一直在藏拙，和歼35取长补短",
+          "url": "https://www.bilibili.com/video/BV1SXUBzcEjA",
+          "dur": 194,
+          "site": "B站",
+          "brief": "珠海航展：我国两款五代机飞行表演对比，歼20一直在藏拙，和歼35取长补短"
+        },
+        {
+          "title": "手机能拍歼35吗？我用vivo X500 Pro Max在珠海航展试了一次",
+          "url": "https://www.bilibili.com/video/BV1kWULzXERh",
+          "dur": 290,
+          "site": "B站",
+          "brief": "珠海航展：手机能拍歼35吗？我用vivo X500 Pro Max在珠海航展试了一次"
+        },
+        {
+          "title": "珠海航展空军歼20A通场飞行、降落、滑行及起飞全过程记录",
+          "url": "https://www.bilibili.com/video/BV1wjUezgEmE",
+          "dur": 559,
+          "site": "B站",
+          "brief": "珠海航展：珠海航展空军歼20A通场飞行、降落、滑行及起飞全过程记录"
+        },
+        {
+          "title": "航展撤场|骑士起飞后又低空通场拉烟并与加油机编队！现场大量群众围观 A330MRTT 珠海航展 金湾 阿联酋C17",
+          "url": "https://www.bilibili.com/video/BV1FNUvzqEhP",
+          "dur": 120,
+          "site": "B站",
+          "brief": "珠海航展：航展撤场|骑士起飞后又低空通场拉烟并与加油机编队！现场大量群众围观 A330MRTT 珠海航展 金湾 阿联酋C17"
+        },
+        {
+          "title": "没想到阿联酋会出动330作为骑士队空中加油机，离场不忘拉烟告别",
+          "url": "https://www.bilibili.com/video/BV19YUeztEyd",
+          "dur": 315,
+          "site": "B站",
+          "brief": "珠海航展：没想到阿联酋会出动330作为骑士队空中加油机，离场不忘拉烟告别",
+          "orient": "h"
+        },
+        {
+          "title": "【十六届珠海航展】12.13俄罗斯“勇士”飞行表演队密集编队飞行展示",
+          "url": "https://www.bilibili.com/video/BV1AKUzzpELy",
+          "dur": 305,
+          "site": "B站",
+          "brief": "珠海航展：【十六届珠海航展】12.13俄罗斯“勇士”飞行表演队密集编队飞行展示"
+        },
+        {
+          "title": "八一飞行表演队云中漫步，航展戒断反应还是太大了",
+          "url": "https://www.bilibili.com/video/BV1pqUvzyEyt",
+          "dur": 47,
+          "site": "B站",
+          "brief": "珠海航展：八一飞行表演队云中漫步，航展戒断反应还是太大了"
+        },
+        {
+          "title": "航展直击：八一表演队临场换机什么情况？",
+          "url": "https://www.bilibili.com/video/BV1kHUVzLEc5",
+          "dur": 213,
+          "site": "B站",
+          "brief": "珠海航展：航展直击：八一表演队临场换机什么情况？"
+        },
+        {
+          "title": "“为你翘课的那一天”中国人民解放军空军“八一”飞行表演队在珠海航展上进行拉烟表演航展期间合法合规拍摄",
+          "url": "https://www.bilibili.com/video/BV1VzUizAEew",
+          "dur": 64,
+          "site": "B站",
+          "brief": "珠海航展：“为你翘课的那一天”中国人民解放军空军“八一”飞行表演队在珠海航展上进行拉烟表演航展期间合法合规拍摄"
+        },
+        {
+          "title": "上周的事，珠海航展3日游",
+          "url": "https://www.bilibili.com/video/BV19rUBzBEtU",
+          "dur": 280,
+          "site": "B站",
+          "brief": "珠海航展：上周的事，珠海航展3日游"
+        }
+      ],
       "zskp": [
         {
           "title": "“黄豆”竟然能变成这么多食物！",
@@ -913,95 +1574,196 @@
           "tvid": "1125940040991600",
           "orient": "h"
         }
-      ],
-      "airshow": [
-        {
-          "title": "丁亢姐：印度陆军展示自研机器人士兵、机器狗与无人艇",
-          "url": "https://www.bilibili.com/video/BV1QqUezREky",
-          "dur": 300,
-          "site": "B站",
-          "brief": "珠海航展：丁亢姐：印度陆军展示自研机器人士兵、机器狗与无人艇"
-        },
-        {
-          "title": "歼-16D电子战飞机挂载霹雳-15结束珠海航展归建「一伙拍飞机的人」",
-          "url": "https://www.bilibili.com/video/BV1wTUzzQEYk",
-          "dur": 86,
-          "site": "B站",
-          "brief": "珠海航展：歼-16D电子战飞机挂载霹雳-15结束珠海航展归建「一伙拍飞机的人」"
-        },
-        {
-          "title": "我国两款五代机飞行表演对比，歼20一直在藏拙，和歼35取长补短",
-          "url": "https://www.bilibili.com/video/BV1SXUBzcEjA",
-          "dur": 194,
-          "site": "B站",
-          "brief": "珠海航展：我国两款五代机飞行表演对比，歼20一直在藏拙，和歼35取长补短"
-        },
-        {
-          "title": "手机能拍歼35吗？我用vivo X500 Pro Max在珠海航展试了一次",
-          "url": "https://www.bilibili.com/video/BV1kWULzXERh",
-          "dur": 290,
-          "site": "B站",
-          "brief": "珠海航展：手机能拍歼35吗？我用vivo X500 Pro Max在珠海航展试了一次"
-        },
-        {
-          "title": "珠海航展空军歼20A通场飞行、降落、滑行及起飞全过程记录",
-          "url": "https://www.bilibili.com/video/BV1wjUezgEmE",
-          "dur": 559,
-          "site": "B站",
-          "brief": "珠海航展：珠海航展空军歼20A通场飞行、降落、滑行及起飞全过程记录"
-        },
-        {
-          "title": "航展撤场|骑士起飞后又低空通场拉烟并与加油机编队！现场大量群众围观 A330MRTT 珠海航展 金湾 阿联酋C17",
-          "url": "https://www.bilibili.com/video/BV1FNUvzqEhP",
-          "dur": 120,
-          "site": "B站",
-          "brief": "珠海航展：航展撤场|骑士起飞后又低空通场拉烟并与加油机编队！现场大量群众围观 A330MRTT 珠海航展 金湾 阿联酋C17"
-        },
-        {
-          "title": "没想到阿联酋会出动330作为骑士队空中加油机，离场不忘拉烟告别",
-          "url": "https://www.bilibili.com/video/BV19YUeztEyd",
-          "dur": 315,
-          "site": "B站",
-          "brief": "珠海航展：没想到阿联酋会出动330作为骑士队空中加油机，离场不忘拉烟告别"
-        },
-        {
-          "title": "【十六届珠海航展】12.13俄罗斯“勇士”飞行表演队密集编队飞行展示",
-          "url": "https://www.bilibili.com/video/BV1AKUzzpELy",
-          "dur": 305,
-          "site": "B站",
-          "brief": "珠海航展：【十六届珠海航展】12.13俄罗斯“勇士”飞行表演队密集编队飞行展示"
-        },
-        {
-          "title": "八一飞行表演队云中漫步，航展戒断反应还是太大了",
-          "url": "https://www.bilibili.com/video/BV1pqUvzyEyt",
-          "dur": 47,
-          "site": "B站",
-          "brief": "珠海航展：八一飞行表演队云中漫步，航展戒断反应还是太大了"
-        },
-        {
-          "title": "航展直击：八一表演队临场换机什么情况？",
-          "url": "https://www.bilibili.com/video/BV1kHUVzLEc5",
-          "dur": 213,
-          "site": "B站",
-          "brief": "珠海航展：航展直击：八一表演队临场换机什么情况？"
-        },
-        {
-          "title": "“为你翘课的那一天”中国人民解放军空军“八一”飞行表演队在珠海航展上进行拉烟表演航展期间合法合规拍摄",
-          "url": "https://www.bilibili.com/video/BV1VzUizAEew",
-          "dur": 64,
-          "site": "B站",
-          "brief": "珠海航展：“为你翘课的那一天”中国人民解放军空军“八一”飞行表演队在珠海航展上进行拉烟表演航展期间合法合规拍摄"
-        },
-        {
-          "title": "上周的事，珠海航展3日游",
-          "url": "https://www.bilibili.com/video/BV19rUBzBEtU",
-          "dur": 280,
-          "site": "B站",
-          "brief": "珠海航展：上周的事，珠海航展3日游"
-        }
       ]
     },
     "2026-12-18": {
+      "airshow": [
+        {
+          "title": "珠海航展高栏港登舰实拍：登完055再上075，仨小时没逛完",
+          "url": "https://www.bilibili.com/video/BV1jECQzPEcx",
+          "dur": 258,
+          "site": "B站",
+          "brief": "珠海航展：珠海航展高栏港登舰实拍：登完055再上075，仨小时没逛完",
+          "words": [
+            "航展",
+            "登舰",
+            "055",
+            "075",
+            "仨小时",
+            "没逛完"
+          ],
+          "frame": "「航展」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "“J35？抄美国。机器狗？抄黑镜。珠海航展？营销。那阵风呢？赢了！”😂“可万一呢？中国工业世界占比30%，顺差1.2万亿”沉默🤣法媒接棒三哥精神分裂~赢麻学",
+          "url": "https://www.bilibili.com/video/BV1RnUtzGErT",
+          "dur": 1358,
+          "site": "B站",
+          "brief": "珠海航展：“J35？抄美国。机器狗？抄黑镜。珠海航展？营销。那阵风呢？赢了！”😂“可万一呢？中国工业世界占比30%，顺差1.2万亿”沉默🤣法媒接棒三哥精神分裂~赢麻学",
+          "words": [
+            "J35飞机",
+            "美国设计",
+            "机器狗",
+            "黑镜电视剧",
+            "航展营销",
+            "那阵风"
+          ],
+          "frame": "「J35飞机」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "第十六届中国航展，歼35飞行表演",
+          "url": "https://www.bilibili.com/video/BV1FZmZziEUg",
+          "dur": 250,
+          "site": "B站",
+          "brief": "珠海航展：第十六届中国航展，歼35飞行表演",
+          "words": [
+            "歼35飞机",
+            "珠海航展",
+            "飞行表演"
+          ],
+          "frame": "「歼35飞机」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "2026珠海航展 12月13日 歼-35A",
+          "url": "https://www.bilibili.com/video/BV1HsU4zDEc5",
+          "dur": 182,
+          "site": "B站",
+          "brief": "珠海航展：2026珠海航展 12月13日 歼-35A",
+          "words": [
+            "歼35A",
+            "珠海航展",
+            "12月13日",
+            "飞机",
+            "展示",
+            "观众"
+          ],
+          "frame": "「歼35A」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "视频原声！歼20A隐身战机静态展示结束滑行离场",
+          "url": "https://www.bilibili.com/video/BV1EBUhztERc",
+          "dur": 122,
+          "site": "B站",
+          "brief": "珠海航展：视频原声！歼20A隐身战机静态展示结束滑行离场",
+          "words": [
+            "歼20A",
+            "展示",
+            "结束",
+            "滑行",
+            "离场"
+          ],
+          "frame": "「歼20A」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "【观察者网】直20加推进桨亮相，中国高速直升机开始跟踪",
+          "url": "https://www.bilibili.com/video/BV1ANUtzWEcu",
+          "dur": 169,
+          "site": "B站",
+          "brief": "珠海航展：【观察者网】直20加推进桨亮相，中国高速直升机开始跟踪",
+          "words": [
+            "直升机",
+            "推进桨",
+            "亮相",
+            "航展",
+            "开始",
+            "跟踪"
+          ],
+          "frame": "「直升机」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "【观察者网】先驱01短尾隼家嘴兽三款高速直升机无人再提",
+          "url": "https://www.bilibili.com/video/BV1HtU4zUENH",
+          "dur": 301,
+          "site": "B站",
+          "brief": "珠海航展：【观察者网】先驱01短尾隼家嘴兽三款高速直升机无人再提",
+          "words": [
+            "短尾隼",
+            "家嘴兽",
+            "直升机",
+            "珠海航展"
+          ],
+          "frame": "「短尾隼」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "今日长缨在手，何时缚住苍龙，2026珠海航展飞行表演集锦",
+          "url": "https://www.bilibili.com/video/BV1zDm9z9Ea4",
+          "dur": 117,
+          "site": "B站",
+          "brief": "珠海航展：今日长缨在手，何时缚住苍龙，2026珠海航展飞行表演集锦",
+          "words": [
+            "飞机表演",
+            "飞行员",
+            "蓝天上",
+            "翱翔",
+            "观众欢呼",
+            "精彩瞬间"
+          ],
+          "frame": "「飞机表演」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "【12月13日】珠海航展八一飞行表演队精彩实录【个人剪辑】",
+          "url": "https://www.bilibili.com/video/BV1qXmQzyEEX",
+          "dur": 270,
+          "site": "B站",
+          "brief": "珠海航展：【12月13日】珠海航展八一飞行表演队精彩实录【个人剪辑】",
+          "words": [
+            "飞机表演队",
+            "飞机",
+            "飞过",
+            "观众",
+            "天空",
+            "表演"
+          ],
+          "frame": "「飞机表演队」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "1945：J-36六代机进度惊人，5架原型机17月完成首飞【文生视频】",
+          "url": "https://www.bilibili.com/video/BV16oU8zxEHa",
+          "dur": 327,
+          "site": "B站",
+          "brief": "珠海航展：1945：J-36六代机进度惊人，5架原型机17月完成首飞【文生视频】",
+          "words": [
+            "J36飞机",
+            "珠海航展",
+            "5架原型机",
+            "17个月",
+            "完成首飞"
+          ],
+          "frame": "「J36飞机」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "珠海航展直击：最强竹蜻蜓，倾转旋翼机！",
+          "url": "https://www.bilibili.com/video/BV13tUtzBE1C",
+          "dur": 175,
+          "site": "B站",
+          "brief": "珠海航展：珠海航展直击：最强竹蜻蜓，倾转旋翼机！",
+          "words": [
+            "竹蜻蜓",
+            "航展",
+            "飞起来",
+            "旋翼机",
+            "转圈圈",
+            "观众"
+          ],
+          "frame": "「竹蜻蜓」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "2026珠海航展12月13日 八一飞行表演队",
+          "url": "https://www.bilibili.com/video/BV1edmQzkEBC",
+          "dur": 243,
+          "site": "B站",
+          "brief": "珠海航展：2026珠海航展12月13日 八一飞行表演队",
+          "words": [
+            "飞行表演队",
+            "珠海航展",
+            "飞机",
+            "表演",
+            "天空",
+            "观众"
+          ],
+          "frame": "「飞行表演队」是＿＿，它能＿＿，我觉得＿＿。"
+        }
+      ],
       "zskp": [
         {
           "title": "“长度”原来还有这么多文化！",
@@ -1176,8 +1938,7 @@
             "收税",
             "人口"
           ],
-          "frame": "「机器人」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。",
-          "orient": "v"
+          "frame": "「机器人」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
         }
       ],
       "edu_chinese": [
@@ -1708,196 +2469,197 @@
           "tvid": "4315351451877500",
           "orient": "h"
         }
-      ],
+      ]
+    },
+    "2026-12-17": {
       "airshow": [
         {
-          "title": "珠海航展高栏港登舰实拍：登完055再上075，仨小时没逛完",
-          "url": "https://www.bilibili.com/video/BV1jECQzPEcx",
-          "dur": 258,
+          "title": "【观察者网】日本报道航展不放歼20飞行，这镜头谁在藏？",
+          "url": "https://www.bilibili.com/video/BV18rU3z9EXt",
+          "dur": 231,
           "site": "B站",
-          "brief": "珠海航展：珠海航展高栏港登舰实拍：登完055再上075，仨小时没逛完",
+          "brief": "珠海航展：【观察者网】日本报道航展不放歼20飞行，这镜头谁在藏？",
           "words": [
             "航展",
-            "登舰",
-            "055",
-            "075",
-            "仨小时",
-            "没逛完"
+            "镜头",
+            "歼20",
+            "飞行",
+            "日本",
+            "报道"
           ],
           "frame": "「航展」是＿＿，它能＿＿，我觉得＿＿。"
         },
         {
-          "title": "“J35？抄美国。机器狗？抄黑镜。珠海航展？营销。那阵风呢？赢了！”😂“可万一呢？中国工业世界占比30%，顺差1.2万亿”沉默🤣法媒接棒三哥精神分裂~赢麻学",
-          "url": "https://www.bilibili.com/video/BV1RnUtzGErT",
-          "dur": 1358,
+          "title": "老行头新战机，穿越珠海航展！",
+          "url": "https://www.bilibili.com/video/BV1ffm2zNEDv",
+          "dur": 127,
           "site": "B站",
-          "brief": "珠海航展：“J35？抄美国。机器狗？抄黑镜。珠海航展？营销。那阵风呢？赢了！”😂“可万一呢？中国工业世界占比30%，顺差1.2万亿”沉默🤣法媒接棒三哥精神分裂~赢麻学",
+          "brief": "珠海航展：老行头新战机，穿越珠海航展！",
           "words": [
-            "J35飞机",
-            "美国设计",
-            "机器狗",
-            "黑镜电视剧",
-            "航展营销",
-            "那阵风"
-          ],
-          "frame": "「J35飞机」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "第十六届中国航展，歼35飞行表演",
-          "url": "https://www.bilibili.com/video/BV1FZmZziEUg",
-          "dur": 250,
-          "site": "B站",
-          "brief": "珠海航展：第十六届中国航展，歼35飞行表演",
-          "words": [
-            "歼35飞机",
+            "老行头",
+            "新战机",
             "珠海航展",
-            "飞行表演"
+            "穿越",
+            "飞行",
+            "展示"
           ],
-          "frame": "「歼35飞机」是＿＿，它能＿＿，我觉得＿＿。"
+          "frame": "「老行头」是＿＿，它能＿＿，我觉得＿＿。"
         },
         {
-          "title": "2026珠海航展 12月13日 歼-35A",
-          "url": "https://www.bilibili.com/video/BV1HsU4zDEc5",
-          "dur": 182,
+          "title": "2026珠海航展歼35a超强动力，拉出马克环",
+          "url": "https://www.bilibili.com/video/BV14pUMzgET3",
+          "dur": 72,
           "site": "B站",
-          "brief": "珠海航展：2026珠海航展 12月13日 歼-35A",
+          "brief": "珠海航展：2026珠海航展歼35a超强动力，拉出马克环",
           "words": [
-            "歼35A",
+            "歼35a飞机",
+            "航展现场",
+            "超强动力",
+            "拉出",
+            "马克环"
+          ],
+          "frame": "「歼35a飞机」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "【自摄/无水印/公益向】珠海航展飞行表演精彩汇剪（杜比视界 12月10日金湾内场摄）",
+          "url": "https://www.bilibili.com/video/BV1NbUGzQEfS",
+          "dur": 1765,
+          "site": "B站",
+          "brief": "珠海航展：【自摄/无水印/公益向】珠海航展飞行表演精彩汇剪（杜比视界 12月10日金湾内场摄）",
+          "words": [
             "珠海航展",
-            "12月13日",
             "飞机",
-            "展示",
-            "观众"
-          ],
-          "frame": "「歼35A」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "视频原声！歼20A隐身战机静态展示结束滑行离场",
-          "url": "https://www.bilibili.com/video/BV1EBUhztERc",
-          "dur": 122,
-          "site": "B站",
-          "brief": "珠海航展：视频原声！歼20A隐身战机静态展示结束滑行离场",
-          "words": [
-            "歼20A",
-            "展示",
-            "结束",
-            "滑行",
-            "离场"
-          ],
-          "frame": "「歼20A」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "【观察者网】直20加推进桨亮相，中国高速直升机开始跟踪",
-          "url": "https://www.bilibili.com/video/BV1ANUtzWEcu",
-          "dur": 169,
-          "site": "B站",
-          "brief": "珠海航展：【观察者网】直20加推进桨亮相，中国高速直升机开始跟踪",
-          "words": [
-            "直升机",
-            "推进桨",
-            "亮相",
-            "航展",
-            "开始",
-            "跟踪"
-          ],
-          "frame": "「直升机」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "【观察者网】先驱01短尾隼家嘴兽三款高速直升机无人再提",
-          "url": "https://www.bilibili.com/video/BV1HtU4zUENH",
-          "dur": 301,
-          "site": "B站",
-          "brief": "珠海航展：【观察者网】先驱01短尾隼家嘴兽三款高速直升机无人再提",
-          "words": [
-            "短尾隼",
-            "家嘴兽",
-            "直升机",
-            "珠海航展"
-          ],
-          "frame": "「短尾隼」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "今日长缨在手，何时缚住苍龙，2026珠海航展飞行表演集锦",
-          "url": "https://www.bilibili.com/video/BV1zDm9z9Ea4",
-          "dur": 117,
-          "site": "B站",
-          "brief": "珠海航展：今日长缨在手，何时缚住苍龙，2026珠海航展飞行表演集锦",
-          "words": [
-            "飞机表演",
-            "飞行员",
-            "蓝天上",
-            "翱翔",
-            "观众欢呼",
-            "精彩瞬间"
-          ],
-          "frame": "「飞机表演」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "【12月13日】珠海航展八一飞行表演队精彩实录【个人剪辑】",
-          "url": "https://www.bilibili.com/video/BV1qXmQzyEEX",
-          "dur": 270,
-          "site": "B站",
-          "brief": "珠海航展：【12月13日】珠海航展八一飞行表演队精彩实录【个人剪辑】",
-          "words": [
-            "飞机表演队",
-            "飞机",
-            "飞过",
+            "飞行",
+            "表演",
             "观众",
             "天空",
-            "表演"
+            "精彩"
           ],
-          "frame": "「飞机表演队」是＿＿，它能＿＿，我觉得＿＿。"
+          "frame": "「珠海航展」是＿＿，它能＿＿，我觉得＿＿。",
+          "orient": "h"
         },
         {
-          "title": "1945：J-36六代机进度惊人，5架原型机17月完成首飞【文生视频】",
-          "url": "https://www.bilibili.com/video/BV16oU8zxEHa",
-          "dur": 327,
+          "title": "瓢泼大雨只会让我更兴奋【八一飞行表演队珠海航展滑出准备起飞】",
+          "url": "https://www.bilibili.com/video/BV1RummztE4R",
+          "dur": 30,
           "site": "B站",
-          "brief": "珠海航展：1945：J-36六代机进度惊人，5架原型机17月完成首飞【文生视频】",
-          "words": [
-            "J36飞机",
-            "珠海航展",
-            "5架原型机",
-            "17个月",
-            "完成首飞"
-          ],
-          "frame": "「J36飞机」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "珠海航展直击：最强竹蜻蜓，倾转旋翼机！",
-          "url": "https://www.bilibili.com/video/BV13tUtzBE1C",
-          "dur": 175,
-          "site": "B站",
-          "brief": "珠海航展：珠海航展直击：最强竹蜻蜓，倾转旋翼机！",
-          "words": [
-            "竹蜻蜓",
-            "航展",
-            "飞起来",
-            "旋翼机",
-            "转圈圈",
-            "观众"
-          ],
-          "frame": "「竹蜻蜓」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "2026珠海航展12月13日 八一飞行表演队",
-          "url": "https://www.bilibili.com/video/BV1edmQzkEBC",
-          "dur": 243,
-          "site": "B站",
-          "brief": "珠海航展：2026珠海航展12月13日 八一飞行表演队",
+          "brief": "珠海航展：瓢泼大雨只会让我更兴奋【八一飞行表演队珠海航展滑出准备起飞】",
           "words": [
             "飞行表演队",
-            "珠海航展",
             "飞机",
-            "表演",
-            "天空",
-            "观众"
+            "滑出",
+            "跑道",
+            "准备",
+            "起飞"
           ],
           "frame": "「飞行表演队」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "12.16 帅华民评珠海航展成功 他很失落 底气没了！面对解放军已无法抵抗。",
+          "url": "https://www.bilibili.com/video/BV17ZUTz4EGM",
+          "dur": 616,
+          "site": "B站",
+          "brief": "珠海航展：12.16 帅华民评珠海航展成功 他很失落 底气没了！面对解放军已无法抵抗。",
+          "words": [
+            "珠海航展",
+            "帅华民",
+            "解放军"
+          ],
+          "frame": "「珠海航展」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "从珠海航展看我军下一代单兵装备：QDS-204E",
+          "url": "https://www.bilibili.com/video/BV1okUMzxEbF",
+          "dur": 398,
+          "site": "B站",
+          "brief": "珠海航展：从珠海航展看我军下一代单兵装备：QDS-204E",
+          "words": [
+            "珠海航展",
+            "单兵装备",
+            "展示"
+          ],
+          "frame": "「珠海航展」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "越南防务展人气超珠海航展，10亿美元订单，装备多是苏制改！",
+          "url": "https://www.bilibili.com/video/BV19vU3zZE3B",
+          "dur": 514,
+          "site": "B站",
+          "brief": "珠海航展：越南防务展人气超珠海航展，10亿美元订单，装备多是苏制改！",
+          "words": [
+            "飞机",
+            "越南",
+            "航展",
+            "人多",
+            "订单"
+          ],
+          "frame": "「飞机」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "珠海航展，中国军人暖心瞬间",
+          "url": "https://www.bilibili.com/video/BV18BU3zdE6f",
+          "dur": 60,
+          "site": "B站",
+          "brief": "珠海航展：珠海航展，中国军人暖心瞬间",
+          "words": [
+            "航展",
+            "军人",
+            "飞机",
+            "飞行",
+            "观众",
+            "微笑"
+          ],
+          "frame": "「航展」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "【配音】美国访谈 中国战机真正实力有多强 美军飞行员直言真正实力远非画面所能判断",
+          "url": "https://www.bilibili.com/video/BV1z7UuzaE89",
+          "dur": 701,
+          "site": "B站",
+          "brief": "珠海航展：【配音】美国访谈 中国战机真正实力有多强 美军飞行员直言真正实力远非画面所能判断",
+          "words": [
+            "中国战机",
+            "美军飞行员",
+            "珠海航展",
+            "画面",
+            "判断",
+            "实力"
+          ],
+          "frame": "「中国战机」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "非洲盲射被笑30年，珠海航展一亮相：黑叔叔的信仰射击不土了，航展新枪自带AI锁定，国产生死看这步",
+          "url": "https://www.bilibili.com/video/BV19yUKzjEvj",
+          "dur": 616,
+          "site": "B站",
+          "brief": "珠海航展：非洲盲射被笑30年，珠海航展一亮相：黑叔叔的信仰射击不土了，航展新枪自带AI锁定，国产生死看这步",
+          "words": [
+            "非洲盲射",
+            "珠海航展",
+            "黑叔叔",
+            "信仰射击",
+            "新枪",
+            "AI锁定"
+          ],
+          "frame": "「非洲盲射」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "挂高超、出双座，毛子还给做新发！新版歼-10CE有多猛？",
+          "url": "https://www.bilibili.com/video/BV13LUgzXEc2",
+          "dur": 1069,
+          "site": "B站",
+          "brief": "珠海航展：挂高超、出双座，毛子还给做新发！新版歼-10CE有多猛？",
+          "words": [
+            "歼10CE",
+            "航展",
+            "高超音速",
+            "双座飞机",
+            "毛子",
+            "新发明"
+          ],
+          "frame": "「歼10CE」是＿＿，它能＿＿，我觉得＿＿。"
         }
-      ]
-    },
-    "2026-12-17": {
+      ],
       "zskp": [
         {
           "title": "第110集丨超市防盗扣为什么收营员就能轻松取出？",
@@ -2700,196 +3462,202 @@
           "tvid": "8071894116619300",
           "orient": "h"
         }
-      ],
+      ]
+    },
+    "2026-12-16": {
       "airshow": [
         {
-          "title": "【观察者网】日本报道航展不放歼20飞行，这镜头谁在藏？",
-          "url": "https://www.bilibili.com/video/BV18rU3z9EXt",
-          "dur": 231,
+          "title": "全程航拍！回眸第十六届珠海航展舰艇开放现场",
+          "url": "https://www.bilibili.com/video/BV1NGU3zyEFn",
+          "dur": 205,
           "site": "B站",
-          "brief": "珠海航展：【观察者网】日本报道航展不放歼20飞行，这镜头谁在藏？",
+          "brief": "珠海航展：全程航拍！回眸第十六届珠海航展舰艇开放现场",
           "words": [
-            "航展",
-            "镜头",
-            "歼20",
-            "飞行",
-            "日本",
-            "报道"
-          ],
-          "frame": "「航展」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "老行头新战机，穿越珠海航展！",
-          "url": "https://www.bilibili.com/video/BV1ffm2zNEDv",
-          "dur": 127,
-          "site": "B站",
-          "brief": "珠海航展：老行头新战机，穿越珠海航展！",
-          "words": [
-            "老行头",
-            "新战机",
-            "珠海航展",
-            "穿越",
-            "飞行",
-            "展示"
-          ],
-          "frame": "「老行头」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "2026珠海航展歼35a超强动力，拉出马克环",
-          "url": "https://www.bilibili.com/video/BV14pUMzgET3",
-          "dur": 72,
-          "site": "B站",
-          "brief": "珠海航展：2026珠海航展歼35a超强动力，拉出马克环",
-          "words": [
-            "歼35a飞机",
+            "舰艇开放",
             "航展现场",
-            "超强动力",
-            "拉出",
-            "马克环"
+            "航拍飞机",
+            "观众观看",
+            "航展活动",
+            "珠海航展"
           ],
-          "frame": "「歼35a飞机」是＿＿，它能＿＿，我觉得＿＿。"
+          "frame": "「舰艇开放」是＿＿，它能＿＿，我觉得＿＿。"
         },
         {
-          "title": "【自摄/无水印/公益向】珠海航展飞行表演精彩汇剪（杜比视界 12月10日金湾内场摄）",
-          "url": "https://www.bilibili.com/video/BV1NbUGzQEfS",
-          "dur": 1765,
+          "title": "想不到我军轻型反无人机装备已经发展到这个地步《军工组直播切片》",
+          "url": "https://www.bilibili.com/video/BV1CGU3zCEFa",
+          "dur": 558,
           "site": "B站",
-          "brief": "珠海航展：【自摄/无水印/公益向】珠海航展飞行表演精彩汇剪（杜比视界 12月10日金湾内场摄）",
+          "brief": "珠海航展：想不到我军轻型反无人机装备已经发展到这个地步《军工组直播切片》",
           "words": [
+            "无人机",
+            "装备",
             "珠海航展",
+            "发展",
+            "我军",
+            "航展"
+          ],
+          "frame": "「无人机」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "珠海航展新时代机械狗战法: 用远程火力压制对方火力后，放机器狼从死角靠近快速自爆。(珠海航展专题12/14）",
+          "url": "https://www.bilibili.com/video/BV1syUTzKEng",
+          "dur": 365,
+          "site": "B站",
+          "brief": "珠海航展：珠海航展新时代机械狗战法: 用远程火力压制对方火力后，放机器狼从死角靠近快速自爆。(珠海航展专题12/14）",
+          "words": [
+            "机械狗",
+            "远程火力",
+            "压制对方",
+            "机器狼",
+            "死角",
+            "靠近",
+            "自爆"
+          ],
+          "frame": "「机械狗」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "巴军事频道：巴空军参谋长接触多家中国军工，中巴空军防空合作升级【中文配音】",
+          "url": "https://www.bilibili.com/video/BV17MUGzKEax",
+          "dur": 498,
+          "site": "B站",
+          "brief": "珠海航展：巴军事频道：巴空军参谋长接触多家中国军工，中巴空军防空合作升级【中文配音】",
+          "words": [
+            "巴空军",
+            "参谋长",
+            "接触",
+            "中国军工",
+            "珠海航展",
+            "防空合作"
+          ],
+          "frame": "「巴空军」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "中国航展30周年，作为官方合作伙伴、官方指定用车的东风猛士展现越野大师魅力",
+          "url": "https://www.bilibili.com/video/BV1RHUNzVEKa",
+          "dur": 137,
+          "site": "B站",
+          "brief": "珠海航展：中国航展30周年，作为官方合作伙伴、官方指定用车的东风猛士展现越野大师魅力",
+          "words": [
+            "东风猛士",
+            "珠海航展",
+            "30周年",
+            "官方合作伙伴",
+            "指定用车",
+            "展现魅力"
+          ],
+          "frame": "「东风猛士」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "【4K】俄罗斯勇士飞行表演队穿云影子分离与合体，无比震撼的飞行表演！2026中国珠海航空展览会！苏35S，苏30SM战斗机组队飞行表演！中国珠海航展！",
+          "url": "https://www.bilibili.com/video/BV1kKUNzWEN2",
+          "dur": 39,
+          "site": "B站",
+          "brief": "珠海航展：【4K】俄罗斯勇士飞行表演队穿云影子分离与合体，无比震撼的飞行表演！2026中国珠海航空展览会！苏35S，苏30SM战斗机组队飞行表演！中国珠海航展！",
+          "words": [
+            "勇士飞行队",
+            "穿云影子",
+            "分离",
+            "合体",
+            "飞行表演",
+            "苏35S",
+            "苏30SM"
+          ],
+          "frame": "「勇士飞行队」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "新一代“天山发动机”官方宣传片，大推力矢量涡扇-15发动机、战机装上中国心（珠海航展）",
+          "url": "https://www.bilibili.com/video/BV1F6UgziEp9",
+          "dur": 63,
+          "site": "B站",
+          "brief": "珠海航展：新一代“天山发动机”官方宣传片，大推力矢量涡扇-15发动机、战机装上中国心（珠海航展）",
+          "words": [
+            "天山发动机",
+            "大推力",
+            "矢量涡扇15",
+            "战机",
+            "珠海航展",
+            "装上中国心"
+          ],
+          "frame": "「天山发动机」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "【4K】歼35开加力开出了8个马赫环！中国珠海航展！2026珠海航展！歼35战斗机飞行表演！",
+          "url": "https://www.bilibili.com/video/BV1tzUTzzEKE",
+          "dur": 43,
+          "site": "B站",
+          "brief": "珠海航展：【4K】歼35开加力开出了8个马赫环！中国珠海航展！2026珠海航展！歼35战斗机飞行表演！",
+          "words": [
+            "歼35飞机",
+            "珠海航展",
+            "开加力",
+            "8个马赫环",
+            "飞行表演"
+          ],
+          "frame": "「歼35飞机」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "珠海航展运20B飞行表演全过程（节选）",
+          "url": "https://www.bilibili.com/video/BV13yUPzzEqx",
+          "dur": 175,
+          "site": "B站",
+          "brief": "珠海航展：珠海航展运20B飞行表演全过程（节选）",
+          "words": [
+            "飞机表演",
+            "观众观看",
+            "空中翻滚",
+            "精彩瞬间",
+            "观众欢呼",
+            "航展现场"
+          ],
+          "frame": "「飞机表演」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "航展最后一天飞行表演记录-运油20",
+          "url": "https://www.bilibili.com/video/BV1JCUczkEyQ",
+          "dur": 104,
+          "site": "B站",
+          "brief": "珠海航展：航展最后一天飞行表演记录-运油20",
+          "words": [
             "飞机",
-            "飞行",
             "表演",
             "观众",
-            "天空",
-            "精彩"
-          ],
-          "frame": "「珠海航展」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "瓢泼大雨只会让我更兴奋【八一飞行表演队珠海航展滑出准备起飞】",
-          "url": "https://www.bilibili.com/video/BV1RummztE4R",
-          "dur": 30,
-          "site": "B站",
-          "brief": "珠海航展：瓢泼大雨只会让我更兴奋【八一飞行表演队珠海航展滑出准备起飞】",
-          "words": [
-            "飞行表演队",
-            "飞机",
-            "滑出",
-            "跑道",
-            "准备",
-            "起飞"
-          ],
-          "frame": "「飞行表演队」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "12.16 帅华民评珠海航展成功 他很失落 底气没了！面对解放军已无法抵抗。",
-          "url": "https://www.bilibili.com/video/BV17ZUTz4EGM",
-          "dur": 616,
-          "site": "B站",
-          "brief": "珠海航展：12.16 帅华民评珠海航展成功 他很失落 底气没了！面对解放军已无法抵抗。",
-          "words": [
-            "珠海航展",
-            "帅华民",
-            "解放军"
-          ],
-          "frame": "「珠海航展」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "从珠海航展看我军下一代单兵装备：QDS-204E",
-          "url": "https://www.bilibili.com/video/BV1okUMzxEbF",
-          "dur": 398,
-          "site": "B站",
-          "brief": "珠海航展：从珠海航展看我军下一代单兵装备：QDS-204E",
-          "words": [
-            "珠海航展",
-            "单兵装备",
-            "展示"
-          ],
-          "frame": "「珠海航展」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "越南防务展人气超珠海航展，10亿美元订单，装备多是苏制改！",
-          "url": "https://www.bilibili.com/video/BV19vU3zZE3B",
-          "dur": 514,
-          "site": "B站",
-          "brief": "珠海航展：越南防务展人气超珠海航展，10亿美元订单，装备多是苏制改！",
-          "words": [
-            "飞机",
-            "越南",
-            "航展",
-            "人多",
-            "订单"
+            "空中",
+            "加油",
+            "飞过"
           ],
           "frame": "「飞机」是＿＿，它能＿＿，我觉得＿＿。"
         },
         {
-          "title": "珠海航展，中国军人暖心瞬间",
-          "url": "https://www.bilibili.com/video/BV18BU3zdE6f",
-          "dur": 60,
+          "title": "俄罗斯特技飞行队在珠海航展的表演主打一个勇 10多分钟的特技活动当中，压根就不安插休息间隙",
+          "url": "https://www.bilibili.com/video/BV14rUTzMEE5",
+          "dur": 515,
           "site": "B站",
-          "brief": "珠海航展：珠海航展，中国军人暖心瞬间",
+          "brief": "珠海航展：俄罗斯特技飞行队在珠海航展的表演主打一个勇 10多分钟的特技活动当中，压根就不安插休息间隙",
           "words": [
-            "航展",
-            "军人",
-            "飞机",
-            "飞行",
-            "观众",
-            "微笑"
-          ],
-          "frame": "「航展」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "【配音】美国访谈 中国战机真正实力有多强 美军飞行员直言真正实力远非画面所能判断",
-          "url": "https://www.bilibili.com/video/BV1z7UuzaE89",
-          "dur": 701,
-          "site": "B站",
-          "brief": "珠海航展：【配音】美国访谈 中国战机真正实力有多强 美军飞行员直言真正实力远非画面所能判断",
-          "words": [
-            "中国战机",
-            "美军飞行员",
+            "俄罗斯队",
             "珠海航展",
-            "画面",
-            "判断",
-            "实力"
+            "飞行表演",
+            "特技活动",
+            "不停歇",
+            "10分钟"
           ],
-          "frame": "「中国战机」是＿＿，它能＿＿，我觉得＿＿。"
+          "frame": "「俄罗斯队」是＿＿，它能＿＿，我觉得＿＿。"
         },
         {
-          "title": "非洲盲射被笑30年，珠海航展一亮相：黑叔叔的信仰射击不土了，航展新枪自带AI锁定，国产生死看这步",
-          "url": "https://www.bilibili.com/video/BV19yUKzjEvj",
-          "dur": 616,
+          "title": "【AC8 X 珠海航展】用Shadows的方式打开勇士飞行表演队",
+          "url": "https://www.bilibili.com/video/BV1S6UFzRExM",
+          "dur": 178,
           "site": "B站",
-          "brief": "珠海航展：非洲盲射被笑30年，珠海航展一亮相：黑叔叔的信仰射击不土了，航展新枪自带AI锁定，国产生死看这步",
+          "brief": "珠海航展：【AC8 X 珠海航展】用Shadows的方式打开勇士飞行表演队",
           "words": [
-            "非洲盲射",
             "珠海航展",
-            "黑叔叔",
-            "信仰射击",
-            "新枪",
-            "AI锁定"
+            "AC8飞机",
+            "表演",
+            "天空"
           ],
-          "frame": "「非洲盲射」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "挂高超、出双座，毛子还给做新发！新版歼-10CE有多猛？",
-          "url": "https://www.bilibili.com/video/BV13LUgzXEc2",
-          "dur": 1069,
-          "site": "B站",
-          "brief": "珠海航展：挂高超、出双座，毛子还给做新发！新版歼-10CE有多猛？",
-          "words": [
-            "歼10CE",
-            "航展",
-            "高超音速",
-            "双座飞机",
-            "毛子",
-            "新发明"
-          ],
-          "frame": "「歼10CE」是＿＿，它能＿＿，我觉得＿＿。"
+          "frame": "「珠海航展」是＿＿，它能＿＿，我觉得＿＿。"
         }
-      ]
-    },
-    "2026-12-16": {
+      ],
       "zskp": [
         {
           "title": "老鼠为什么叫“子鼠”？",
@@ -3575,7 +4343,8 @@
             "车轮",
             "传递"
           ],
-          "frame": "「汽车」是＿＿，它能＿＿，我觉得＿＿。"
+          "frame": "「汽车」是＿＿，它能＿＿，我觉得＿＿。",
+          "orient": "h"
         }
       ],
       "edu_english": [
@@ -3612,202 +4381,196 @@
           "tvid": "4328988270879900",
           "orient": "h"
         }
-      ],
-      "airshow": [
-        {
-          "title": "全程航拍！回眸第十六届珠海航展舰艇开放现场",
-          "url": "https://www.bilibili.com/video/BV1NGU3zyEFn",
-          "dur": 205,
-          "site": "B站",
-          "brief": "珠海航展：全程航拍！回眸第十六届珠海航展舰艇开放现场",
-          "words": [
-            "舰艇开放",
-            "航展现场",
-            "航拍飞机",
-            "观众观看",
-            "航展活动",
-            "珠海航展"
-          ],
-          "frame": "「舰艇开放」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "想不到我军轻型反无人机装备已经发展到这个地步《军工组直播切片》",
-          "url": "https://www.bilibili.com/video/BV1CGU3zCEFa",
-          "dur": 558,
-          "site": "B站",
-          "brief": "珠海航展：想不到我军轻型反无人机装备已经发展到这个地步《军工组直播切片》",
-          "words": [
-            "无人机",
-            "装备",
-            "珠海航展",
-            "发展",
-            "我军",
-            "航展"
-          ],
-          "frame": "「无人机」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "珠海航展新时代机械狗战法: 用远程火力压制对方火力后，放机器狼从死角靠近快速自爆。(珠海航展专题12/14）",
-          "url": "https://www.bilibili.com/video/BV1syUTzKEng",
-          "dur": 365,
-          "site": "B站",
-          "brief": "珠海航展：珠海航展新时代机械狗战法: 用远程火力压制对方火力后，放机器狼从死角靠近快速自爆。(珠海航展专题12/14）",
-          "words": [
-            "机械狗",
-            "远程火力",
-            "压制对方",
-            "机器狼",
-            "死角",
-            "靠近",
-            "自爆"
-          ],
-          "frame": "「机械狗」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "巴军事频道：巴空军参谋长接触多家中国军工，中巴空军防空合作升级【中文配音】",
-          "url": "https://www.bilibili.com/video/BV17MUGzKEax",
-          "dur": 498,
-          "site": "B站",
-          "brief": "珠海航展：巴军事频道：巴空军参谋长接触多家中国军工，中巴空军防空合作升级【中文配音】",
-          "words": [
-            "巴空军",
-            "参谋长",
-            "接触",
-            "中国军工",
-            "珠海航展",
-            "防空合作"
-          ],
-          "frame": "「巴空军」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "中国航展30周年，作为官方合作伙伴、官方指定用车的东风猛士展现越野大师魅力",
-          "url": "https://www.bilibili.com/video/BV1RHUNzVEKa",
-          "dur": 137,
-          "site": "B站",
-          "brief": "珠海航展：中国航展30周年，作为官方合作伙伴、官方指定用车的东风猛士展现越野大师魅力",
-          "words": [
-            "东风猛士",
-            "珠海航展",
-            "30周年",
-            "官方合作伙伴",
-            "指定用车",
-            "展现魅力"
-          ],
-          "frame": "「东风猛士」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "【4K】俄罗斯勇士飞行表演队穿云影子分离与合体，无比震撼的飞行表演！2026中国珠海航空展览会！苏35S，苏30SM战斗机组队飞行表演！中国珠海航展！",
-          "url": "https://www.bilibili.com/video/BV1kKUNzWEN2",
-          "dur": 39,
-          "site": "B站",
-          "brief": "珠海航展：【4K】俄罗斯勇士飞行表演队穿云影子分离与合体，无比震撼的飞行表演！2026中国珠海航空展览会！苏35S，苏30SM战斗机组队飞行表演！中国珠海航展！",
-          "words": [
-            "勇士飞行队",
-            "穿云影子",
-            "分离",
-            "合体",
-            "飞行表演",
-            "苏35S",
-            "苏30SM"
-          ],
-          "frame": "「勇士飞行队」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "新一代“天山发动机”官方宣传片，大推力矢量涡扇-15发动机、战机装上中国心（珠海航展）",
-          "url": "https://www.bilibili.com/video/BV1F6UgziEp9",
-          "dur": 63,
-          "site": "B站",
-          "brief": "珠海航展：新一代“天山发动机”官方宣传片，大推力矢量涡扇-15发动机、战机装上中国心（珠海航展）",
-          "words": [
-            "天山发动机",
-            "大推力",
-            "矢量涡扇15",
-            "战机",
-            "珠海航展",
-            "装上中国心"
-          ],
-          "frame": "「天山发动机」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "【4K】歼35开加力开出了8个马赫环！中国珠海航展！2026珠海航展！歼35战斗机飞行表演！",
-          "url": "https://www.bilibili.com/video/BV1tzUTzzEKE",
-          "dur": 43,
-          "site": "B站",
-          "brief": "珠海航展：【4K】歼35开加力开出了8个马赫环！中国珠海航展！2026珠海航展！歼35战斗机飞行表演！",
-          "words": [
-            "歼35飞机",
-            "珠海航展",
-            "开加力",
-            "8个马赫环",
-            "飞行表演"
-          ],
-          "frame": "「歼35飞机」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "珠海航展运20B飞行表演全过程（节选）",
-          "url": "https://www.bilibili.com/video/BV13yUPzzEqx",
-          "dur": 175,
-          "site": "B站",
-          "brief": "珠海航展：珠海航展运20B飞行表演全过程（节选）",
-          "words": [
-            "飞机表演",
-            "观众观看",
-            "空中翻滚",
-            "精彩瞬间",
-            "观众欢呼",
-            "航展现场"
-          ],
-          "frame": "「飞机表演」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "航展最后一天飞行表演记录-运油20",
-          "url": "https://www.bilibili.com/video/BV1JCUczkEyQ",
-          "dur": 104,
-          "site": "B站",
-          "brief": "珠海航展：航展最后一天飞行表演记录-运油20",
-          "words": [
-            "飞机",
-            "表演",
-            "观众",
-            "空中",
-            "加油",
-            "飞过"
-          ],
-          "frame": "「飞机」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "俄罗斯特技飞行队在珠海航展的表演主打一个勇 10多分钟的特技活动当中，压根就不安插休息间隙",
-          "url": "https://www.bilibili.com/video/BV14rUTzMEE5",
-          "dur": 515,
-          "site": "B站",
-          "brief": "珠海航展：俄罗斯特技飞行队在珠海航展的表演主打一个勇 10多分钟的特技活动当中，压根就不安插休息间隙",
-          "words": [
-            "俄罗斯队",
-            "珠海航展",
-            "飞行表演",
-            "特技活动",
-            "不停歇",
-            "10分钟"
-          ],
-          "frame": "「俄罗斯队」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "【AC8 X 珠海航展】用Shadows的方式打开勇士飞行表演队",
-          "url": "https://www.bilibili.com/video/BV1S6UFzRExM",
-          "dur": 178,
-          "site": "B站",
-          "brief": "珠海航展：【AC8 X 珠海航展】用Shadows的方式打开勇士飞行表演队",
-          "words": [
-            "珠海航展",
-            "AC8飞机",
-            "表演",
-            "天空"
-          ],
-          "frame": "「珠海航展」是＿＿，它能＿＿，我觉得＿＿。"
-        }
       ]
     },
     "2026-12-15": {
+      "airshow": [
+        {
+          "title": "12.15中国：🪖海军也来参加航展了！⚠️055和075全部开放展示 直-20T首次公开亮相 武器",
+          "url": "https://www.bilibili.com/video/BV1Y5UczaEeb",
+          "dur": 1238,
+          "site": "B站",
+          "brief": "珠海航展：12.15中国：🪖海军也来参加航展了！⚠️055和075全部开放展示 直-20T首次公开亮相 武器",
+          "words": [
+            "海军飞机",
+            "航展展示",
+            "直20T",
+            "首次亮相",
+            "武器"
+          ],
+          "frame": "「海军飞机」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "12.15中国：🪖 首次公开！国产高端微波武器来了：专打无人机蜂群 一次干掉一大片！",
+          "url": "https://www.bilibili.com/video/BV1QeUFzfEZT",
+          "dur": 123,
+          "site": "B站",
+          "brief": "珠海航展：12.15中国：🪖 首次公开！国产高端微波武器来了：专打无人机蜂群 一次干掉一大片！",
+          "words": [
+            "微波武器",
+            "无人机",
+            "珠海航展",
+            "公开",
+            "专打",
+            "干掉"
+          ],
+          "frame": "「微波武器」是＿＿，它能＿＿，我觉得＿＿。",
+          "orient": "h"
+        },
+        {
+          "title": "珠海航展讲座中，防空和近距离反无人机最好的技术路线还是编程弹打阿海德：雷达确认对方无人机数据，把炮弹打到相应坐标高度炸出大量预制破片拦截。",
+          "url": "https://www.bilibili.com/video/BV1CbCXzLEpm",
+          "dur": 482,
+          "site": "B站",
+          "brief": "珠海航展：珠海航展讲座中，防空和近距离反无人机最好的技术路线还是编程弹打阿海德：雷达确认对方无人机数据，把炮弹打到相应坐标高度炸出大量预制破片拦截。",
+          "words": [
+            "编程弹",
+            "雷达",
+            "炮弹",
+            "坐标",
+            "炸出",
+            "破片"
+          ],
+          "frame": "「编程弹」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "霰弹机枪！温压手雷！歼10CE也能挂鹰击21了？火力恐惧症没了...手是真痒了！",
+          "url": "https://www.bilibili.com/video/BV1tkC9zxE3o",
+          "dur": 592,
+          "site": "B站",
+          "brief": "珠海航展：霰弹机枪！温压手雷！歼10CE也能挂鹰击21了？火力恐惧症没了...手是真痒了！",
+          "words": [
+            "歼10CE",
+            "挂载",
+            "鹰击21",
+            "霰弹机枪",
+            "温压手雷",
+            "珠海航展"
+          ],
+          "frame": "「歼10CE」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "【4K】【燃向混剪】【珠海航展】 【法新社滤镜警告】歼-16飞行表演混剪",
+          "url": "https://www.bilibili.com/video/BV1zcUcz3EmL",
+          "dur": 112,
+          "site": "B站",
+          "brief": "珠海航展：【4K】【燃向混剪】【珠海航展】 【法新社滤镜警告】歼-16飞行表演混剪",
+          "words": [
+            "歼16飞机",
+            "珠海航展",
+            "飞行表演",
+            "4K混剪",
+            "法新社滤镜"
+          ],
+          "frame": "「歼16飞机」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "一架歼-20从眼前滑过是什么感觉？300页、870千字、1000多张图，183款战机一次看全｜《现代战机大百科》众筹版，军迷百科图鉴，翻书像走一遍珠海航展跑道",
+          "url": "https://www.bilibili.com/video/BV1hWUAzPELd",
+          "dur": 86,
+          "site": "B站",
+          "brief": "珠海航展：一架歼-20从眼前滑过是什么感觉？300页、870千字、1000多张图，183款战机一次看全｜《现代战机大百科》众筹版，军迷百科图鉴，翻书像走一遍珠海航展跑道",
+          "words": [
+            "歼20",
+            "眼前滑过",
+            "300页",
+            "870千字",
+            "183款战机"
+          ],
+          "frame": "「歼20」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "外行逛珠海航展：歼-35、运-20B、空警500A看花眼",
+          "url": "https://www.bilibili.com/video/BV1y3CyzREN9",
+          "dur": 291,
+          "site": "B站",
+          "brief": "珠海航展：外行逛珠海航展：歼-35、运-20B、空警500A看花眼",
+          "words": [
+            "歼35",
+            "运20B",
+            "空警500A",
+            "珠海航展",
+            "看花眼"
+          ],
+          "frame": "「歼35」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "夕阳下2架运20运输机 相继从珠海起飞升空",
+          "url": "https://www.bilibili.com/video/BV1joUNzJEbK",
+          "dur": 296,
+          "site": "B站",
+          "brief": "珠海航展：夕阳下2架运20运输机 相继从珠海起飞升空",
+          "words": [
+            "运20飞机",
+            "珠海航展",
+            "夕阳下",
+            "起飞升空"
+          ],
+          "frame": "「运20飞机」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "【十六届珠海航展】12.13中午开始放晴，运20B旱地拔葱➕小角度机动转弯➕俯冲通场",
+          "url": "https://www.bilibili.com/video/BV13ACUzmECy",
+          "dur": 561,
+          "site": "B站",
+          "brief": "珠海航展：【十六届珠海航展】12.13中午开始放晴，运20B旱地拔葱➕小角度机动转弯➕俯冲通场",
+          "words": [
+            "航展",
+            "运20B",
+            "开始",
+            "放晴",
+            "机动转弯",
+            "俯冲"
+          ],
+          "frame": "「航展」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "珠海航展之俄罗斯勇士飞行表演队",
+          "url": "https://www.bilibili.com/video/BV1wXC9zUEYp",
+          "dur": 183,
+          "site": "B站",
+          "brief": "珠海航展：珠海航展之俄罗斯勇士飞行表演队",
+          "words": [
+            "航展",
+            "勇士队",
+            "飞机",
+            "表演",
+            "飞行",
+            "观众"
+          ],
+          "frame": "「航展」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "珠海航展最精彩的单机飞行表演- Su35",
+          "url": "https://www.bilibili.com/video/BV1gcUFzpEhC",
+          "dur": 286,
+          "site": "B站",
+          "brief": "珠海航展：珠海航展最精彩的单机飞行表演- Su35",
+          "words": [
+            "珠海航展",
+            "Su35飞机",
+            "表演",
+            "飞得很高",
+            "转圈圈",
+            "观众"
+          ],
+          "frame": "「珠海航展」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "【AC8 X 珠海航展】用AC8的方式打开勇士飞行表演队",
+          "url": "https://www.bilibili.com/video/BV1S6UFzRExM",
+          "dur": 178,
+          "site": "B站",
+          "brief": "珠海航展：【AC8 X 珠海航展】用AC8的方式打开勇士飞行表演队",
+          "words": [
+            "AC8飞机",
+            "珠海航展",
+            "表演",
+            "天空"
+          ],
+          "frame": "「AC8飞机」是＿＿，它能＿＿，我觉得＿＿。"
+        }
+      ],
       "zskp": [
         {
           "title": "“婚礼”原本竟叫作“昏”！",
@@ -4005,8 +4768,7 @@
             "做事",
             "别多"
           ],
-          "frame": "这个故事叫「画蛇」，它的意思是＿＿，我学会了＿＿。",
-          "orient": "h"
+          "frame": "这个故事叫「画蛇」，它的意思是＿＿，我学会了＿＿。"
         }
       ],
       "cctv_live": [
@@ -4533,196 +5295,191 @@
           "tvid": "3242855713148900",
           "orient": "h"
         }
-      ],
-      "airshow": [
-        {
-          "title": "12.15中国：🪖海军也来参加航展了！⚠️055和075全部开放展示 直-20T首次公开亮相 武器",
-          "url": "https://www.bilibili.com/video/BV1Y5UczaEeb",
-          "dur": 1238,
-          "site": "B站",
-          "brief": "珠海航展：12.15中国：🪖海军也来参加航展了！⚠️055和075全部开放展示 直-20T首次公开亮相 武器",
-          "words": [
-            "海军飞机",
-            "航展展示",
-            "直20T",
-            "首次亮相",
-            "武器"
-          ],
-          "frame": "「海军飞机」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "12.15中国：🪖 首次公开！国产高端微波武器来了：专打无人机蜂群 一次干掉一大片！",
-          "url": "https://www.bilibili.com/video/BV1QeUFzfEZT",
-          "dur": 123,
-          "site": "B站",
-          "brief": "珠海航展：12.15中国：🪖 首次公开！国产高端微波武器来了：专打无人机蜂群 一次干掉一大片！",
-          "words": [
-            "微波武器",
-            "无人机",
-            "珠海航展",
-            "公开",
-            "专打",
-            "干掉"
-          ],
-          "frame": "「微波武器」是＿＿，它能＿＿，我觉得＿＿。",
-          "orient": "h"
-        },
-        {
-          "title": "珠海航展讲座中，防空和近距离反无人机最好的技术路线还是编程弹打阿海德：雷达确认对方无人机数据，把炮弹打到相应坐标高度炸出大量预制破片拦截。",
-          "url": "https://www.bilibili.com/video/BV1CbCXzLEpm",
-          "dur": 482,
-          "site": "B站",
-          "brief": "珠海航展：珠海航展讲座中，防空和近距离反无人机最好的技术路线还是编程弹打阿海德：雷达确认对方无人机数据，把炮弹打到相应坐标高度炸出大量预制破片拦截。",
-          "words": [
-            "编程弹",
-            "雷达",
-            "炮弹",
-            "坐标",
-            "炸出",
-            "破片"
-          ],
-          "frame": "「编程弹」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "霰弹机枪！温压手雷！歼10CE也能挂鹰击21了？火力恐惧症没了...手是真痒了！",
-          "url": "https://www.bilibili.com/video/BV1tkC9zxE3o",
-          "dur": 592,
-          "site": "B站",
-          "brief": "珠海航展：霰弹机枪！温压手雷！歼10CE也能挂鹰击21了？火力恐惧症没了...手是真痒了！",
-          "words": [
-            "歼10CE",
-            "挂载",
-            "鹰击21",
-            "霰弹机枪",
-            "温压手雷",
-            "珠海航展"
-          ],
-          "frame": "「歼10CE」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "【4K】【燃向混剪】【珠海航展】 【法新社滤镜警告】歼-16飞行表演混剪",
-          "url": "https://www.bilibili.com/video/BV1zcUcz3EmL",
-          "dur": 112,
-          "site": "B站",
-          "brief": "珠海航展：【4K】【燃向混剪】【珠海航展】 【法新社滤镜警告】歼-16飞行表演混剪",
-          "words": [
-            "歼16飞机",
-            "珠海航展",
-            "飞行表演",
-            "4K混剪",
-            "法新社滤镜"
-          ],
-          "frame": "「歼16飞机」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "一架歼-20从眼前滑过是什么感觉？300页、870千字、1000多张图，183款战机一次看全｜《现代战机大百科》众筹版，军迷百科图鉴，翻书像走一遍珠海航展跑道",
-          "url": "https://www.bilibili.com/video/BV1hWUAzPELd",
-          "dur": 86,
-          "site": "B站",
-          "brief": "珠海航展：一架歼-20从眼前滑过是什么感觉？300页、870千字、1000多张图，183款战机一次看全｜《现代战机大百科》众筹版，军迷百科图鉴，翻书像走一遍珠海航展跑道",
-          "words": [
-            "歼20",
-            "眼前滑过",
-            "300页",
-            "870千字",
-            "183款战机"
-          ],
-          "frame": "「歼20」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "外行逛珠海航展：歼-35、运-20B、空警500A看花眼",
-          "url": "https://www.bilibili.com/video/BV1y3CyzREN9",
-          "dur": 291,
-          "site": "B站",
-          "brief": "珠海航展：外行逛珠海航展：歼-35、运-20B、空警500A看花眼",
-          "words": [
-            "歼35",
-            "运20B",
-            "空警500A",
-            "珠海航展",
-            "看花眼"
-          ],
-          "frame": "「歼35」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "夕阳下2架运20运输机 相继从珠海起飞升空",
-          "url": "https://www.bilibili.com/video/BV1joUNzJEbK",
-          "dur": 296,
-          "site": "B站",
-          "brief": "珠海航展：夕阳下2架运20运输机 相继从珠海起飞升空",
-          "words": [
-            "运20飞机",
-            "珠海航展",
-            "夕阳下",
-            "起飞升空"
-          ],
-          "frame": "「运20飞机」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "【十六届珠海航展】12.13中午开始放晴，运20B旱地拔葱➕小角度机动转弯➕俯冲通场",
-          "url": "https://www.bilibili.com/video/BV13ACUzmECy",
-          "dur": 561,
-          "site": "B站",
-          "brief": "珠海航展：【十六届珠海航展】12.13中午开始放晴，运20B旱地拔葱➕小角度机动转弯➕俯冲通场",
-          "words": [
-            "航展",
-            "运20B",
-            "开始",
-            "放晴",
-            "机动转弯",
-            "俯冲"
-          ],
-          "frame": "「航展」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "珠海航展之俄罗斯勇士飞行表演队",
-          "url": "https://www.bilibili.com/video/BV1wXC9zUEYp",
-          "dur": 183,
-          "site": "B站",
-          "brief": "珠海航展：珠海航展之俄罗斯勇士飞行表演队",
-          "words": [
-            "航展",
-            "勇士队",
-            "飞机",
-            "表演",
-            "飞行",
-            "观众"
-          ],
-          "frame": "「航展」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "珠海航展最精彩的单机飞行表演- Su35",
-          "url": "https://www.bilibili.com/video/BV1gcUFzpEhC",
-          "dur": 286,
-          "site": "B站",
-          "brief": "珠海航展：珠海航展最精彩的单机飞行表演- Su35",
-          "words": [
-            "珠海航展",
-            "Su35飞机",
-            "表演",
-            "飞得很高",
-            "转圈圈",
-            "观众"
-          ],
-          "frame": "「珠海航展」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "【AC8 X 珠海航展】用AC8的方式打开勇士飞行表演队",
-          "url": "https://www.bilibili.com/video/BV1S6UFzRExM",
-          "dur": 178,
-          "site": "B站",
-          "brief": "珠海航展：【AC8 X 珠海航展】用AC8的方式打开勇士飞行表演队",
-          "words": [
-            "AC8飞机",
-            "珠海航展",
-            "表演",
-            "天空"
-          ],
-          "frame": "「AC8飞机」是＿＿，它能＿＿，我觉得＿＿。"
-        }
       ]
     },
     "2026-12-14": {
+      "airshow": [
+        {
+          "title": "珠海航展归来的小舰长，节目上也炫耀起歼35a模型，讲起新闻里的076四川舰自信多了，那是真见过！",
+          "url": "https://www.bilibili.com/video/BV1ptyPz1EAa",
+          "dur": 1651,
+          "site": "B站",
+          "brief": "珠海航展：珠海航展归来的小舰长，节目上也炫耀起歼35a模型，讲起新闻里的076四川舰自信多了，那是真见过！",
+          "words": [
+            "小舰长",
+            "歼35a模型",
+            "076四川舰"
+          ],
+          "frame": "「小舰长」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "翱翔于空天——2026珠海航展 · 八一飞行表演队合集",
+          "url": "https://www.bilibili.com/video/BV1wLyTzHEUr",
+          "dur": 213,
+          "site": "B站",
+          "brief": "珠海航展：翱翔于空天——2026珠海航展 · 八一飞行表演队合集",
+          "words": [
+            "飞机",
+            "表演队",
+            "在天上飞",
+            "转圈圈",
+            "喷火",
+            "观众"
+          ],
+          "frame": "「飞机」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "12月13日 珠海航展 美军准将克拉克胆战心惊 透漏美国打中国毫无胜算",
+          "url": "https://www.bilibili.com/video/BV1LCyPzvEgZ",
+          "dur": 1134,
+          "site": "B站",
+          "brief": "珠海航展：12月13日 珠海航展 美军准将克拉克胆战心惊 透漏美国打中国毫无胜算",
+          "words": [
+            "航展",
+            "准将",
+            "克拉克",
+            "透漏",
+            "美国",
+            "中国"
+          ],
+          "frame": "「航展」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "2026珠海航展：新型号运-20B首次公开飞行表演",
+          "url": "https://www.bilibili.com/video/BV1HQkizaE96",
+          "dur": 296,
+          "site": "B站",
+          "brief": "珠海航展：2026珠海航展：新型号运-20B首次公开飞行表演",
+          "words": [
+            "新型号",
+            "运20B",
+            "首次",
+            "公开",
+            "飞行",
+            "表演"
+          ],
+          "frame": "「新型号」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "护国重器云集！直击2026珠海航展多款新装备首次亮相，运20A，运20B打开舱门观看",
+          "url": "https://www.bilibili.com/video/BV1udCTzcEot",
+          "dur": 358,
+          "site": "B站",
+          "brief": "珠海航展：护国重器云集！直击2026珠海航展多款新装备首次亮相，运20A，运20B打开舱门观看",
+          "words": [
+            "运20A",
+            "运20B",
+            "打开",
+            "舱门",
+            "观看",
+            "航展",
+            "亮相"
+          ],
+          "frame": "「运20A」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "珠海航展：空军歼-20A双机编队；首次亮相飞行表演！",
+          "url": "https://www.bilibili.com/video/BV1HfkSzNEeN",
+          "dur": 133,
+          "site": "B站",
+          "brief": "珠海航展：珠海航展：空军歼-20A双机编队；首次亮相飞行表演！",
+          "words": [
+            "歼20A",
+            "编队",
+            "飞行",
+            "表演",
+            "珠海",
+            "航展"
+          ],
+          "frame": "「歼20A」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "新型军事大型雷达探测各种目标，首次亮相珠海航展探测，贲德院士介绍什么是相控阵雷达。中国第十六届国际航展航展博览会。2026年12月11日。",
+          "url": "https://www.bilibili.com/video/BV15zCtzaE7C",
+          "dur": 403,
+          "site": "B站",
+          "brief": "珠海航展：新型军事大型雷达探测各种目标，首次亮相珠海航展探测，贲德院士介绍什么是相控阵雷达。中国第十六届国际航展航展博览会。2026年12月11日。",
+          "words": [
+            "大型雷达",
+            "珠海航展",
+            "贲德院士",
+            "相控阵",
+            "探测目标",
+            "亮相",
+            "航展博览会"
+          ],
+          "frame": "「大型雷达」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "香港新闻报道：珠海航展展期延长至7日，解放军多款最新战机首次亮相！",
+          "url": "https://www.bilibili.com/video/BV1FKkXzMEJ6",
+          "dur": 124,
+          "site": "B站",
+          "brief": "珠海航展：香港新闻报道：珠海航展展期延长至7日，解放军多款最新战机首次亮相！",
+          "words": [
+            "珠海航展",
+            "延长",
+            "7日",
+            "解放军",
+            "战机",
+            "亮相"
+          ],
+          "frame": "珠海航展延长到＿＿日，解放军的＿首次在航展上＿。"
+        },
+        {
+          "title": "中国人形机器兵首次亮相！直击人形机器兵、机器狼硬核协同",
+          "url": "https://www.bilibili.com/video/BV1yMkBzzEWK",
+          "dur": 219,
+          "site": "B站",
+          "brief": "珠海航展：中国人形机器兵首次亮相！直击人形机器兵、机器狼硬核协同",
+          "words": [
+            "机器兵",
+            "亮相",
+            "航展",
+            "机器狼",
+            "协同"
+          ],
+          "frame": "「机器兵」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "直-20外贸版！换发动机跟外型也不一样、直20也推出的出口型号了，在珠海航展·公开亮相",
+          "url": "https://www.bilibili.com/video/BV1sek8zSESu",
+          "dur": 38,
+          "site": "B站",
+          "brief": "珠海航展：直-20外贸版！换发动机跟外型也不一样、直20也推出的出口型号了，在珠海航展·公开亮相",
+          "words": [
+            "直20",
+            "换发动机",
+            "外形",
+            "珠海航展",
+            "出口型号",
+            "亮相"
+          ],
+          "frame": "「直20」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "12月2日俄罗斯“勇士飞行表演队”飞抵珠海。空军多型战机在珠海展开适应性训练。海军运-9反潜机亮相第十六届航展。中国国际航空博览会科技。2026年12月2日",
+          "url": "https://www.bilibili.com/video/BV1Wp1kz4Eht",
+          "dur": 292,
+          "site": "B站",
+          "brief": "珠海航展：12月2日俄罗斯“勇士飞行表演队”飞抵珠海。空军多型战机在珠海展开适应性训练。海军运-9反潜机亮相第十六届航展。中国国际航空博览会科技。2026年12月2日",
+          "words": [
+            "珠海",
+            "战机",
+            "训练",
+            "反潜机",
+            "航展"
+          ],
+          "frame": "「珠海」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "舰载高超声速反舰导弹鹰击-20亮相珠海航展，记者惊叹：这是能让看的吗？2025年九三阅兵首次公开亮相，可打击敌方航母",
+          "url": "https://www.bilibili.com/video/BV1utkazYEyX",
+          "dur": 20,
+          "site": "B站",
+          "brief": "珠海航展：舰载高超声速反舰导弹鹰击-20亮相珠海航展，记者惊叹：这是能让看的吗？2025年九三阅兵首次公开亮相，可打击敌方航母"
+        }
+      ],
       "zskp": [
         {
           "title": "第182集丨《密码锁的工作原理》",
@@ -4881,8 +5638,7 @@
             "化工",
             "丰碑"
           ],
-          "frame": "「科学家」是一位＿＿，他做过＿＿，最让我佩服的是＿＿。",
-          "orient": "v"
+          "frame": "「科学家」是一位＿＿，他做过＿＿，最让我佩服的是＿＿。"
         },
         {
           "title": "纪念侯德榜先生诞辰130周年之侯德榜与侯氏制碱法",
@@ -5468,7 +6224,8 @@
             "原理",
             "到底"
           ],
-          "frame": "「滑轮」是＿＿，它能＿＿，我觉得＿＿。"
+          "frame": "「滑轮」是＿＿，它能＿＿，我觉得＿＿。",
+          "orient": "h"
         },
         {
           "title": "天才设计-高铁受电弓工作原理",
@@ -5540,192 +6297,203 @@
           "tvid": "3255690367073200",
           "orient": "h"
         }
-      ],
+      ]
+    },
+    "2026-12-13": {
       "airshow": [
         {
-          "title": "珠海航展归来的小舰长，节目上也炫耀起歼35a模型，讲起新闻里的076四川舰自信多了，那是真见过！",
-          "url": "https://www.bilibili.com/video/BV1ptyPz1EAa",
-          "dur": 1651,
+          "title": "空海陆联合作战体系小结珠海航展。亮相中国第十六届国际航展航展博览会。军事装备直升机、歼击机、运输机、舰艇航母汇总集合介绍。2026年12月12日大国重器航展。",
+          "url": "https://www.bilibili.com/video/BV1cPyczvErS",
+          "dur": 1312,
           "site": "B站",
-          "brief": "珠海航展：珠海航展归来的小舰长，节目上也炫耀起歼35a模型，讲起新闻里的076四川舰自信多了，那是真见过！",
-          "words": [
-            "小舰长",
-            "歼35a模型",
-            "076四川舰"
-          ],
-          "frame": "「小舰长」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "翱翔于空天——2026珠海航展 · 八一飞行表演队合集",
-          "url": "https://www.bilibili.com/video/BV1wLyTzHEUr",
-          "dur": 213,
-          "site": "B站",
-          "brief": "珠海航展：翱翔于空天——2026珠海航展 · 八一飞行表演队合集",
-          "words": [
-            "飞机",
-            "表演队",
-            "在天上飞",
-            "转圈圈",
-            "喷火",
-            "观众"
-          ],
-          "frame": "「飞机」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "12月13日 珠海航展 美军准将克拉克胆战心惊 透漏美国打中国毫无胜算",
-          "url": "https://www.bilibili.com/video/BV1LCyPzvEgZ",
-          "dur": 1134,
-          "site": "B站",
-          "brief": "珠海航展：12月13日 珠海航展 美军准将克拉克胆战心惊 透漏美国打中国毫无胜算",
+          "brief": "珠海航展：空海陆联合作战体系小结珠海航展。亮相中国第十六届国际航展航展博览会。军事装备直升机、歼击机、运输机、舰艇航母汇总集合介绍。2026年12月12日大国重器航展。",
           "words": [
             "航展",
-            "准将",
-            "克拉克",
-            "透漏",
-            "美国",
-            "中国"
+            "直升机",
+            "歼击机",
+            "运输机",
+            "舰艇",
+            "航母",
+            "航展博览会"
           ],
           "frame": "「航展」是＿＿，它能＿＿，我觉得＿＿。"
         },
         {
-          "title": "2026珠海航展：新型号运-20B首次公开飞行表演",
-          "url": "https://www.bilibili.com/video/BV1HQkizaE96",
-          "dur": 296,
+          "title": "12.12 珠海航展 歼16D 彩虹7无人机",
+          "url": "https://www.bilibili.com/video/BV1bKCZziEFz",
+          "dur": 378,
           "site": "B站",
-          "brief": "珠海航展：2026珠海航展：新型号运-20B首次公开飞行表演",
+          "brief": "珠海航展：12.12 珠海航展 歼16D 彩虹7无人机",
           "words": [
-            "新型号",
-            "运20B",
-            "首次",
-            "公开",
-            "飞行",
-            "表演"
+            "歼16D飞机",
+            "彩虹无人机",
+            "航展现场",
+            "飞行表演",
+            "观众欢呼"
           ],
-          "frame": "「新型号」是＿＿，它能＿＿，我觉得＿＿。"
+          "frame": "「歼16D飞机」是＿＿，它能＿＿，我觉得＿＿。"
         },
         {
-          "title": "护国重器云集！直击2026珠海航展多款新装备首次亮相，运20A，运20B打开舱门观看",
-          "url": "https://www.bilibili.com/video/BV1udCTzcEot",
-          "dur": 358,
-          "site": "B站",
-          "brief": "珠海航展：护国重器云集！直击2026珠海航展多款新装备首次亮相，运20A，运20B打开舱门观看",
-          "words": [
-            "运20A",
-            "运20B",
-            "打开",
-            "舱门",
-            "观看",
-            "航展",
-            "亮相"
-          ],
-          "frame": "「运20A」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "珠海航展：空军歼-20A双机编队；首次亮相飞行表演！",
-          "url": "https://www.bilibili.com/video/BV1HfkSzNEeN",
+          "title": "12.12中国：🪖新一代“机器獒”曝光 可装备重武器和无人机！直击“机器獒”示范组队战 一人就能操控！",
+          "url": "https://www.bilibili.com/video/BV1cgyAzuELU",
           "dur": 133,
           "site": "B站",
-          "brief": "珠海航展：珠海航展：空军歼-20A双机编队；首次亮相飞行表演！",
+          "brief": "珠海航展：12.12中国：🪖新一代“机器獒”曝光 可装备重武器和无人机！直击“机器獒”示范组队战 一人就能操控！",
+          "words": [
+            "机器獒",
+            "装备",
+            "武器",
+            "无人机",
+            "操控"
+          ],
+          "frame": "「机器獒」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "【4K|120P】鹰击长空！珠海航展专业日 从八一队、歼35A到鲲鹏亮翅 一个视频带您看完珠海航展飞行表演——原声纯享版",
+          "url": "https://www.bilibili.com/video/BV1GeyNzhExe",
+          "dur": 1173,
+          "site": "B站",
+          "brief": "珠海航展：【4K|120P】鹰击长空！珠海航展专业日 从八一队、歼35A到鲲鹏亮翅 一个视频带您看完珠海航展飞行表演——原声纯享版",
+          "words": [
+            "飞机表演",
+            "八一队飞机",
+            "歼35A飞机",
+            "鲲鹏飞机",
+            "空中飞行",
+            "航展现场"
+          ],
+          "frame": "「飞机表演」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "12.12中国：🪖国产激光枪来了！可全自动跟瞄！⚠️现场测试影像曝光：瞬间“烧毁”280米外目标",
+          "url": "https://www.bilibili.com/video/BV1udyPz4EhL",
+          "dur": 206,
+          "site": "B站",
+          "brief": "珠海航展：12.12中国：🪖国产激光枪来了！可全自动跟瞄！⚠️现场测试影像曝光：瞬间“烧毁”280米外目标",
+          "words": [
+            "国产激光枪",
+            "全自动跟瞄",
+            "现场测试",
+            "瞬间烧毁",
+            "280米外",
+            "目标"
+          ],
+          "frame": "「国产激光枪」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "【庆祝第16届中国航展成功举办】中国人民解放军空军八一飞行表演队6架歼10C表演机，低空通场珠海金湾机场。",
+          "url": "https://www.bilibili.com/video/BV1QtyAzdEGe",
+          "dur": 32,
+          "site": "B站",
+          "brief": "珠海航展：【庆祝第16届中国航展成功举办】中国人民解放军空军八一飞行表演队6架歼10C表演机，低空通场珠海金湾机场。",
+          "words": [
+            "歼10C",
+            "表演队",
+            "低空",
+            "珠海",
+            "机场",
+            "庆祝",
+            "航展"
+          ],
+          "frame": "「歼10C」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "【2026珠海航展】歼16飞行表演-左发推力大！右发大推力！",
+          "url": "https://www.bilibili.com/video/BV1rgyAzuEdi",
+          "dur": 158,
+          "site": "B站",
+          "brief": "珠海航展：【2026珠海航展】歼16飞行表演-左发推力大！右发大推力！",
+          "words": [
+            "歼16飞机",
+            "珠海航展",
+            "飞行表演",
+            "左发动机",
+            "右发动机",
+            "推力大"
+          ],
+          "frame": "「歼16飞机」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "新闻周刊人物：歼-20A最新隐身战斗机升级款首秀珠海航展，飞行员杨航、刑振琨首秀歼击机讲述飞行，中国第十六届航展。2026年12月12日。",
+          "url": "https://www.bilibili.com/video/BV1sWyPzEEmo",
+          "dur": 615,
+          "site": "B站",
+          "brief": "珠海航展：新闻周刊人物：歼-20A最新隐身战斗机升级款首秀珠海航展，飞行员杨航、刑振琨首秀歼击机讲述飞行，中国第十六届航展。2026年12月12日。",
           "words": [
             "歼20A",
-            "编队",
-            "飞行",
-            "表演",
+            "飞行员",
+            "航展",
             "珠海",
-            "航展"
+            "首秀",
+            "飞行"
           ],
           "frame": "「歼20A」是＿＿，它能＿＿，我觉得＿＿。"
         },
         {
-          "title": "新型军事大型雷达探测各种目标，首次亮相珠海航展探测，贲德院士介绍什么是相控阵雷达。中国第十六届国际航展航展博览会。2026年12月11日。",
-          "url": "https://www.bilibili.com/video/BV15zCtzaE7C",
-          "dur": 403,
+          "title": "直20批量列装了，中国为何还向俄买卡32",
+          "url": "https://www.bilibili.com/video/BV1GiCdzMEyG",
+          "dur": 223,
           "site": "B站",
-          "brief": "珠海航展：新型军事大型雷达探测各种目标，首次亮相珠海航展探测，贲德院士介绍什么是相控阵雷达。中国第十六届国际航展航展博览会。2026年12月11日。",
+          "brief": "珠海航展：直20批量列装了，中国为何还向俄买卡32",
           "words": [
-            "大型雷达",
+            "直20飞机",
             "珠海航展",
-            "贲德院士",
-            "相控阵",
-            "探测目标",
-            "亮相",
-            "航展博览会"
+            "批量列装",
+            "中国军队",
+            "俄罗斯卡32",
+            "为什么"
           ],
-          "frame": "「大型雷达」是＿＿，它能＿＿，我觉得＿＿。"
+          "frame": "「直20飞机」是＿＿，它能＿＿，我觉得＿＿。"
         },
         {
-          "title": "香港新闻报道：珠海航展展期延长至7日，解放军多款最新战机首次亮相！",
-          "url": "https://www.bilibili.com/video/BV1FKkXzMEJ6",
-          "dur": 124,
+          "title": "鲲鹏负重千里，亦可辗转长空——运油-20的飞行表演来了",
+          "url": "https://www.bilibili.com/video/BV1qfyAzvE2t",
+          "dur": 141,
           "site": "B站",
-          "brief": "珠海航展：香港新闻报道：珠海航展展期延长至7日，解放军多款最新战机首次亮相！",
+          "brief": "珠海航展：鲲鹏负重千里，亦可辗转长空——运油-20的飞行表演来了",
           "words": [
+            "鲲鹏",
+            "飞行表演",
             "珠海航展",
-            "延长",
-            "7日",
-            "解放军",
-            "战机",
-            "亮相"
+            "运油20",
+            "负重",
+            "长空"
           ],
-          "frame": "珠海航展延长到＿＿日，解放军的＿首次在航展上＿。"
+          "frame": "「鲲鹏」是＿＿，它能＿＿，我觉得＿＿。"
         },
         {
-          "title": "中国人形机器兵首次亮相！直击人形机器兵、机器狼硬核协同",
-          "url": "https://www.bilibili.com/video/BV1yMkBzzEWK",
-          "dur": 219,
+          "title": "【4K 60FPS】珠海航展飞行表演｜极致暴力美学，表演队轮流炸场",
+          "url": "https://www.bilibili.com/video/BV1H9yNzmEdo",
+          "dur": 293,
           "site": "B站",
-          "brief": "珠海航展：中国人形机器兵首次亮相！直击人形机器兵、机器狼硬核协同",
+          "brief": "珠海航展：【4K 60FPS】珠海航展飞行表演｜极致暴力美学，表演队轮流炸场",
           "words": [
-            "机器兵",
-            "亮相",
-            "航展",
-            "机器狼",
-            "协同"
-          ],
-          "frame": "「机器兵」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "直-20外贸版！换发动机跟外型也不一样、直20也推出的出口型号了，在珠海航展·公开亮相",
-          "url": "https://www.bilibili.com/video/BV1sek8zSESu",
-          "dur": 38,
-          "site": "B站",
-          "brief": "珠海航展：直-20外贸版！换发动机跟外型也不一样、直20也推出的出口型号了，在珠海航展·公开亮相",
-          "words": [
-            "直20",
-            "换发动机",
-            "外形",
+            "飞机表演队",
             "珠海航展",
-            "出口型号",
-            "亮相"
+            "轮流表演",
+            "飞行表演",
+            "炸场"
           ],
-          "frame": "「直20」是＿＿，它能＿＿，我觉得＿＿。",
-          "orient": "h"
+          "frame": "「飞机表演队」是＿＿，它能＿＿，我觉得＿＿。"
         },
         {
-          "title": "12月2日俄罗斯“勇士飞行表演队”飞抵珠海。空军多型战机在珠海展开适应性训练。海军运-9反潜机亮相第十六届航展。中国国际航空博览会科技。2026年12月2日",
-          "url": "https://www.bilibili.com/video/BV1Wp1kz4Eht",
-          "dur": 292,
+          "title": "2026珠海航展：勇士骑士表演队暴力炸精彩片段",
+          "url": "https://www.bilibili.com/video/BV1zJyTzUEZN",
+          "dur": 53,
           "site": "B站",
-          "brief": "珠海航展：12月2日俄罗斯“勇士飞行表演队”飞抵珠海。空军多型战机在珠海展开适应性训练。海军运-9反潜机亮相第十六届航展。中国国际航空博览会科技。2026年12月2日",
+          "brief": "珠海航展：2026珠海航展：勇士骑士表演队暴力炸精彩片段",
           "words": [
-            "珠海",
-            "战机",
-            "训练",
-            "反潜机",
-            "航展"
+            "勇士骑士队",
+            "飞机",
+            "飞过",
+            "天空",
+            "表演",
+            "炸药包",
+            "爆炸"
           ],
-          "frame": "「珠海」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "舰载高超声速反舰导弹鹰击-20亮相珠海航展，记者惊叹：这是能让看的吗？2025年九三阅兵首次公开亮相，可打击敌方航母",
-          "url": "https://www.bilibili.com/video/BV1utkazYEyX",
-          "dur": 20,
-          "site": "B站",
-          "brief": "珠海航展：舰载高超声速反舰导弹鹰击-20亮相珠海航展，记者惊叹：这是能让看的吗？2025年九三阅兵首次公开亮相，可打击敌方航母"
+          "frame": "「勇士骑士队」是＿＿，它能＿＿，我觉得＿＿。"
         }
-      ]
-    },
-    "2026-12-13": {
+      ],
       "zskp": [
         {
           "title": "一口锅里藏着中国人的烹饪智慧！",
@@ -5757,8 +6525,7 @@
             "耳朵疼",
             "保护它"
           ],
-          "frame": "「小耳朵」是＿＿，它能＿＿，我觉得＿＿。",
-          "orient": "v"
+          "frame": "「小耳朵」是＿＿，它能＿＿，我觉得＿＿。"
         },
         {
           "title": "白头发：主人，请别急着拔掉我！",
@@ -6323,7 +7090,8 @@
             "父母",
             "送别"
           ],
-          "frame": "「军舰」是一种＿＿，它身上有＿＿，最厉害的是＿＿。"
+          "frame": "「军舰」是一种＿＿，它身上有＿＿，最厉害的是＿＿。",
+          "orient": "v"
         },
         {
           "title": "【载具专精】三角洲最强防空车，大战场移动的1500分，其作用堪比滚木",
@@ -6455,203 +7223,195 @@
           "tvid": "8738493936048500",
           "orient": "h"
         }
-      ],
+      ]
+    },
+    "2026-12-12": {
       "airshow": [
         {
-          "title": "空海陆联合作战体系小结珠海航展。亮相中国第十六届国际航展航展博览会。军事装备直升机、歼击机、运输机、舰艇航母汇总集合介绍。2026年12月12日大国重器航展。",
-          "url": "https://www.bilibili.com/video/BV1cPyczvErS",
-          "dur": 1312,
+          "title": "12.12 珠海航展八一升空 美军将军抢看歼35A 中国航母五虎将亮相。",
+          "url": "https://www.bilibili.com/video/BV13WC4z9Ecj",
+          "dur": 546,
           "site": "B站",
-          "brief": "珠海航展：空海陆联合作战体系小结珠海航展。亮相中国第十六届国际航展航展博览会。军事装备直升机、歼击机、运输机、舰艇航母汇总集合介绍。2026年12月12日大国重器航展。",
+          "brief": "珠海航展：12.12 珠海航展八一升空 美军将军抢看歼35A 中国航母五虎将亮相。",
           "words": [
+            "歼35A飞机",
+            "将军",
             "航展",
-            "直升机",
-            "歼击机",
-            "运输机",
-            "舰艇",
-            "航母",
-            "航展博览会"
+            "升空",
+            "五虎将",
+            "亮相"
           ],
-          "frame": "「航展」是＿＿，它能＿＿，我觉得＿＿。"
+          "frame": "「歼35A飞机」是＿＿，它能＿＿，我觉得＿＿。"
         },
         {
-          "title": "12.12 珠海航展 歼16D 彩虹7无人机",
-          "url": "https://www.bilibili.com/video/BV1bKCZziEFz",
-          "dur": 378,
+          "title": "中国航展兵器馆内，多型无人机集中亮相",
+          "url": "https://www.bilibili.com/video/BV1nRCgztEzv",
+          "dur": 45,
           "site": "B站",
-          "brief": "珠海航展：12.12 珠海航展 歼16D 彩虹7无人机",
+          "brief": "珠海航展：中国航展兵器馆内，多型无人机集中亮相",
           "words": [
-            "歼16D飞机",
-            "彩虹无人机",
-            "航展现场",
+            "航展兵器馆",
+            "多型无人机",
+            "集中亮相"
+          ],
+          "frame": "「航展兵器馆」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "“中国真把未来战机造出来了？”韩国媒体直击珠海航展：中国展示垂直起降战机，无需跑道原地起飞！20吨无人潜航器全走进现实，小韩网友直接吓呆：这真不是AI？",
+          "url": "https://www.bilibili.com/video/BV1MQCtzWEbM",
+          "dur": 203,
+          "site": "B站",
+          "brief": "珠海航展：“中国真把未来战机造出来了？”韩国媒体直击珠海航展：中国展示垂直起降战机，无需跑道原地起飞！20吨无人潜航器全走进现实，小韩网友直接吓呆：这真不是AI？",
+          "words": [
+            "未来战机",
+            "垂直起降",
+            "原地起飞",
+            "无人潜航器",
+            "韩国媒体",
+            "小韩网友"
+          ],
+          "frame": "「未来战机」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "16发导弹火力超群！防空车已出口多国，珠海航展现场实拍",
+          "url": "https://www.bilibili.com/video/BV1JxCxzYEPw",
+          "dur": 239,
+          "site": "B站",
+          "brief": "珠海航展：16发导弹火力超群！防空车已出口多国，珠海航展现场实拍",
+          "words": [
+            "导弹",
+            "防空车",
+            "珠海航展",
+            "出口",
+            "发射",
+            "火力"
+          ],
+          "frame": "「导弹」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "广东军工企业出圈！世界级反舰导弹家族，珠海航展实拍",
+          "url": "https://www.bilibili.com/video/BV1xGCxzGEEC",
+          "dur": 272,
+          "site": "B站",
+          "brief": "珠海航展：广东军工企业出圈！世界级反舰导弹家族，珠海航展实拍",
+          "words": [
+            "导弹家族",
+            "珠海航展",
+            "实拍",
+            "广东军工",
+            "世界级",
+            "反舰"
+          ],
+          "frame": "「导弹家族」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "【2026珠海航展】手机渣拍，歼11BS飞行表演片段",
+          "url": "https://www.bilibili.com/video/BV1sjyFzqEXg",
+          "dur": 138,
+          "site": "B站",
+          "brief": "珠海航展：【2026珠海航展】手机渣拍，歼11BS飞行表演片段",
+          "words": [
+            "歼11BS",
+            "飞机",
+            "表演",
+            "航展",
+            "珠海",
+            "天空"
+          ],
+          "frame": "「歼11BS」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "歼-16战斗机盘旋一周多少秒？感觉歼-16飞行表演不像苏-27，更像大号F-16C",
+          "url": "https://www.bilibili.com/video/BV1NZyFzzEso",
+          "dur": 103,
+          "site": "B站",
+          "brief": "珠海航展：歼-16战斗机盘旋一周多少秒？感觉歼-16飞行表演不像苏-27，更像大号F-16C",
+          "words": [
+            "歼16",
+            "珠海航展",
+            "盘旋",
+            "一周",
             "飞行表演",
-            "观众欢呼"
+            "F16C"
           ],
-          "frame": "「歼16D飞机」是＿＿，它能＿＿，我觉得＿＿。"
+          "frame": "歼-16在珠海航展上盘旋了一周，用了＿＿秒，感觉它的飞行表演不像苏-27，更像大号＿＿。"
         },
         {
-          "title": "12.12中国：🪖新一代“机器獒”曝光 可装备重武器和无人机！直击“机器獒”示范组队战 一人就能操控！",
-          "url": "https://www.bilibili.com/video/BV1cgyAzuELU",
-          "dur": 133,
+          "title": "中国航展第四日飞行表演精彩集锦来了：歼-20第一视角翱翔蓝天",
+          "url": "https://www.bilibili.com/video/BV1ogC4zaEQa",
+          "dur": 329,
           "site": "B站",
-          "brief": "珠海航展：12.12中国：🪖新一代“机器獒”曝光 可装备重武器和无人机！直击“机器獒”示范组队战 一人就能操控！",
+          "brief": "珠海航展：中国航展第四日飞行表演精彩集锦来了：歼-20第一视角翱翔蓝天",
           "words": [
-            "机器獒",
-            "装备",
-            "武器",
-            "无人机",
-            "操控"
+            "歼20飞机",
+            "珠海航展",
+            "蓝天翱翔"
           ],
-          "frame": "「机器獒」是＿＿，它能＿＿，我觉得＿＿。"
+          "frame": "「歼20飞机」是＿＿，它能＿＿，我觉得＿＿。"
         },
         {
-          "title": "【4K|120P】鹰击长空！珠海航展专业日 从八一队、歼35A到鲲鹏亮翅 一个视频带您看完珠海航展飞行表演——原声纯享版",
-          "url": "https://www.bilibili.com/video/BV1GeyNzhExe",
-          "dur": 1173,
+          "title": "新型 无人驾驶载人直升机倾转旋翼飞机亮相珠海航展，载人低空飞行，电动燃油，商务市场空间广阔。中国第十六届国际航展航展博览会。2026年12月12日",
+          "url": "https://www.bilibili.com/video/BV1AFyczMECN",
+          "dur": 590,
           "site": "B站",
-          "brief": "珠海航展：【4K|120P】鹰击长空！珠海航展专业日 从八一队、歼35A到鲲鹏亮翅 一个视频带您看完珠海航展飞行表演——原声纯享版",
+          "brief": "珠海航展：新型 无人驾驶载人直升机倾转旋翼飞机亮相珠海航展，载人低空飞行，电动燃油，商务市场空间广阔。中国第十六届国际航展航展博览会。2026年12月12日",
+          "words": [
+            "直升机",
+            "旋翼",
+            "飞行",
+            "电动",
+            "燃油",
+            "航展"
+          ],
+          "frame": "「直升机」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "2026年珠海航展",
+          "url": "https://www.bilibili.com/video/BV1qkCnzjEvw",
+          "dur": 85,
+          "site": "B站",
+          "brief": "珠海航展：2026年珠海航展",
           "words": [
             "飞机表演",
-            "八一队飞机",
-            "歼35A飞机",
-            "鲲鹏飞机",
-            "空中飞行",
-            "航展现场"
+            "珠海航展",
+            "运20B",
+            "空中飞过",
+            "观众欢呼"
           ],
           "frame": "「飞机表演」是＿＿，它能＿＿，我觉得＿＿。"
         },
         {
-          "title": "12.12中国：🪖国产激光枪来了！可全自动跟瞄！⚠️现场测试影像曝光：瞬间“烧毁”280米外目标",
-          "url": "https://www.bilibili.com/video/BV1udyPz4EhL",
-          "dur": 206,
+          "title": "承认单反死了 华为大炮首秀珠海航展 遥遥领先+大国重器飞行表演全程录像4K60FPSLOG追焦实拍 睿影Z10+Mate90ProMax鸿蒙大脑注入智慧小米18",
+          "url": "https://www.bilibili.com/video/BV15YCdzgE3A",
+          "dur": 145,
           "site": "B站",
-          "brief": "珠海航展：12.12中国：🪖国产激光枪来了！可全自动跟瞄！⚠️现场测试影像曝光：瞬间“烧毁”280米外目标",
+          "brief": "珠海航展：承认单反死了 华为大炮首秀珠海航展 遥遥领先+大国重器飞行表演全程录像4K60FPSLOG追焦实拍 睿影Z10+Mate90ProMax鸿蒙大脑注入智慧小米18",
           "words": [
-            "国产激光枪",
-            "全自动跟瞄",
-            "现场测试",
-            "瞬间烧毁",
-            "280米外",
-            "目标"
-          ],
-          "frame": "「国产激光枪」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "【庆祝第16届中国航展成功举办】中国人民解放军空军八一飞行表演队6架歼10C表演机，低空通场珠海金湾机场。",
-          "url": "https://www.bilibili.com/video/BV1QtyAzdEGe",
-          "dur": 32,
-          "site": "B站",
-          "brief": "珠海航展：【庆祝第16届中国航展成功举办】中国人民解放军空军八一飞行表演队6架歼10C表演机，低空通场珠海金湾机场。",
-          "words": [
-            "歼10C",
-            "表演队",
-            "低空",
-            "珠海",
-            "机场",
-            "庆祝",
-            "航展"
-          ],
-          "frame": "「歼10C」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "【2026珠海航展】歼16飞行表演-左发推力大！右发大推力！",
-          "url": "https://www.bilibili.com/video/BV1rgyAzuEdi",
-          "dur": 158,
-          "site": "B站",
-          "brief": "珠海航展：【2026珠海航展】歼16飞行表演-左发推力大！右发大推力！",
-          "words": [
-            "歼16飞机",
+            "大炮",
             "珠海航展",
             "飞行表演",
-            "左发动机",
-            "右发动机",
-            "推力大"
+            "录像",
+            "睿影Z10",
+            "小米18"
           ],
-          "frame": "「歼16飞机」是＿＿，它能＿＿，我觉得＿＿。"
+          "frame": "「大炮」是＿＿，它能＿＿，我觉得＿＿。"
         },
         {
-          "title": "新闻周刊人物：歼-20A最新隐身战斗机升级款首秀珠海航展，飞行员杨航、刑振琨首秀歼击机讲述飞行，中国第十六届航展。2026年12月12日。",
-          "url": "https://www.bilibili.com/video/BV1sWyPzEEmo",
-          "dur": 615,
+          "title": "这段视频呈现了中国人民解放军空军“八一”飞行表演队在今年中国航展上的独特空中视角。走进驾驶舱，与风共舞。转载来源：X/@AirForce_China",
+          "url": "https://www.bilibili.com/video/BV19wywzREUP",
+          "dur": 47,
           "site": "B站",
-          "brief": "珠海航展：新闻周刊人物：歼-20A最新隐身战斗机升级款首秀珠海航展，飞行员杨航、刑振琨首秀歼击机讲述飞行，中国第十六届航展。2026年12月12日。",
+          "brief": "珠海航展：这段视频呈现了中国人民解放军空军“八一”飞行表演队在今年中国航展上的独特空中视角。走进驾驶舱，与风共舞。转载来源：X/@AirForce_China",
           "words": [
-            "歼20A",
-            "飞行员",
+            "飞行表演队",
+            "驾驶舱",
+            "空中视角",
             "航展",
-            "珠海",
-            "首秀",
-            "飞行"
+            "风共舞"
           ],
-          "frame": "「歼20A」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "直20批量列装了，中国为何还向俄买卡32",
-          "url": "https://www.bilibili.com/video/BV1GiCdzMEyG",
-          "dur": 223,
-          "site": "B站",
-          "brief": "珠海航展：直20批量列装了，中国为何还向俄买卡32",
-          "words": [
-            "直20飞机",
-            "珠海航展",
-            "批量列装",
-            "中国军队",
-            "俄罗斯卡32",
-            "为什么"
-          ],
-          "frame": "「直20飞机」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "鲲鹏负重千里，亦可辗转长空——运油-20的飞行表演来了",
-          "url": "https://www.bilibili.com/video/BV1qfyAzvE2t",
-          "dur": 141,
-          "site": "B站",
-          "brief": "珠海航展：鲲鹏负重千里，亦可辗转长空——运油-20的飞行表演来了",
-          "words": [
-            "鲲鹏",
-            "飞行表演",
-            "珠海航展",
-            "运油20",
-            "负重",
-            "长空"
-          ],
-          "frame": "「鲲鹏」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "【4K 60FPS】珠海航展飞行表演｜极致暴力美学，表演队轮流炸场",
-          "url": "https://www.bilibili.com/video/BV1H9yNzmEdo",
-          "dur": 293,
-          "site": "B站",
-          "brief": "珠海航展：【4K 60FPS】珠海航展飞行表演｜极致暴力美学，表演队轮流炸场",
-          "words": [
-            "飞机表演队",
-            "珠海航展",
-            "轮流表演",
-            "飞行表演",
-            "炸场"
-          ],
-          "frame": "「飞机表演队」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "2026珠海航展：勇士骑士表演队暴力炸精彩片段",
-          "url": "https://www.bilibili.com/video/BV1zJyTzUEZN",
-          "dur": 53,
-          "site": "B站",
-          "brief": "珠海航展：2026珠海航展：勇士骑士表演队暴力炸精彩片段",
-          "words": [
-            "勇士骑士队",
-            "飞机",
-            "飞过",
-            "天空",
-            "表演",
-            "炸药包",
-            "爆炸"
-          ],
-          "frame": "「勇士骑士队」是＿＿，它能＿＿，我觉得＿＿。"
+          "frame": "「飞行表演队」是＿＿，它能＿＿，我觉得＿＿。"
         }
-      ]
-    },
-    "2026-12-12": {
+      ],
       "zskp": [
         {
           "title": "“土豆”竟可以变成这么多食物！",
@@ -7364,195 +8124,193 @@
           "tvid": "7668404694815100",
           "orient": "h"
         }
-      ],
+      ]
+    },
+    "2026-12-11": {
       "airshow": [
         {
-          "title": "12.12 珠海航展八一升空 美军将军抢看歼35A 中国航母五虎将亮相。",
-          "url": "https://www.bilibili.com/video/BV13WC4z9Ecj",
-          "dur": 546,
+          "title": "12.11 珠海航展震撼一幕 歼35暴雨中炫技！鹰击20能打航母。",
+          "url": "https://www.bilibili.com/video/BV1WuCHzZEWT",
+          "dur": 914,
           "site": "B站",
-          "brief": "珠海航展：12.12 珠海航展八一升空 美军将军抢看歼35A 中国航母五虎将亮相。",
+          "brief": "珠海航展：12.11 珠海航展震撼一幕 歼35暴雨中炫技！鹰击20能打航母。",
+          "words": [
+            "歼35飞机",
+            "珠海航展",
+            "暴雨中",
+            "炫技表演",
+            "鹰击20导弹",
+            "航母"
+          ],
+          "frame": "「歼35飞机」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "超稀有！原片直出，俄罗斯“勇士”飞行表演队集体向上拉起冲破云雾，折射出巧妙光影和彩虹",
+          "url": "https://www.bilibili.com/video/BV1X3CnzqE3E",
+          "dur": 19,
+          "site": "B站",
+          "brief": "珠海航展：超稀有！原片直出，俄罗斯“勇士”飞行表演队集体向上拉起冲破云雾，折射出巧妙光影和彩虹",
+          "words": [
+            "勇士飞机",
+            "集体起飞",
+            "冲破云雾",
+            "折射光影",
+            "彩虹"
+          ],
+          "frame": "「勇士飞机」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "赵少康还以为大陆是人海战术，唐湘龙直接介绍刚去珠海航展看到的机器兵＋机械狼＋无人机作战体系，赵少康听完说话都颤了",
+          "url": "https://www.bilibili.com/video/BV1uyCWzkEpU",
+          "dur": 548,
+          "site": "B站",
+          "brief": "珠海航展：赵少康还以为大陆是人海战术，唐湘龙直接介绍刚去珠海航展看到的机器兵＋机械狼＋无人机作战体系，赵少康听完说话都颤了",
+          "words": [
+            "机器兵",
+            "机械狼",
+            "无人机",
+            "珠海航展",
+            "作战体系",
+            "说话颤"
+          ],
+          "frame": "「机器兵」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "歼20A首次在中国航展进行飞行表演展示",
+          "url": "https://www.bilibili.com/video/BV1pKC7z5Ezk",
+          "dur": 110,
+          "site": "B站",
+          "brief": "珠海航展：歼20A首次在中国航展进行飞行表演展示",
+          "words": [
+            "歼20A飞机",
+            "珠海航展",
+            "飞行表演"
+          ],
+          "frame": "「歼20A飞机」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "12月10号珠海航展，我军歼20歼35被俄罗斯勇士飞行表演队的云中梦幻画面抢了风头！",
+          "url": "https://www.bilibili.com/video/BV1iBCEz3Eog",
+          "dur": 380,
+          "site": "B站",
+          "brief": "珠海航展：12月10号珠海航展，我军歼20歼35被俄罗斯勇士飞行表演队的云中梦幻画面抢了风头！",
+          "words": [
+            "珠海航展",
+            "歼20歼35",
+            "云中梦幻画面"
+          ],
+          "frame": "12月10号，珠海航展上，歼20歼35和俄罗斯勇士飞行表演队的＿＿，给大家带来了＿＿的表演，真是太精彩了！"
+        },
+        {
+          "title": "【2026珠海航展】飞行表演结束，歼35A离场",
+          "url": "https://www.bilibili.com/video/BV18DCjzsEJo",
+          "dur": 22,
+          "site": "B站",
+          "brief": "珠海航展：【2026珠海航展】飞行表演结束，歼35A离场",
           "words": [
             "歼35A飞机",
-            "将军",
-            "航展",
-            "升空",
-            "五虎将",
-            "亮相"
+            "航展场地",
+            "飞行表演",
+            "结束",
+            "离场"
           ],
           "frame": "「歼35A飞机」是＿＿，它能＿＿，我觉得＿＿。"
         },
         {
-          "title": "中国航展兵器馆内，多型无人机集中亮相",
-          "url": "https://www.bilibili.com/video/BV1nRCgztEzv",
-          "dur": 45,
+          "title": "2026珠海航展：运20冒雨飞行表演，剪影掠过",
+          "url": "https://www.bilibili.com/video/BV1tKCWzBEcH",
+          "dur": 63,
           "site": "B站",
-          "brief": "珠海航展：中国航展兵器馆内，多型无人机集中亮相",
+          "brief": "珠海航展：2026珠海航展：运20冒雨飞行表演，剪影掠过",
           "words": [
-            "航展兵器馆",
-            "多型无人机",
-            "集中亮相"
-          ],
-          "frame": "「航展兵器馆」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "“中国真把未来战机造出来了？”韩国媒体直击珠海航展：中国展示垂直起降战机，无需跑道原地起飞！20吨无人潜航器全走进现实，小韩网友直接吓呆：这真不是AI？",
-          "url": "https://www.bilibili.com/video/BV1MQCtzWEbM",
-          "dur": 203,
-          "site": "B站",
-          "brief": "珠海航展：“中国真把未来战机造出来了？”韩国媒体直击珠海航展：中国展示垂直起降战机，无需跑道原地起飞！20吨无人潜航器全走进现实，小韩网友直接吓呆：这真不是AI？",
-          "words": [
-            "未来战机",
-            "垂直起降",
-            "原地起飞",
-            "无人潜航器",
-            "韩国媒体",
-            "小韩网友"
-          ],
-          "frame": "「未来战机」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "16发导弹火力超群！防空车已出口多国，珠海航展现场实拍",
-          "url": "https://www.bilibili.com/video/BV1JxCxzYEPw",
-          "dur": 239,
-          "site": "B站",
-          "brief": "珠海航展：16发导弹火力超群！防空车已出口多国，珠海航展现场实拍",
-          "words": [
-            "导弹",
-            "防空车",
+            "运20飞机",
             "珠海航展",
-            "出口",
-            "发射",
-            "火力"
+            "冒雨飞行",
+            "剪影掠过"
           ],
-          "frame": "「导弹」是＿＿，它能＿＿，我觉得＿＿。"
+          "frame": "「运20飞机」是＿＿，它能＿＿，我觉得＿＿。"
         },
         {
-          "title": "广东军工企业出圈！世界级反舰导弹家族，珠海航展实拍",
-          "url": "https://www.bilibili.com/video/BV1xGCxzGEEC",
-          "dur": 272,
+          "title": "【4K】军机下的演奏：空军军乐团中国航展表演20261210上午-珠海-运油20",
+          "url": "https://www.bilibili.com/video/BV1irCEzuENn",
+          "dur": 480,
           "site": "B站",
-          "brief": "珠海航展：广东军工企业出圈！世界级反舰导弹家族，珠海航展实拍",
+          "brief": "珠海航展：【4K】军机下的演奏：空军军乐团中国航展表演20261210上午-珠海-运油20",
           "words": [
-            "导弹家族",
+            "空军军乐团",
+            "运油20",
+            "演奏",
             "珠海航展",
-            "实拍",
-            "广东军工",
-            "世界级",
-            "反舰"
+            "飞机下",
+            "上午"
           ],
-          "frame": "「导弹家族」是＿＿，它能＿＿，我觉得＿＿。"
+          "frame": "「空军军乐团」是＿＿，它能＿＿，我觉得＿＿。"
         },
         {
-          "title": "【2026珠海航展】手机渣拍，歼11BS飞行表演片段",
-          "url": "https://www.bilibili.com/video/BV1sjyFzqEXg",
-          "dur": 138,
+          "title": "珠海航展上，乌克兰代表相比俄罗斯又是军方组团.又是军企站台，还有飞行表演加持来说很是有点孤单寂寥的感觉",
+          "url": "https://www.bilibili.com/video/BV13iCHzgEVj",
+          "dur": 156,
           "site": "B站",
-          "brief": "珠海航展：【2026珠海航展】手机渣拍，歼11BS飞行表演片段",
+          "brief": "珠海航展：珠海航展上，乌克兰代表相比俄罗斯又是军方组团.又是军企站台，还有飞行表演加持来说很是有点孤单寂寥的感觉",
           "words": [
-            "歼11BS",
-            "飞机",
-            "表演",
             "航展",
-            "珠海",
-            "天空"
+            "乌克兰",
+            "俄罗斯",
+            "军方",
+            "军企",
+            "表演",
+            "孤单"
           ],
-          "frame": "「歼11BS」是＿＿，它能＿＿，我觉得＿＿。"
+          "frame": "「航展」是＿＿，它能＿＿，我觉得＿＿。"
         },
         {
-          "title": "歼-16战斗机盘旋一周多少秒？感觉歼-16飞行表演不像苏-27，更像大号F-16C",
-          "url": "https://www.bilibili.com/video/BV1NZyFzzEso",
-          "dur": 103,
+          "title": "珠海航展飞行表演纯享版",
+          "url": "https://www.bilibili.com/video/BV11sCnzZELB",
+          "dur": 199,
           "site": "B站",
-          "brief": "珠海航展：歼-16战斗机盘旋一周多少秒？感觉歼-16飞行表演不像苏-27，更像大号F-16C",
-          "words": [
-            "歼16",
-            "珠海航展",
-            "盘旋",
-            "一周",
-            "飞行表演",
-            "F16C"
-          ],
-          "frame": "歼-16在珠海航展上盘旋了一周，用了＿＿秒，感觉它的飞行表演不像苏-27，更像大号＿＿。"
-        },
-        {
-          "title": "中国航展第四日飞行表演精彩集锦来了：歼-20第一视角翱翔蓝天",
-          "url": "https://www.bilibili.com/video/BV1ogC4zaEQa",
-          "dur": 329,
-          "site": "B站",
-          "brief": "珠海航展：中国航展第四日飞行表演精彩集锦来了：歼-20第一视角翱翔蓝天",
-          "words": [
-            "歼20飞机",
-            "珠海航展",
-            "蓝天翱翔"
-          ],
-          "frame": "「歼20飞机」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "新型 无人驾驶载人直升机倾转旋翼飞机亮相珠海航展，载人低空飞行，电动燃油，商务市场空间广阔。中国第十六届国际航展航展博览会。2026年12月12日",
-          "url": "https://www.bilibili.com/video/BV1AFyczMECN",
-          "dur": 590,
-          "site": "B站",
-          "brief": "珠海航展：新型 无人驾驶载人直升机倾转旋翼飞机亮相珠海航展，载人低空飞行，电动燃油，商务市场空间广阔。中国第十六届国际航展航展博览会。2026年12月12日",
-          "words": [
-            "直升机",
-            "旋翼",
-            "飞行",
-            "电动",
-            "燃油",
-            "航展"
-          ],
-          "frame": "「直升机」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "2026年珠海航展",
-          "url": "https://www.bilibili.com/video/BV1qkCnzjEvw",
-          "dur": 85,
-          "site": "B站",
-          "brief": "珠海航展：2026年珠海航展",
+          "brief": "珠海航展：珠海航展飞行表演纯享版",
           "words": [
             "飞机表演",
             "珠海航展",
-            "运20B",
-            "空中飞过",
-            "观众欢呼"
+            "飞行员",
+            "蓝天上",
+            "飞过"
           ],
           "frame": "「飞机表演」是＿＿，它能＿＿，我觉得＿＿。"
         },
         {
-          "title": "承认单反死了 华为大炮首秀珠海航展 遥遥领先+大国重器飞行表演全程录像4K60FPSLOG追焦实拍 睿影Z10+Mate90ProMax鸿蒙大脑注入智慧小米18",
-          "url": "https://www.bilibili.com/video/BV15YCdzgE3A",
-          "dur": 145,
+          "title": "2026珠海航展飞行表演(12.8/12.10)",
+          "url": "https://www.bilibili.com/video/BV1S5CnzvEa7",
+          "dur": 292,
           "site": "B站",
-          "brief": "珠海航展：承认单反死了 华为大炮首秀珠海航展 遥遥领先+大国重器飞行表演全程录像4K60FPSLOG追焦实拍 睿影Z10+Mate90ProMax鸿蒙大脑注入智慧小米18",
+          "brief": "珠海航展：2026珠海航展飞行表演(12.8/12.10)",
           "words": [
-            "大炮",
+            "飞机表演",
             "珠海航展",
-            "飞行表演",
-            "录像",
-            "睿影Z10",
-            "小米18"
+            "天空飞过",
+            "观众观看",
+            "精彩瞬间"
           ],
-          "frame": "「大炮」是＿＿，它能＿＿，我觉得＿＿。"
+          "frame": "「飞机表演」是＿＿，它能＿＿，我觉得＿＿。"
         },
         {
-          "title": "这段视频呈现了中国人民解放军空军“八一”飞行表演队在今年中国航展上的独特空中视角。走进驾驶舱，与风共舞。转载来源：X/@AirForce_China",
-          "url": "https://www.bilibili.com/video/BV19wywzREUP",
-          "dur": 47,
+          "title": "红翼前锋“铁狼”四足机器人和MARS单兵增强现实系统，亮相珠海航展，接受央视报道。",
+          "url": "https://www.bilibili.com/video/BV15GCszWEBd",
+          "dur": 98,
           "site": "B站",
-          "brief": "珠海航展：这段视频呈现了中国人民解放军空军“八一”飞行表演队在今年中国航展上的独特空中视角。走进驾驶舱，与风共舞。转载来源：X/@AirForce_China",
+          "brief": "珠海航展：红翼前锋“铁狼”四足机器人和MARS单兵增强现实系统，亮相珠海航展，接受央视报道。",
           "words": [
-            "飞行表演队",
-            "驾驶舱",
-            "空中视角",
-            "航展",
-            "风共舞"
+            "红翼前锋",
+            "铁狼",
+            "四足机器人",
+            "MARS",
+            "单兵",
+            "亮相",
+            "航展"
           ],
-          "frame": "「飞行表演队」是＿＿，它能＿＿，我觉得＿＿。"
+          "frame": "「红翼前锋」是＿＿，它能＿＿，我觉得＿＿。"
         }
-      ]
-    },
-    "2026-12-11": {
+      ],
       "zskp": [
         {
           "title": "“书”原来还有这么多叫法！",
@@ -7733,8 +8491,7 @@
             "外网",
             "浏览"
           ],
-          "frame": "「模仿机器人」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。",
-          "orient": "h"
+          "frame": "「模仿机器人」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
         }
       ],
       "edu_chinese": [
@@ -8257,193 +9014,205 @@
           "tvid": "8730472277233400",
           "orient": "h"
         }
-      ],
+      ]
+    },
+    "2026-12-10": {
       "airshow": [
         {
-          "title": "12.11 珠海航展震撼一幕 歼35暴雨中炫技！鹰击20能打航母。",
-          "url": "https://www.bilibili.com/video/BV1WuCHzZEWT",
-          "dur": 914,
+          "title": "防务新观察 | 歼-20A、运-20B首次亮相！万吨大驱183舰正式命名“珠海舰”……第16届中国航展高光时刻",
+          "url": "https://www.bilibili.com/video/BV1WwCBzBE4L",
+          "dur": 1306,
           "site": "B站",
-          "brief": "珠海航展：12.11 珠海航展震撼一幕 歼35暴雨中炫技！鹰击20能打航母。",
+          "brief": "珠海航展：防务新观察 | 歼-20A、运-20B首次亮相！万吨大驱183舰正式命名“珠海舰”……第16届中国航展高光时刻",
           "words": [
-            "歼35飞机",
-            "珠海航展",
-            "暴雨中",
-            "炫技表演",
-            "鹰击20导弹",
-            "航母"
+            "歼20A",
+            "运20B",
+            "亮相",
+            "万吨大驱",
+            "183舰",
+            "珠海舰"
           ],
-          "frame": "「歼35飞机」是＿＿，它能＿＿，我觉得＿＿。"
+          "frame": "「歼20A」是＿＿，它能＿＿，我觉得＿＿。"
         },
         {
-          "title": "超稀有！原片直出，俄罗斯“勇士”飞行表演队集体向上拉起冲破云雾，折射出巧妙光影和彩虹",
-          "url": "https://www.bilibili.com/video/BV1X3CnzqE3E",
-          "dur": 19,
+          "title": "“中国就能十五分钟造一架自杀无人机？😱”甲亢姐再报珠海航展：中国把军火变成流水线快消品，年产10万架蜂群骑脸，15min下线一架无人机，美军现场围观直呼太离谱",
+          "url": "https://www.bilibili.com/video/BV1DKCjzsEvR",
+          "dur": 395,
           "site": "B站",
-          "brief": "珠海航展：超稀有！原片直出，俄罗斯“勇士”飞行表演队集体向上拉起冲破云雾，折射出巧妙光影和彩虹",
+          "brief": "珠海航展：“中国就能十五分钟造一架自杀无人机？😱”甲亢姐再报珠海航展：中国把军火变成流水线快消品，年产10万架蜂群骑脸，15min下线一架无人机，美军现场围观直呼太离谱",
           "words": [
-            "勇士飞机",
-            "集体起飞",
-            "冲破云雾",
-            "折射光影",
-            "彩虹"
-          ],
-          "frame": "「勇士飞机」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "赵少康还以为大陆是人海战术，唐湘龙直接介绍刚去珠海航展看到的机器兵＋机械狼＋无人机作战体系，赵少康听完说话都颤了",
-          "url": "https://www.bilibili.com/video/BV1uyCWzkEpU",
-          "dur": 548,
-          "site": "B站",
-          "brief": "珠海航展：赵少康还以为大陆是人海战术，唐湘龙直接介绍刚去珠海航展看到的机器兵＋机械狼＋无人机作战体系，赵少康听完说话都颤了",
-          "words": [
-            "机器兵",
-            "机械狼",
             "无人机",
-            "珠海航展",
-            "作战体系",
-            "说话颤"
+            "流水线",
+            "下线",
+            "美军",
+            "围观",
+            "直呼"
           ],
-          "frame": "「机器兵」是＿＿，它能＿＿，我觉得＿＿。"
+          "frame": "「无人机」是＿＿，它能＿＿，我觉得＿＿。"
         },
         {
-          "title": "歼20A首次在中国航展进行飞行表演展示",
-          "url": "https://www.bilibili.com/video/BV1pKC7z5Ezk",
-          "dur": 110,
+          "title": "甲亢姐再次报道珠海航展：15分钟制造一架无人机",
+          "url": "https://www.bilibili.com/video/BV1M5CzzEEG9",
+          "dur": 244,
           "site": "B站",
-          "brief": "珠海航展：歼20A首次在中国航展进行飞行表演展示",
+          "brief": "珠海航展：甲亢姐再次报道珠海航展：15分钟制造一架无人机",
           "words": [
-            "歼20A飞机",
-            "珠海航展",
-            "飞行表演"
+            "甲亢姐",
+            "航展",
+            "无人机",
+            "制造",
+            "15分钟",
+            "珠海"
           ],
-          "frame": "「歼20A飞机」是＿＿，它能＿＿，我觉得＿＿。"
+          "frame": "「甲亢姐」是＿＿，它能＿＿，我觉得＿＿。"
         },
         {
-          "title": "12月10号珠海航展，我军歼20歼35被俄罗斯勇士飞行表演队的云中梦幻画面抢了风头！",
-          "url": "https://www.bilibili.com/video/BV1iBCEz3Eog",
-          "dur": 380,
+          "title": "【自摄/无水印/公益向】激光系统地面演示（杜比视界 莲洲第二展区 12.9摄）",
+          "url": "https://www.bilibili.com/video/BV1zSCBzvEqa",
+          "dur": 142,
           "site": "B站",
-          "brief": "珠海航展：12月10号珠海航展，我军歼20歼35被俄罗斯勇士飞行表演队的云中梦幻画面抢了风头！",
+          "brief": "珠海航展：【自摄/无水印/公益向】激光系统地面演示（杜比视界 莲洲第二展区 12.9摄）",
           "words": [
+            "激光系统",
+            "地面演示",
             "珠海航展",
-            "歼20歼35",
-            "云中梦幻画面"
+            "莲洲展区",
+            "杜比视界",
+            "9月12日",
+            "航展"
           ],
-          "frame": "12月10号，珠海航展上，歼20歼35和俄罗斯勇士飞行表演队的＿＿，给大家带来了＿＿的表演，真是太精彩了！"
+          "frame": "「激光系统」是＿＿，它能＿＿，我觉得＿＿。"
         },
         {
-          "title": "【2026珠海航展】飞行表演结束，歼35A离场",
-          "url": "https://www.bilibili.com/video/BV18DCjzsEJo",
-          "dur": 22,
+          "title": "76岁退役飞行员从武汉自驾来珠海，穿着1992年生产的飞行服，观看新型战机表演",
+          "url": "https://www.bilibili.com/video/BV1TmCvzgEpH",
+          "dur": 35,
           "site": "B站",
-          "brief": "珠海航展：【2026珠海航展】飞行表演结束，歼35A离场",
+          "brief": "珠海航展：76岁退役飞行员从武汉自驾来珠海，穿着1992年生产的飞行服，观看新型战机表演",
           "words": [
-            "歼35A飞机",
-            "航展场地",
-            "飞行表演",
-            "结束",
-            "离场"
-          ],
-          "frame": "「歼35A飞机」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "2026珠海航展：运20冒雨飞行表演，剪影掠过",
-          "url": "https://www.bilibili.com/video/BV1tKCWzBEcH",
-          "dur": 63,
-          "site": "B站",
-          "brief": "珠海航展：2026珠海航展：运20冒雨飞行表演，剪影掠过",
-          "words": [
-            "运20飞机",
+            "飞行员",
+            "飞行服",
+            "自驾车",
             "珠海航展",
-            "冒雨飞行",
-            "剪影掠过"
+            "观看表演",
+            "新型战机"
           ],
-          "frame": "「运20飞机」是＿＿，它能＿＿，我觉得＿＿。"
+          "frame": "「飞行员」是＿＿，它能＿＿，我觉得＿＿。"
         },
         {
-          "title": "【4K】军机下的演奏：空军军乐团中国航展表演20261210上午-珠海-运油20",
-          "url": "https://www.bilibili.com/video/BV1irCEzuENn",
-          "dur": 480,
+          "title": "飞行表演因暴雨暂停许久，歼35-A突然亮相惊艳收尾，解说即兴发挥，激动到破音：再大的雨再厚的云，也抵挡不住中国战机！",
+          "url": "https://www.bilibili.com/video/BV1R6Czz8EB4",
+          "dur": 52,
           "site": "B站",
-          "brief": "珠海航展：【4K】军机下的演奏：空军军乐团中国航展表演20261210上午-珠海-运油20",
+          "brief": "珠海航展：飞行表演因暴雨暂停许久，歼35-A突然亮相惊艳收尾，解说即兴发挥，激动到破音：再大的雨再厚的云，也抵挡不住中国战机！",
           "words": [
-            "空军军乐团",
-            "运油20",
-            "演奏",
-            "珠海航展",
-            "飞机下",
-            "上午"
+            "歼35A",
+            "暴雨暂停",
+            "航展飞行",
+            "惊艳亮相",
+            "解说激动",
+            "中国战机"
           ],
-          "frame": "「空军军乐团」是＿＿，它能＿＿，我觉得＿＿。"
+          "frame": "「歼35A」是＿＿，它能＿＿，我觉得＿＿。"
         },
         {
-          "title": "珠海航展上，乌克兰代表相比俄罗斯又是军方组团.又是军企站台，还有飞行表演加持来说很是有点孤单寂寥的感觉",
-          "url": "https://www.bilibili.com/video/BV13iCHzgEVj",
-          "dur": 156,
+          "title": "韩媒震惊：中国广东珠海航展！垂直起降战机曝光！",
+          "url": "https://www.bilibili.com/video/BV12UCvzBEJT",
+          "dur": 125,
           "site": "B站",
-          "brief": "珠海航展：珠海航展上，乌克兰代表相比俄罗斯又是军方组团.又是军企站台，还有飞行表演加持来说很是有点孤单寂寥的感觉",
+          "brief": "珠海航展：韩媒震惊：中国广东珠海航展！垂直起降战机曝光！",
           "words": [
             "航展",
-            "乌克兰",
-            "俄罗斯",
-            "军方",
-            "军企",
-            "表演",
-            "孤单"
+            "飞机",
+            "垂直",
+            "起降",
+            "曝光",
+            "韩媒",
+            "震惊"
           ],
           "frame": "「航展」是＿＿，它能＿＿，我觉得＿＿。"
         },
         {
-          "title": "珠海航展飞行表演纯享版",
-          "url": "https://www.bilibili.com/video/BV11sCnzZELB",
-          "dur": 199,
+          "title": "探秘珠海航展：直20民用版的魅力",
+          "url": "https://www.bilibili.com/video/BV1pmC6zyEHR",
+          "dur": 32,
           "site": "B站",
-          "brief": "珠海航展：珠海航展飞行表演纯享版",
+          "brief": "珠海航展：探秘珠海航展：直20民用版的魅力",
           "words": [
-            "飞机表演",
-            "珠海航展",
-            "飞行员",
-            "蓝天上",
-            "飞过"
+            "直20",
+            "航展",
+            "飞机",
+            "飞行",
+            "展示",
+            "观众"
           ],
-          "frame": "「飞机表演」是＿＿，它能＿＿，我觉得＿＿。"
+          "frame": "「直20」是＿＿，它能＿＿，我觉得＿＿。"
         },
         {
-          "title": "2026珠海航展飞行表演(12.8/12.10)",
-          "url": "https://www.bilibili.com/video/BV1S5CnzvEa7",
-          "dur": 292,
+          "title": "台胞首逛珠海航展 被运-20救援能力触动",
+          "url": "https://www.bilibili.com/video/BV1StCLzHEoP",
+          "dur": 71,
           "site": "B站",
-          "brief": "珠海航展：2026珠海航展飞行表演(12.8/12.10)",
+          "brief": "珠海航展：台胞首逛珠海航展 被运-20救援能力触动",
           "words": [
-            "飞机表演",
+            "台胞",
             "珠海航展",
-            "天空飞过",
-            "观众观看",
-            "精彩瞬间"
+            "运20",
+            "救援",
+            "能力",
+            "触动"
           ],
-          "frame": "「飞机表演」是＿＿，它能＿＿，我觉得＿＿。"
+          "frame": "「台胞」是＿＿，它能＿＿，我觉得＿＿。"
         },
         {
-          "title": "红翼前锋“铁狼”四足机器人和MARS单兵增强现实系统，亮相珠海航展，接受央视报道。",
-          "url": "https://www.bilibili.com/video/BV15GCszWEBd",
-          "dur": 98,
+          "title": "香港无线：珠海航展飞行表演因暴雨延迟市内部分地区发出最高级别红色预警",
+          "url": "https://www.bilibili.com/video/BV1oiCzzAE3d",
+          "dur": 592,
           "site": "B站",
-          "brief": "珠海航展：红翼前锋“铁狼”四足机器人和MARS单兵增强现实系统，亮相珠海航展，接受央视报道。",
+          "brief": "珠海航展：香港无线：珠海航展飞行表演因暴雨延迟市内部分地区发出最高级别红色预警",
           "words": [
-            "红翼前锋",
-            "铁狼",
-            "四足机器人",
-            "MARS",
-            "单兵",
-            "亮相",
-            "航展"
+            "航展",
+            "飞行表演",
+            "暴雨",
+            "延迟",
+            "红色预警",
+            "部分地区"
           ],
-          "frame": "「红翼前锋」是＿＿，它能＿＿，我觉得＿＿。"
+          "frame": "航展上飞行表演因为暴雨被＿＿，市内一些地方发出了最高级别的红色＿，大家都很担心。"
+        },
+        {
+          "title": "红色暴雨预警！珠海航展飞行表演暂缓 75岁退休飞行员：雷雨、结冰都不能飞！ 她20岁时架机 经历雷雨天气生死考验 “从一道缝钻出去，初生牛犊，现在还后怕！”",
+          "url": "https://www.bilibili.com/video/BV1CoCvzAEUr",
+          "dur": 101,
+          "site": "B站",
+          "brief": "珠海航展：红色暴雨预警！珠海航展飞行表演暂缓 75岁退休飞行员：雷雨、结冰都不能飞！ 她20岁时架机 经历雷雨天气生死考验 “从一道缝钻出去，初生牛犊，现在还后怕！”",
+          "words": [
+            "珠海航展",
+            "红色暴雨",
+            "飞行表演",
+            "退休飞行员",
+            "雷雨天气",
+            "架机"
+          ],
+          "frame": "「珠海航展」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "30年后，首届中国航展试飞员重回现场，“很自豪，这是我们中国的底气”",
+          "url": "https://www.bilibili.com/video/BV1StCLzHESr",
+          "dur": 47,
+          "site": "B站",
+          "brief": "珠海航展：30年后，首届中国航展试飞员重回现场，“很自豪，这是我们中国的底气”",
+          "words": [
+            "试飞员",
+            "珠海航展",
+            "30年后",
+            "重回现场",
+            "自豪",
+            "中国航展"
+          ],
+          "frame": "「试飞员」是＿＿，它能＿＿，我觉得＿＿。"
         }
-      ]
-    },
-    "2026-12-10": {
+      ],
       "zskp": [
         {
           "title": "“花”里竟藏了这么多文化！",
@@ -8488,7 +9257,8 @@
             "各类面包",
             "认识了"
           ],
-          "frame": "「面包店」是＿＿，它能＿＿，我觉得＿＿。"
+          "frame": "「面包店」是＿＿，它能＿＿，我觉得＿＿。",
+          "orient": "v"
         }
       ],
       "edu_math": [
@@ -9014,7 +9784,8 @@
             "干扰",
             "躲避"
           ],
-          "frame": "「电子战」是一种＿＿，它身上有＿＿，最厉害的是＿＿。"
+          "frame": "「电子战」是一种＿＿，它身上有＿＿，最厉害的是＿＿。",
+          "orient": "h"
         },
         {
           "title": "深度伪造：认知战的“廉价核弹”",
@@ -9150,205 +9921,193 @@
           "tvid": "1497342828519100",
           "orient": "h"
         }
-      ],
+      ]
+    },
+    "2026-12-09": {
       "airshow": [
         {
-          "title": "防务新观察 | 歼-20A、运-20B首次亮相！万吨大驱183舰正式命名“珠海舰”……第16届中国航展高光时刻",
-          "url": "https://www.bilibili.com/video/BV1WwCBzBE4L",
-          "dur": 1306,
+          "title": "“中国珠海航展·海陆空全线摊牌😎”日本不安：天上歼-35A亮相，地上机器人打巷战，海上两栖攻击舰装备电磁弹射，四川舰即将入列😆",
+          "url": "https://www.bilibili.com/video/BV1GXkZz3ENg",
+          "dur": 617,
           "site": "B站",
-          "brief": "珠海航展：防务新观察 | 歼-20A、运-20B首次亮相！万吨大驱183舰正式命名“珠海舰”……第16届中国航展高光时刻",
-          "words": [
-            "歼20A",
-            "运20B",
-            "亮相",
-            "万吨大驱",
-            "183舰",
-            "珠海舰"
-          ],
-          "frame": "「歼20A」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "“中国就能十五分钟造一架自杀无人机？😱”甲亢姐再报珠海航展：中国把军火变成流水线快消品，年产10万架蜂群骑脸，15min下线一架无人机，美军现场围观直呼太离谱",
-          "url": "https://www.bilibili.com/video/BV1DKCjzsEvR",
-          "dur": 395,
-          "site": "B站",
-          "brief": "珠海航展：“中国就能十五分钟造一架自杀无人机？😱”甲亢姐再报珠海航展：中国把军火变成流水线快消品，年产10万架蜂群骑脸，15min下线一架无人机，美军现场围观直呼太离谱",
-          "words": [
-            "无人机",
-            "流水线",
-            "下线",
-            "美军",
-            "围观",
-            "直呼"
-          ],
-          "frame": "「无人机」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "甲亢姐再次报道珠海航展：15分钟制造一架无人机",
-          "url": "https://www.bilibili.com/video/BV1M5CzzEEG9",
-          "dur": 244,
-          "site": "B站",
-          "brief": "珠海航展：甲亢姐再次报道珠海航展：15分钟制造一架无人机",
-          "words": [
-            "甲亢姐",
-            "航展",
-            "无人机",
-            "制造",
-            "15分钟",
-            "珠海"
-          ],
-          "frame": "「甲亢姐」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "【自摄/无水印/公益向】激光系统地面演示（杜比视界 莲洲第二展区 12.9摄）",
-          "url": "https://www.bilibili.com/video/BV1zSCBzvEqa",
-          "dur": 142,
-          "site": "B站",
-          "brief": "珠海航展：【自摄/无水印/公益向】激光系统地面演示（杜比视界 莲洲第二展区 12.9摄）",
-          "words": [
-            "激光系统",
-            "地面演示",
-            "珠海航展",
-            "莲洲展区",
-            "杜比视界",
-            "9月12日",
-            "航展"
-          ],
-          "frame": "「激光系统」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "76岁退役飞行员从武汉自驾来珠海，穿着1992年生产的飞行服，观看新型战机表演",
-          "url": "https://www.bilibili.com/video/BV1TmCvzgEpH",
-          "dur": 35,
-          "site": "B站",
-          "brief": "珠海航展：76岁退役飞行员从武汉自驾来珠海，穿着1992年生产的飞行服，观看新型战机表演",
-          "words": [
-            "飞行员",
-            "飞行服",
-            "自驾车",
-            "珠海航展",
-            "观看表演",
-            "新型战机"
-          ],
-          "frame": "「飞行员」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "飞行表演因暴雨暂停许久，歼35-A突然亮相惊艳收尾，解说即兴发挥，激动到破音：再大的雨再厚的云，也抵挡不住中国战机！",
-          "url": "https://www.bilibili.com/video/BV1R6Czz8EB4",
-          "dur": 52,
-          "site": "B站",
-          "brief": "珠海航展：飞行表演因暴雨暂停许久，歼35-A突然亮相惊艳收尾，解说即兴发挥，激动到破音：再大的雨再厚的云，也抵挡不住中国战机！",
+          "brief": "珠海航展：“中国珠海航展·海陆空全线摊牌😎”日本不安：天上歼-35A亮相，地上机器人打巷战，海上两栖攻击舰装备电磁弹射，四川舰即将入列😆",
           "words": [
             "歼35A",
-            "暴雨暂停",
-            "航展飞行",
-            "惊艳亮相",
-            "解说激动",
-            "中国战机"
+            "机器人",
+            "巷战",
+            "两栖攻击舰",
+            "电磁弹射",
+            "四川舰"
           ],
           "frame": "「歼35A」是＿＿，它能＿＿，我觉得＿＿。"
         },
         {
-          "title": "韩媒震惊：中国广东珠海航展！垂直起降战机曝光！",
-          "url": "https://www.bilibili.com/video/BV12UCvzBEJT",
-          "dur": 125,
+          "title": "外网热评今年珠海航展，老中是真的不装了：自瞄枪、机器狼、歼20僚机全摆出来了",
+          "url": "https://www.bilibili.com/video/BV1cJCvzbEhc",
+          "dur": 201,
           "site": "B站",
-          "brief": "珠海航展：韩媒震惊：中国广东珠海航展！垂直起降战机曝光！",
-          "words": [
-            "航展",
-            "飞机",
-            "垂直",
-            "起降",
-            "曝光",
-            "韩媒",
-            "震惊"
-          ],
-          "frame": "「航展」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "探秘珠海航展：直20民用版的魅力",
-          "url": "https://www.bilibili.com/video/BV1pmC6zyEHR",
-          "dur": 32,
-          "site": "B站",
-          "brief": "珠海航展：探秘珠海航展：直20民用版的魅力",
-          "words": [
-            "直20",
-            "航展",
-            "飞机",
-            "飞行",
-            "展示",
-            "观众"
-          ],
-          "frame": "「直20」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "台胞首逛珠海航展 被运-20救援能力触动",
-          "url": "https://www.bilibili.com/video/BV1StCLzHEoP",
-          "dur": 71,
-          "site": "B站",
-          "brief": "珠海航展：台胞首逛珠海航展 被运-20救援能力触动",
-          "words": [
-            "台胞",
-            "珠海航展",
-            "运20",
-            "救援",
-            "能力",
-            "触动"
-          ],
-          "frame": "「台胞」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "香港无线：珠海航展飞行表演因暴雨延迟市内部分地区发出最高级别红色预警",
-          "url": "https://www.bilibili.com/video/BV1oiCzzAE3d",
-          "dur": 592,
-          "site": "B站",
-          "brief": "珠海航展：香港无线：珠海航展飞行表演因暴雨延迟市内部分地区发出最高级别红色预警",
-          "words": [
-            "航展",
-            "飞行表演",
-            "暴雨",
-            "延迟",
-            "红色预警",
-            "部分地区"
-          ],
-          "frame": "航展上飞行表演因为暴雨被＿＿，市内一些地方发出了最高级别的红色＿，大家都很担心。"
-        },
-        {
-          "title": "红色暴雨预警！珠海航展飞行表演暂缓 75岁退休飞行员：雷雨、结冰都不能飞！ 她20岁时架机 经历雷雨天气生死考验 “从一道缝钻出去，初生牛犊，现在还后怕！”",
-          "url": "https://www.bilibili.com/video/BV1CoCvzAEUr",
-          "dur": 101,
-          "site": "B站",
-          "brief": "珠海航展：红色暴雨预警！珠海航展飞行表演暂缓 75岁退休飞行员：雷雨、结冰都不能飞！ 她20岁时架机 经历雷雨天气生死考验 “从一道缝钻出去，初生牛犊，现在还后怕！”",
+          "brief": "珠海航展：外网热评今年珠海航展，老中是真的不装了：自瞄枪、机器狼、歼20僚机全摆出来了",
           "words": [
             "珠海航展",
-            "红色暴雨",
-            "飞行表演",
-            "退休飞行员",
-            "雷雨天气",
-            "架机"
+            "歼20僚机",
+            "自瞄枪",
+            "机器狼"
           ],
           "frame": "「珠海航展」是＿＿，它能＿＿，我觉得＿＿。"
         },
         {
-          "title": "30年后，首届中国航展试飞员重回现场，“很自豪，这是我们中国的底气”",
-          "url": "https://www.bilibili.com/video/BV1StCLzHESr",
-          "dur": 47,
+          "title": "“终结者和星球大战成纪录片了😲”韩国媒体：中国珠海航展从机器战士卷到太空战😨？机器狼群协同夺阵地😎机器虎背重火力火箭弹😆科幻武器成真·震惊韩国人😱",
+          "url": "https://www.bilibili.com/video/BV1bACczGES9",
+          "dur": 547,
           "site": "B站",
-          "brief": "珠海航展：30年后，首届中国航展试飞员重回现场，“很自豪，这是我们中国的底气”",
+          "brief": "珠海航展：“终结者和星球大战成纪录片了😲”韩国媒体：中国珠海航展从机器战士卷到太空战😨？机器狼群协同夺阵地😎机器虎背重火力火箭弹😆科幻武器成真·震惊韩国人😱",
           "words": [
-            "试飞员",
-            "珠海航展",
-            "30年后",
-            "重回现场",
-            "自豪",
-            "中国航展"
+            "机器战士",
+            "机器狼群",
+            "夺阵地",
+            "机器虎",
+            "火箭弹",
+            "震惊韩国人"
           ],
-          "frame": "「试飞员」是＿＿，它能＿＿，我觉得＿＿。"
+          "frame": "「机器战士」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "珠海航展官宣“红旗-15E”真身！单车可带96枚导弹",
+          "url": "https://www.bilibili.com/video/BV1XYCczDEe6",
+          "dur": 169,
+          "site": "B站",
+          "brief": "珠海航展：珠海航展官宣“红旗-15E”真身！单车可带96枚导弹",
+          "words": [
+            "红旗15E",
+            "航展",
+            "单车",
+            "导弹"
+          ],
+          "frame": "「红旗15E」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "【逛航展】红旗19与运20A",
+          "url": "https://www.bilibili.com/video/BV1zRCbzgEKh",
+          "dur": 503,
+          "site": "B站",
+          "brief": "珠海航展：【逛航展】红旗19与运20A",
+          "words": [
+            "红旗19",
+            "运20A",
+            "航展",
+            "珠海",
+            "飞机",
+            "参观"
+          ],
+          "frame": "「红旗19」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "珠海航展第二天，有惊无险！八一飞行表演队的\"歼-10S\"战机降落快触地时，飞行员突然发现有2名捡伞兵为了收前机遗留在跑道边的减速伞上了跑道，飞行员紧急拉起复飞",
+          "url": "https://www.bilibili.com/video/BV1yCCbzmECL",
+          "dur": 68,
+          "site": "B站",
+          "brief": "珠海航展：珠海航展第二天，有惊无险！八一飞行表演队的\"歼-10S\"战机降落快触地时，飞行员突然发现有2名捡伞兵为了收前机遗留在跑道边的减速伞上了跑道，飞行员紧急拉起复飞",
+          "words": [
+            "歼10S战机",
+            "飞行员",
+            "降落",
+            "跑道",
+            "捡伞兵",
+            "减速伞"
+          ],
+          "frame": "「歼10S战机」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "[珠海航展]实拍歼35首次公开飞行表演",
+          "url": "https://www.bilibili.com/video/BV1wUCbzLEk7",
+          "dur": 106,
+          "site": "B站",
+          "brief": "珠海航展：[珠海航展]实拍歼35首次公开飞行表演",
+          "words": [
+            "歼35飞机",
+            "珠海航展",
+            "空中表演"
+          ],
+          "frame": "「歼35飞机」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "珠海航展 ，歼-35A飞行表演，全场观众扛着“长枪短炮”追踪，拍着拍着它就“隐身”了",
+          "url": "https://www.bilibili.com/video/BV17JkfzXE8V",
+          "dur": 24,
+          "site": "B站",
+          "brief": "珠海航展：珠海航展 ，歼-35A飞行表演，全场观众扛着“长枪短炮”追踪，拍着拍着它就“隐身”了",
+          "words": [
+            "歼35A",
+            "观众",
+            "长枪短炮",
+            "飞行表演",
+            "拍着拍着",
+            "隐身"
+          ],
+          "frame": "「歼35A」是＿＿，它能＿＿，我觉得＿＿。",
+          "orient": "v"
+        },
+        {
+          "title": "运油20A和运20B的精彩飞行表演。",
+          "url": "https://www.bilibili.com/video/BV1JrCezsEKv",
+          "dur": 242,
+          "site": "B站",
+          "brief": "珠海航展：运油20A和运20B的精彩飞行表演。",
+          "words": [
+            "飞机表演",
+            "珠海航展",
+            "运油20A",
+            "运油20B",
+            "空中飞行"
+          ],
+          "frame": "「飞机表演」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "珠海航展直升机飞行表演彩排",
+          "url": "https://www.bilibili.com/video/BV1G1kdzMEm6",
+          "dur": 220,
+          "site": "B站",
+          "brief": "珠海航展：珠海航展直升机飞行表演彩排",
+          "words": [
+            "珠海航展",
+            "直升机",
+            "飞行表演",
+            "彩排"
+          ],
+          "frame": "在珠海航展上，有一架直升机正在做＿＿，这是它们的＿＿，最厉害的是它们可以＿＿。"
+        },
+        {
+          "title": "航展表明我国天气控制技术还需发展！飞行表演要没了？",
+          "url": "https://www.bilibili.com/video/BV1j4Cvz9E7x",
+          "dur": 35,
+          "site": "B站",
+          "brief": "珠海航展：航展表明我国天气控制技术还需发展！飞行表演要没了？",
+          "words": [
+            "飞机表演",
+            "珠海航展",
+            "天气控制",
+            "技术发展",
+            "飞行表演"
+          ],
+          "frame": "「飞机表演」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "这就是夯爆了的“买家秀”！阿联酋“骑士”飞行表演队时隔12年重返珠海，换装L-15E后在珠海首演",
+          "url": "https://www.bilibili.com/video/BV1ixCczsExU",
+          "dur": 37,
+          "site": "B站",
+          "brief": "珠海航展：这就是夯爆了的“买家秀”！阿联酋“骑士”飞行表演队时隔12年重返珠海，换装L-15E后在珠海首演",
+          "words": [
+            "阿联酋骑士队",
+            "L15E飞机",
+            "珠海航展",
+            "飞行表演",
+            "时隔12年",
+            "首演"
+          ],
+          "frame": "「阿联酋骑士队」是＿＿，它能＿＿，我觉得＿＿。"
         }
-      ]
-    },
-    "2026-12-09": {
+      ],
       "zskp": [
         {
           "title": "原来“殊途同归”这些成语，都是由路走出来的！",
@@ -9849,8 +10608,7 @@
             "患者",
             "死亡"
           ],
-          "frame": "「蛀牙」是怎么来的？因为＿＿，所以＿＿，真有趣。",
-          "orient": "v"
+          "frame": "「蛀牙」是怎么来的？因为＿＿，所以＿＿，真有趣。"
         }
       ],
       "military": [
@@ -9901,7 +10659,8 @@
             "飞行员",
             "保驾护航"
           ],
-          "frame": "「AI僚机」是一种＿＿，它身上有＿＿，最厉害的是＿＿。"
+          "frame": "「AI僚机」是一种＿＿，它身上有＿＿，最厉害的是＿＿。",
+          "orient": "h"
         },
         {
           "title": "X-37B骗了所有人——空天飞机≠航天飞机",
@@ -10057,192 +10816,196 @@
           "tvid": "5686252885606200",
           "orient": "h"
         }
-      ],
-      "airshow": [
-        {
-          "title": "“中国珠海航展·海陆空全线摊牌😎”日本不安：天上歼-35A亮相，地上机器人打巷战，海上两栖攻击舰装备电磁弹射，四川舰即将入列😆",
-          "url": "https://www.bilibili.com/video/BV1GXkZz3ENg",
-          "dur": 617,
-          "site": "B站",
-          "brief": "珠海航展：“中国珠海航展·海陆空全线摊牌😎”日本不安：天上歼-35A亮相，地上机器人打巷战，海上两栖攻击舰装备电磁弹射，四川舰即将入列😆",
-          "words": [
-            "歼35A",
-            "机器人",
-            "巷战",
-            "两栖攻击舰",
-            "电磁弹射",
-            "四川舰"
-          ],
-          "frame": "「歼35A」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "外网热评今年珠海航展，老中是真的不装了：自瞄枪、机器狼、歼20僚机全摆出来了",
-          "url": "https://www.bilibili.com/video/BV1cJCvzbEhc",
-          "dur": 201,
-          "site": "B站",
-          "brief": "珠海航展：外网热评今年珠海航展，老中是真的不装了：自瞄枪、机器狼、歼20僚机全摆出来了",
-          "words": [
-            "珠海航展",
-            "歼20僚机",
-            "自瞄枪",
-            "机器狼"
-          ],
-          "frame": "「珠海航展」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "“终结者和星球大战成纪录片了😲”韩国媒体：中国珠海航展从机器战士卷到太空战😨？机器狼群协同夺阵地😎机器虎背重火力火箭弹😆科幻武器成真·震惊韩国人😱",
-          "url": "https://www.bilibili.com/video/BV1bACczGES9",
-          "dur": 547,
-          "site": "B站",
-          "brief": "珠海航展：“终结者和星球大战成纪录片了😲”韩国媒体：中国珠海航展从机器战士卷到太空战😨？机器狼群协同夺阵地😎机器虎背重火力火箭弹😆科幻武器成真·震惊韩国人😱",
-          "words": [
-            "机器战士",
-            "机器狼群",
-            "夺阵地",
-            "机器虎",
-            "火箭弹",
-            "震惊韩国人"
-          ],
-          "frame": "「机器战士」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "珠海航展官宣“红旗-15E”真身！单车可带96枚导弹",
-          "url": "https://www.bilibili.com/video/BV1XYCczDEe6",
-          "dur": 169,
-          "site": "B站",
-          "brief": "珠海航展：珠海航展官宣“红旗-15E”真身！单车可带96枚导弹",
-          "words": [
-            "红旗15E",
-            "航展",
-            "单车",
-            "导弹"
-          ],
-          "frame": "「红旗15E」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "【逛航展】红旗19与运20A",
-          "url": "https://www.bilibili.com/video/BV1zRCbzgEKh",
-          "dur": 503,
-          "site": "B站",
-          "brief": "珠海航展：【逛航展】红旗19与运20A",
-          "words": [
-            "红旗19",
-            "运20A",
-            "航展",
-            "珠海",
-            "飞机",
-            "参观"
-          ],
-          "frame": "「红旗19」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "珠海航展第二天，有惊无险！八一飞行表演队的\"歼-10S\"战机降落快触地时，飞行员突然发现有2名捡伞兵为了收前机遗留在跑道边的减速伞上了跑道，飞行员紧急拉起复飞",
-          "url": "https://www.bilibili.com/video/BV1yCCbzmECL",
-          "dur": 68,
-          "site": "B站",
-          "brief": "珠海航展：珠海航展第二天，有惊无险！八一飞行表演队的\"歼-10S\"战机降落快触地时，飞行员突然发现有2名捡伞兵为了收前机遗留在跑道边的减速伞上了跑道，飞行员紧急拉起复飞",
-          "words": [
-            "歼10S战机",
-            "飞行员",
-            "降落",
-            "跑道",
-            "捡伞兵",
-            "减速伞"
-          ],
-          "frame": "「歼10S战机」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "[珠海航展]实拍歼35首次公开飞行表演",
-          "url": "https://www.bilibili.com/video/BV1wUCbzLEk7",
-          "dur": 106,
-          "site": "B站",
-          "brief": "珠海航展：[珠海航展]实拍歼35首次公开飞行表演",
-          "words": [
-            "歼35飞机",
-            "珠海航展",
-            "空中表演"
-          ],
-          "frame": "「歼35飞机」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "珠海航展 ，歼-35A飞行表演，全场观众扛着“长枪短炮”追踪，拍着拍着它就“隐身”了",
-          "url": "https://www.bilibili.com/video/BV17JkfzXE8V",
-          "dur": 24,
-          "site": "B站",
-          "brief": "珠海航展：珠海航展 ，歼-35A飞行表演，全场观众扛着“长枪短炮”追踪，拍着拍着它就“隐身”了",
-          "words": [
-            "歼35A",
-            "观众",
-            "长枪短炮",
-            "飞行表演",
-            "拍着拍着",
-            "隐身"
-          ],
-          "frame": "「歼35A」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "运油20A和运20B的精彩飞行表演。",
-          "url": "https://www.bilibili.com/video/BV1JrCezsEKv",
-          "dur": 242,
-          "site": "B站",
-          "brief": "珠海航展：运油20A和运20B的精彩飞行表演。",
-          "words": [
-            "飞机表演",
-            "珠海航展",
-            "运油20A",
-            "运油20B",
-            "空中飞行"
-          ],
-          "frame": "「飞机表演」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "珠海航展直升机飞行表演彩排",
-          "url": "https://www.bilibili.com/video/BV1G1kdzMEm6",
-          "dur": 220,
-          "site": "B站",
-          "brief": "珠海航展：珠海航展直升机飞行表演彩排",
-          "words": [
-            "珠海航展",
-            "直升机",
-            "飞行表演",
-            "彩排"
-          ],
-          "frame": "在珠海航展上，有一架直升机正在做＿＿，这是它们的＿＿，最厉害的是它们可以＿＿。"
-        },
-        {
-          "title": "航展表明我国天气控制技术还需发展！飞行表演要没了？",
-          "url": "https://www.bilibili.com/video/BV1j4Cvz9E7x",
-          "dur": 35,
-          "site": "B站",
-          "brief": "珠海航展：航展表明我国天气控制技术还需发展！飞行表演要没了？",
-          "words": [
-            "飞机表演",
-            "珠海航展",
-            "天气控制",
-            "技术发展",
-            "飞行表演"
-          ],
-          "frame": "「飞机表演」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "这就是夯爆了的“买家秀”！阿联酋“骑士”飞行表演队时隔12年重返珠海，换装L-15E后在珠海首演",
-          "url": "https://www.bilibili.com/video/BV1ixCczsExU",
-          "dur": 37,
-          "site": "B站",
-          "brief": "珠海航展：这就是夯爆了的“买家秀”！阿联酋“骑士”飞行表演队时隔12年重返珠海，换装L-15E后在珠海首演",
-          "words": [
-            "阿联酋骑士队",
-            "L15E飞机",
-            "珠海航展",
-            "飞行表演",
-            "时隔12年",
-            "首演"
-          ],
-          "frame": "「阿联酋骑士队」是＿＿，它能＿＿，我觉得＿＿。"
-        }
       ]
     },
     "2026-12-08": {
+      "airshow": [
+        {
+          "title": "珠海舰亮相航展：军工装备迭代与军贸的地缘思考",
+          "url": "https://www.bilibili.com/video/BV1uCkSzLE8L",
+          "dur": 213,
+          "site": "B站",
+          "brief": "珠海航展：珠海舰亮相航展：军工装备迭代与军贸的地缘思考",
+          "words": [
+            "珠海舰",
+            "航展",
+            "亮相",
+            "装备",
+            "迭代",
+            "军贸"
+          ],
+          "frame": "「珠海舰」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "空中炫舞！珠海航展八一飞行表演队亮相 6架歼10空中画出超大彩虹",
+          "url": "https://www.bilibili.com/video/BV1oCkUzxEBB",
+          "dur": 26,
+          "site": "B站",
+          "brief": "珠海航展：空中炫舞！珠海航展八一飞行表演队亮相 6架歼10空中画出超大彩虹",
+          "words": [
+            "歼10飞机",
+            "珠海航展",
+            "空中表演",
+            "画出彩虹",
+            "炫舞"
+          ],
+          "frame": "「歼10飞机」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "珠海航展：中国军工又放大招，认识一下为战斗而生的机器狼",
+          "url": "https://www.bilibili.com/video/BV1SMk9zRE7Y",
+          "dur": 84,
+          "site": "B站",
+          "brief": "珠海航展：珠海航展：中国军工又放大招，认识一下为战斗而生的机器狼",
+          "words": [
+            "机器狼",
+            "珠海航展",
+            "中国军工",
+            "放大招",
+            "战斗而生"
+          ],
+          "frame": "「机器狼」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "12.8小舰长唐湘龙艾美女①：小舰长两眼放激光，唐湘龙编故事，艾珂竹美女当捧哏",
+          "url": "https://www.bilibili.com/video/BV1ZLkoz2ERm",
+          "dur": 1093,
+          "site": "B站",
+          "brief": "珠海航展：12.8小舰长唐湘龙艾美女①：小舰长两眼放激光，唐湘龙编故事，艾珂竹美女当捧哏",
+          "words": [
+            "小舰长",
+            "两眼",
+            "放激光",
+            "唐湘龙",
+            "编故事",
+            "艾珂竹"
+          ],
+          "frame": "「小舰长」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "12.7号 珠海航展：WS400BE火箭弹也能高超",
+          "url": "https://www.bilibili.com/video/BV1WGkSziEuf",
+          "dur": 711,
+          "site": "B站",
+          "brief": "珠海航展：12.7号 珠海航展：WS400BE火箭弹也能高超",
+          "words": [
+            "火箭弹",
+            "珠海航展",
+            "12.7号",
+            "高超飞行"
+          ],
+          "frame": "「火箭弹」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "珠海航展歼-35飞行表演，光学跟踪异常",
+          "url": "https://www.bilibili.com/video/BV1wMkozpEBH",
+          "dur": 62,
+          "site": "B站",
+          "brief": "珠海航展：珠海航展歼-35飞行表演，光学跟踪异常",
+          "words": [
+            "歼35",
+            "飞行表演",
+            "珠海航展",
+            "光学",
+            "跟踪",
+            "异常"
+          ],
+          "frame": "「歼35」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "首次亮相中国航展！歼-20A结束飞行表演，竖起标志性鸭翼向观众\"挥手\"，飞行员比心、敬礼！",
+          "url": "https://www.bilibili.com/video/BV1NDkSz6E92",
+          "dur": 11,
+          "site": "B站",
+          "brief": "珠海航展：首次亮相中国航展！歼-20A结束飞行表演，竖起标志性鸭翼向观众\"挥手\"，飞行员比心、敬礼！",
+          "words": [
+            "歼20A",
+            "飞行表演",
+            "竖起",
+            "鸭翼",
+            "挥手",
+            "比心",
+            "敬礼"
+          ],
+          "frame": "「歼20A」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "珠海航展开幕式歼-35A单机飞行表演，看来看去还是央妈的最清晰！",
+          "url": "https://www.bilibili.com/video/BV12skUzBE6m",
+          "dur": 387,
+          "site": "B站",
+          "brief": "珠海航展：珠海航展开幕式歼-35A单机飞行表演，看来看去还是央妈的最清晰！",
+          "words": [
+            "歼35A",
+            "飞行表演",
+            "珠海航展",
+            "清晰",
+            "央妈"
+          ],
+          "frame": "「歼35A」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "直-20T新型突击运输直升机首次亮相中国（珠海）航展",
+          "url": "https://www.bilibili.com/video/BV1kXkfzFEj6",
+          "dur": 45,
+          "site": "B站",
+          "brief": "珠海航展：直-20T新型突击运输直升机首次亮相中国（珠海）航展",
+          "words": [
+            "直升机",
+            "首次亮相",
+            "珠海航展"
+          ],
+          "frame": "「直升机」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "运油-20A、俄罗斯勇士队上演飞行展示！中国航展首日飞行表演名场面预定",
+          "url": "https://www.bilibili.com/video/BV1FdkmzbErL",
+          "dur": 34,
+          "site": "B站",
+          "brief": "珠海航展：运油-20A、俄罗斯勇士队上演飞行展示！中国航展首日飞行表演名场面预定",
+          "words": [
+            "运油20A",
+            "俄罗斯勇士队",
+            "飞行展示",
+            "珠海航展",
+            "飞行表演",
+            "名场面"
+          ],
+          "frame": "「运油20A」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "【4K HDR】神仙打架!一个视频看完2026珠海航展飞行表演",
+          "url": "https://www.bilibili.com/video/BV1pWk9zyEp3",
+          "dur": 918,
+          "site": "B站",
+          "brief": "珠海航展：【4K HDR】神仙打架!一个视频看完2026珠海航展飞行表演",
+          "words": [
+            "飞机",
+            "表演",
+            "空中",
+            "翻滚",
+            "观众",
+            "欢呼",
+            "舞台"
+          ],
+          "frame": "「飞机」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "俄罗斯“勇士”飞行表演队惊艳亮相珠海！塔斯社记者带你直击中国航展！",
+          "url": "https://www.bilibili.com/video/BV1YBkQz4E1e",
+          "dur": 36,
+          "site": "B站",
+          "brief": "珠海航展：俄罗斯“勇士”飞行表演队惊艳亮相珠海！塔斯社记者带你直击中国航展！",
+          "words": [
+            "勇士飞行队",
+            "珠海航展",
+            "惊艳亮相",
+            "塔斯社记者",
+            "直击现场"
+          ],
+          "frame": "「勇士飞行队」是＿＿，它能＿＿，我觉得＿＿。"
+        }
+      ],
       "zskp": [
         {
           "title": "“拍马屁”为什么不是“拍牛屁”？",
@@ -10289,8 +11052,7 @@
             "故事",
             "不能忘却"
           ],
-          "frame": "这些成语是＿＿，它们讲述了＿＿，它们的故事我们＿＿。",
-          "orient": "v"
+          "frame": "这些成语是＿＿，它们讲述了＿＿，它们的故事我们＿＿。"
         }
       ],
       "edu_math": [
@@ -10963,196 +11725,131 @@
           "tvid": "3793141484609400",
           "orient": "h"
         }
-      ],
-      "airshow": [
-        {
-          "title": "珠海舰亮相航展：军工装备迭代与军贸的地缘思考",
-          "url": "https://www.bilibili.com/video/BV1uCkSzLE8L",
-          "dur": 213,
-          "site": "B站",
-          "brief": "珠海航展：珠海舰亮相航展：军工装备迭代与军贸的地缘思考",
-          "words": [
-            "珠海舰",
-            "航展",
-            "亮相",
-            "装备",
-            "迭代",
-            "军贸"
-          ],
-          "frame": "「珠海舰」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "空中炫舞！珠海航展八一飞行表演队亮相 6架歼10空中画出超大彩虹",
-          "url": "https://www.bilibili.com/video/BV1oCkUzxEBB",
-          "dur": 26,
-          "site": "B站",
-          "brief": "珠海航展：空中炫舞！珠海航展八一飞行表演队亮相 6架歼10空中画出超大彩虹",
-          "words": [
-            "歼10飞机",
-            "珠海航展",
-            "空中表演",
-            "画出彩虹",
-            "炫舞"
-          ],
-          "frame": "「歼10飞机」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "珠海航展：中国军工又放大招，认识一下为战斗而生的机器狼",
-          "url": "https://www.bilibili.com/video/BV1SMk9zRE7Y",
-          "dur": 84,
-          "site": "B站",
-          "brief": "珠海航展：珠海航展：中国军工又放大招，认识一下为战斗而生的机器狼",
-          "words": [
-            "机器狼",
-            "珠海航展",
-            "中国军工",
-            "放大招",
-            "战斗而生"
-          ],
-          "frame": "「机器狼」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "12.8小舰长唐湘龙艾美女①：小舰长两眼放激光，唐湘龙编故事，艾珂竹美女当捧哏",
-          "url": "https://www.bilibili.com/video/BV1ZLkoz2ERm",
-          "dur": 1093,
-          "site": "B站",
-          "brief": "珠海航展：12.8小舰长唐湘龙艾美女①：小舰长两眼放激光，唐湘龙编故事，艾珂竹美女当捧哏",
-          "words": [
-            "小舰长",
-            "两眼",
-            "放激光",
-            "唐湘龙",
-            "编故事",
-            "艾珂竹"
-          ],
-          "frame": "「小舰长」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "12.7号 珠海航展：WS400BE火箭弹也能高超",
-          "url": "https://www.bilibili.com/video/BV1WGkSziEuf",
-          "dur": 711,
-          "site": "B站",
-          "brief": "珠海航展：12.7号 珠海航展：WS400BE火箭弹也能高超",
-          "words": [
-            "火箭弹",
-            "珠海航展",
-            "12.7号",
-            "高超飞行"
-          ],
-          "frame": "「火箭弹」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "珠海航展歼-35飞行表演，光学跟踪异常",
-          "url": "https://www.bilibili.com/video/BV1wMkozpEBH",
-          "dur": 62,
-          "site": "B站",
-          "brief": "珠海航展：珠海航展歼-35飞行表演，光学跟踪异常",
-          "words": [
-            "歼35",
-            "飞行表演",
-            "珠海航展",
-            "光学",
-            "跟踪",
-            "异常"
-          ],
-          "frame": "「歼35」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "首次亮相中国航展！歼-20A结束飞行表演，竖起标志性鸭翼向观众\"挥手\"，飞行员比心、敬礼！",
-          "url": "https://www.bilibili.com/video/BV1NDkSz6E92",
-          "dur": 11,
-          "site": "B站",
-          "brief": "珠海航展：首次亮相中国航展！歼-20A结束飞行表演，竖起标志性鸭翼向观众\"挥手\"，飞行员比心、敬礼！",
-          "words": [
-            "歼20A",
-            "飞行表演",
-            "竖起",
-            "鸭翼",
-            "挥手",
-            "比心",
-            "敬礼"
-          ],
-          "frame": "「歼20A」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "珠海航展开幕式歼-35A单机飞行表演，看来看去还是央妈的最清晰！",
-          "url": "https://www.bilibili.com/video/BV12skUzBE6m",
-          "dur": 387,
-          "site": "B站",
-          "brief": "珠海航展：珠海航展开幕式歼-35A单机飞行表演，看来看去还是央妈的最清晰！",
-          "words": [
-            "歼35A",
-            "飞行表演",
-            "珠海航展",
-            "清晰",
-            "央妈"
-          ],
-          "frame": "「歼35A」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "直-20T新型突击运输直升机首次亮相中国（珠海）航展",
-          "url": "https://www.bilibili.com/video/BV1kXkfzFEj6",
-          "dur": 45,
-          "site": "B站",
-          "brief": "珠海航展：直-20T新型突击运输直升机首次亮相中国（珠海）航展",
-          "words": [
-            "直升机",
-            "首次亮相",
-            "珠海航展"
-          ],
-          "frame": "「直升机」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "运油-20A、俄罗斯勇士队上演飞行展示！中国航展首日飞行表演名场面预定",
-          "url": "https://www.bilibili.com/video/BV1FdkmzbErL",
-          "dur": 34,
-          "site": "B站",
-          "brief": "珠海航展：运油-20A、俄罗斯勇士队上演飞行展示！中国航展首日飞行表演名场面预定",
-          "words": [
-            "运油20A",
-            "俄罗斯勇士队",
-            "飞行展示",
-            "珠海航展",
-            "飞行表演",
-            "名场面"
-          ],
-          "frame": "「运油20A」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "【4K HDR】神仙打架!一个视频看完2026珠海航展飞行表演",
-          "url": "https://www.bilibili.com/video/BV1pWk9zyEp3",
-          "dur": 918,
-          "site": "B站",
-          "brief": "珠海航展：【4K HDR】神仙打架!一个视频看完2026珠海航展飞行表演",
-          "words": [
-            "飞机",
-            "表演",
-            "空中",
-            "翻滚",
-            "观众",
-            "欢呼",
-            "舞台"
-          ],
-          "frame": "「飞机」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "俄罗斯“勇士”飞行表演队惊艳亮相珠海！塔斯社记者带你直击中国航展！",
-          "url": "https://www.bilibili.com/video/BV1YBkQz4E1e",
-          "dur": 36,
-          "site": "B站",
-          "brief": "珠海航展：俄罗斯“勇士”飞行表演队惊艳亮相珠海！塔斯社记者带你直击中国航展！",
-          "words": [
-            "勇士飞行队",
-            "珠海航展",
-            "惊艳亮相",
-            "塔斯社记者",
-            "直击现场"
-          ],
-          "frame": "「勇士飞行队」是＿＿，它能＿＿，我觉得＿＿。"
-        }
       ]
     },
     "2026-12-07": {
+      "airshow": [
+        {
+          "title": "航天早报｜12月7日：珠海航展开幕日：三场飞行表演时刻表，舰艇首次开放上舰",
+          "url": "https://www.bilibili.com/video/BV1G7CVznEq1",
+          "dur": 179,
+          "site": "B站",
+          "brief": "珠海航展：航天早报｜12月7日：珠海航展开幕日：三场飞行表演时刻表，舰艇首次开放上舰",
+          "words": [
+            "珠海航展",
+            "舰艇开放",
+            "飞行表演"
+          ],
+          "frame": "「珠海航展」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "全国首款“机器虎”在珠海航展亮相，它体型高大威风，可搭载93毫米火箭筒和榴弹发射器，总台记者现场同框体验，直观感受这款装备的独特气场。",
+          "url": "https://www.bilibili.com/video/BV1XQCuz6Epa",
+          "dur": 51,
+          "site": "B站",
+          "brief": "珠海航展：全国首款“机器虎”在珠海航展亮相，它体型高大威风，可搭载93毫米火箭筒和榴弹发射器，总台记者现场同框体验，直观感受这款装备的独特气场。",
+          "words": [
+            "机器虎",
+            "珠海航展",
+            "高大威风",
+            "火箭筒",
+            "榴弹发射器",
+            "总台记者",
+            "同框体验"
+          ],
+          "frame": "「机器虎」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "珠海航展新装备亮相，VU-T10无人战车抢先看",
+          "url": "https://www.bilibili.com/video/BV1AwkaznEvi",
+          "dur": 145,
+          "site": "B站",
+          "brief": "珠海航展：珠海航展新装备亮相，VU-T10无人战车抢先看",
+          "words": [
+            "珠海航展",
+            "VUT10",
+            "无人战车",
+            "亮相",
+            "观看"
+          ],
+          "frame": "「珠海航展」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "珠海航展M20G弹头首公开：中国弹道导弹红外成像技术实锤",
+          "url": "https://www.bilibili.com/video/BV1kUCMz9EKS",
+          "dur": 253,
+          "site": "B站",
+          "brief": "珠海航展：珠海航展M20G弹头首公开：中国弹道导弹红外成像技术实锤",
+          "words": [
+            "珠海航展",
+            "M20G弹头",
+            "公开",
+            "中国弹道导弹",
+            "红外成像技术"
+          ],
+          "frame": "「珠海航展」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "实拍歼-35A战机在珠海航展的精彩飞行表演",
+          "url": "https://www.bilibili.com/video/BV1abCMzqEc9",
+          "dur": 141,
+          "site": "B站",
+          "brief": "珠海航展：实拍歼-35A战机在珠海航展的精彩飞行表演",
+          "words": [
+            "歼35A战机",
+            "珠海航展",
+            "飞行表演"
+          ],
+          "frame": "「歼35A战机」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "歼35在2026珠海航展飞行表演后滑行到机位",
+          "url": "https://www.bilibili.com/video/BV1xHCTzWEVj",
+          "dur": 110,
+          "site": "B站",
+          "brief": "珠海航展：歼35在2026珠海航展飞行表演后滑行到机位",
+          "words": [
+            "歼35飞机",
+            "航展",
+            "飞行表演",
+            "滑行",
+            "机位"
+          ],
+          "frame": "「歼35飞机」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "首次智能国产9000公斤“中国芯”涡扇发动亮相航展，阿联酋骑士飞行表演队抵达珠海航展。第十六届航展。中国国际航空博览会科技。2026年12月6日大国重器。",
+          "url": "https://www.bilibili.com/video/BV1oeCNziEPp",
+          "dur": 165,
+          "site": "B站",
+          "brief": "珠海航展：首次智能国产9000公斤“中国芯”涡扇发动亮相航展，阿联酋骑士飞行表演队抵达珠海航展。第十六届航展。中国国际航空博览会科技。2026年12月6日大国重器。",
+          "words": [
+            "中国芯",
+            "涡扇发动机",
+            "航展",
+            "阿联酋骑士",
+            "飞行表演队",
+            "珠海"
+          ],
+          "frame": "「中国芯」是＿＿，它能＿＿，我觉得＿＿。"
+        },
+        {
+          "title": "2026珠海航展震撼亮相，科幻机甲装备登场，外网网友直呼不敢相信",
+          "url": "https://www.bilibili.com/video/BV1WukSzBEDa",
+          "dur": 133,
+          "site": "B站",
+          "brief": "珠海航展：2026珠海航展震撼亮相，科幻机甲装备登场，外网网友直呼不敢相信",
+          "words": [
+            "珠海航展",
+            "科幻机甲",
+            "亮相",
+            "网友",
+            "直呼",
+            "不敢相信"
+          ],
+          "frame": "「珠海航展」是＿＿，它能＿＿，我觉得＿＿。"
+        }
+      ],
       "zskp": [
         {
           "title": "“眉毛”竟藏了这么多中国文化！",
@@ -11891,889 +12588,6 @@
           ],
           "frame": "今天学了「绘本故事」，它的意思是＿＿，我会用它说＿＿。",
           "tvid": "6335205055938100",
-          "orient": "h"
-        }
-      ],
-      "airshow": [
-        {
-          "title": "航天早报｜12月7日：珠海航展开幕日：三场飞行表演时刻表，舰艇首次开放上舰",
-          "url": "https://www.bilibili.com/video/BV1G7CVznEq1",
-          "dur": 179,
-          "site": "B站",
-          "brief": "珠海航展：航天早报｜12月7日：珠海航展开幕日：三场飞行表演时刻表，舰艇首次开放上舰",
-          "words": [
-            "珠海航展",
-            "舰艇开放",
-            "飞行表演"
-          ],
-          "frame": "「珠海航展」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "全国首款“机器虎”在珠海航展亮相，它体型高大威风，可搭载93毫米火箭筒和榴弹发射器，总台记者现场同框体验，直观感受这款装备的独特气场。",
-          "url": "https://www.bilibili.com/video/BV1XQCuz6Epa",
-          "dur": 51,
-          "site": "B站",
-          "brief": "珠海航展：全国首款“机器虎”在珠海航展亮相，它体型高大威风，可搭载93毫米火箭筒和榴弹发射器，总台记者现场同框体验，直观感受这款装备的独特气场。",
-          "words": [
-            "机器虎",
-            "珠海航展",
-            "高大威风",
-            "火箭筒",
-            "榴弹发射器",
-            "总台记者",
-            "同框体验"
-          ],
-          "frame": "「机器虎」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "珠海航展新装备亮相，VU-T10无人战车抢先看",
-          "url": "https://www.bilibili.com/video/BV1AwkaznEvi",
-          "dur": 145,
-          "site": "B站",
-          "brief": "珠海航展：珠海航展新装备亮相，VU-T10无人战车抢先看",
-          "words": [
-            "珠海航展",
-            "VUT10",
-            "无人战车",
-            "亮相",
-            "观看"
-          ],
-          "frame": "「珠海航展」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "珠海航展M20G弹头首公开：中国弹道导弹红外成像技术实锤",
-          "url": "https://www.bilibili.com/video/BV1kUCMz9EKS",
-          "dur": 253,
-          "site": "B站",
-          "brief": "珠海航展：珠海航展M20G弹头首公开：中国弹道导弹红外成像技术实锤",
-          "words": [
-            "珠海航展",
-            "M20G弹头",
-            "公开",
-            "中国弹道导弹",
-            "红外成像技术"
-          ],
-          "frame": "「珠海航展」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "实拍歼-35A战机在珠海航展的精彩飞行表演",
-          "url": "https://www.bilibili.com/video/BV1abCMzqEc9",
-          "dur": 141,
-          "site": "B站",
-          "brief": "珠海航展：实拍歼-35A战机在珠海航展的精彩飞行表演",
-          "words": [
-            "歼35A战机",
-            "珠海航展",
-            "飞行表演"
-          ],
-          "frame": "「歼35A战机」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "歼35在2026珠海航展飞行表演后滑行到机位",
-          "url": "https://www.bilibili.com/video/BV1xHCTzWEVj",
-          "dur": 110,
-          "site": "B站",
-          "brief": "珠海航展：歼35在2026珠海航展飞行表演后滑行到机位",
-          "words": [
-            "歼35飞机",
-            "航展",
-            "飞行表演",
-            "滑行",
-            "机位"
-          ],
-          "frame": "「歼35飞机」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "首次智能国产9000公斤“中国芯”涡扇发动亮相航展，阿联酋骑士飞行表演队抵达珠海航展。第十六届航展。中国国际航空博览会科技。2026年12月6日大国重器。",
-          "url": "https://www.bilibili.com/video/BV1oeCNziEPp",
-          "dur": 165,
-          "site": "B站",
-          "brief": "珠海航展：首次智能国产9000公斤“中国芯”涡扇发动亮相航展，阿联酋骑士飞行表演队抵达珠海航展。第十六届航展。中国国际航空博览会科技。2026年12月6日大国重器。",
-          "words": [
-            "中国芯",
-            "涡扇发动机",
-            "航展",
-            "阿联酋骑士",
-            "飞行表演队",
-            "珠海"
-          ],
-          "frame": "「中国芯」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "2026珠海航展震撼亮相，科幻机甲装备登场，外网网友直呼不敢相信",
-          "url": "https://www.bilibili.com/video/BV1WukSzBEDa",
-          "dur": 133,
-          "site": "B站",
-          "brief": "珠海航展：2026珠海航展震撼亮相，科幻机甲装备登场，外网网友直呼不敢相信",
-          "words": [
-            "珠海航展",
-            "科幻机甲",
-            "亮相",
-            "网友",
-            "直呼",
-            "不敢相信"
-          ],
-          "frame": "「珠海航展」是＿＿，它能＿＿，我觉得＿＿。"
-        }
-      ]
-    },
-    "2026-12-06": {
-      "zskp": [
-        {
-          "title": "原来“坐井观天”这些成语是这么来的！",
-          "url": "https://www.bilibili.com/video/BV1QybH6XEK4",
-          "dur": 42,
-          "site": "B站",
-          "brief": "智识科普：原来“坐井观天”这些成语是这么来的！"
-        },
-        {
-          "title": "原来“冰山一角”这些成语都是由冰变化而来的！",
-          "url": "https://www.bilibili.com/video/BV13xbe6xEDj",
-          "dur": 46,
-          "site": "B站",
-          "brief": "智识科普：原来“冰山一角”这些成语都是由冰变化而来的！",
-          "words": [
-            "冰山",
-            "一角",
-            "成语",
-            "变化",
-            "由来",
-            "科普"
-          ],
-          "frame": "「冰山」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "原来“开门见山“这些成语都是由“山”走出来的！",
-          "url": "https://www.bilibili.com/video/BV1xg3g6iER8",
-          "dur": 58,
-          "site": "B站",
-          "brief": "智识科普：原来“开门见山“这些成语都是由“山”走出来的！",
-          "orient": "v"
-        },
-        {
-          "title": "原来“水落石出”这些成语，都是水流出来的！",
-          "url": "https://www.bilibili.com/video/BV1iMTj64EBd",
-          "dur": 44,
-          "site": "B站",
-          "brief": "智识科普：原来“水落石出”这些成语，都是水流出来的！",
-          "words": [
-            "石头",
-            "水滴",
-            "落下",
-            "河里",
-            "慢慢",
-            "出现"
-          ],
-          "frame": "「石头」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "为什么断线钳可以放大力量呢?",
-          "url": "https://www.bilibili.com/video/BV1VmdpYvE69",
-          "dur": 44,
-          "site": "B站",
-          "brief": "智识科普：为什么断线钳可以放大力量呢?",
-          "words": [
-            "断线钳",
-            "手柄",
-            "夹住",
-            "杠杆",
-            "放大",
-            "力量"
-          ],
-          "frame": "「断线钳」是＿＿，它能＿＿，我觉得＿＿。"
-        }
-      ],
-      "edu_math": [
-        {
-          "title": "三年级暑假数学思维训练要抓紧，数学开窍推荐一本的数学思维训练",
-          "url": "https://www.bilibili.com/video/BV1qqkHz1EBA",
-          "dur": 83,
-          "site": "B站",
-          "brief": "数学：三年级暑假数学思维训练要抓紧，数学开窍推荐一本的数学思维训练",
-          "words": [
-            "小明",
-            "卡片",
-            "翻看",
-            "发现",
-            "数学题",
-            "开心"
-          ],
-          "frame": "「小明」讲的是＿＿，生活中可以用来＿＿，我学会了＿＿。"
-        },
-        {
-          "title": "1到5的认识｜一年级数学：认识数字1到5、数字儿歌、一个一个地数、数到几就用几来表示、看东西说数字、看数字说是几｜5以内数的认识 幼小衔接 小学数学动画",
-          "url": "https://www.bilibili.com/video/BV1MV1kzeEB2",
-          "dur": 258,
-          "site": "B站",
-          "brief": "数学：1到5的认识｜一年级数学：认识数字1到5、数字儿歌、一个一个地数、数到几就用几来表示、看东西说数字、看数字说是几｜5以内数的认识 幼小衔接 小学数学动画",
-          "words": [
-            "小猫",
-            "卡片",
-            "一个",
-            "数数",
-            "数字",
-            "表示"
-          ],
-          "frame": "「小猫」讲的是＿＿，生活中可以用来＿＿，我学会了＿＿。"
-        }
-      ],
-      "scientist": [
-        {
-          "title": "中国预警机之父王小谟的传奇故事",
-          "url": "https://www.bilibili.com/video/BV1hosbe9E27",
-          "dur": 200,
-          "site": "B站",
-          "brief": "今日科学家·王小谟：中国预警机之父王小谟的传奇故事",
-          "words": [
-            "王小谟",
-            "飞机",
-            "设计",
-            "研究",
-            "努力",
-            "成功"
-          ],
-          "frame": "「王小谟」是一位＿＿，他做过＿＿，最让我佩服的是＿＿。"
-        },
-        {
-          "title": "图纸还在-致敬中国预警机之父王小谟院士",
-          "url": "https://www.bilibili.com/video/BV16vsc6vEgK",
-          "dur": 1070,
-          "site": "B站",
-          "brief": "科学家故事：图纸还在-致敬中国预警机之父王小谟院士",
-          "words": [
-            "王小谟",
-            "图纸",
-            "设计",
-            "研究",
-            "飞机",
-            "中国"
-          ],
-          "frame": "「王小谟」是一位＿＿，他做过＿＿，最让我佩服的是＿＿。"
-        }
-      ],
-      "ai": [
-        {
-          "title": "不演了！中国军用人形机器人公开亮相！",
-          "url": "https://www.bilibili.com/video/BV1bCk6zWEXL",
-          "dur": 45,
-          "site": "B站",
-          "brief": "AI科技：不演了！中国军用人形机器人公开亮相！",
-          "words": [
-            "机器人",
-            "公开",
-            "亮相"
-          ],
-          "frame": "「机器人」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
-        },
-        {
-          "title": "【用小学知识学懂AI】《涌现系列》第二集：从大模型到智能体的发展过程中，涌现出哪些命名规则？",
-          "url": "https://www.bilibili.com/video/BV1cCkrzVEvB",
-          "dur": 1111,
-          "site": "B站",
-          "brief": "AI科技：【用小学知识学懂AI】《涌现系列》第二集：从大模型到智能体的发展过程中，涌现出哪些命名规则？",
-          "words": [
-            "大模型",
-            "智能体",
-            "发展",
-            "命名规则",
-            "涌现",
-            "过程"
-          ],
-          "frame": "「大模型」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
-        },
-        {
-          "title": "人形机器兵：航展直接公开展示？与机器狗如何协同？",
-          "url": "https://www.bilibili.com/video/BV1qokCzGEYg",
-          "dur": 125,
-          "site": "B站",
-          "brief": "AI科技：人形机器兵：航展直接公开展示？与机器狗如何协同？",
-          "words": [
-            "机器兵",
-            "航展",
-            "展示",
-            "机器狗",
-            "协同"
-          ],
-          "frame": "「机器兵」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
-        },
-        {
-          "title": "山东大学机器人中心 | 人形/四足/轮足机器人征战首届CMG机器人登泰山大赛",
-          "url": "https://www.bilibili.com/video/BV1eKkxzpERh",
-          "dur": 266,
-          "site": "B站",
-          "brief": "AI科技：山东大学机器人中心 | 人形/四足/轮足机器人征战首届CMG机器人登泰山大赛",
-          "words": [
-            "机器人",
-            "山东大学",
-            "登泰山",
-            "比赛"
-          ],
-          "frame": "「机器人」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
-        },
-        {
-          "title": "台湾新闻报道：恐怖！大陆亮相人形机械兵，能匍匐前进放置爆破物",
-          "url": "https://www.bilibili.com/video/BV1X4kpz3E75",
-          "dur": 90,
-          "site": "B站",
-          "brief": "AI科技：台湾新闻报道：恐怖！大陆亮相人形机械兵，能匍匐前进放置爆破物",
-          "words": [
-            "机械兵",
-            "匍匐前进",
-            "放置",
-            "爆破物"
-          ],
-          "frame": "「机械兵」会＿＿，还会＿＿，我觉得它最棒的地方是＿＿。"
-        }
-      ],
-      "edu_chinese": [
-        {
-          "title": "第100集｜每天阅读一个成语故事《娇生惯养》",
-          "url": "https://www.bilibili.com/video/BV1SJ64BREpD",
-          "dur": 220,
-          "site": "B站",
-          "brief": "语文：第100集｜每天阅读一个成语故事《娇生惯养》",
-          "words": [
-            "小猫",
-            "羽毛",
-            "飞起来",
-            "追逐",
-            "蓝天",
-            "快乐"
-          ],
-          "frame": "这个故事叫「小猫」，它的意思是＿＿，我学会了＿＿。",
-          "orient": "v"
-        },
-        {
-          "title": "每天学习一个动画成语故事：《 两面三刀 》",
-          "url": "https://www.bilibili.com/video/BV1i5QUBZEpF",
-          "dur": 184,
-          "site": "B站",
-          "brief": "语文：每天学习一个动画成语故事：《 两面三刀 》",
-          "words": [
-            "小猴",
-            "镜子",
-            "说谎",
-            "刀子",
-            "两面",
-            "三刀"
-          ],
-          "frame": "小猴用镜子说谎，拿了两面三刀，最厉害的是＿＿。"
-        }
-      ],
-      "cctv_live": [
-        {
-          "title": "CCTV-1 综合",
-          "url": "https://tv.cctv.com/live/cctv1/?spm=C28340.PALq7Iyxwdh3.ExidtyEJcS5K.1",
-          "dur": null,
-          "site": "央视",
-          "brief": "CCTV-1 综合：正在直播，点开即看",
-          "words": [
-            "电视直播",
-            "屏幕亮了",
-            "手指一点"
-          ],
-          "frame": "「电视直播」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "CCTV-2 财经",
-          "url": "https://tv.cctv.com/live/cctv2/",
-          "dur": null,
-          "site": "央视",
-          "brief": "CCTV-2 财经：正在直播，点开即看",
-          "words": [
-            "电视直播",
-            "CCTV2",
-            "财经频道",
-            "点开观看"
-          ],
-          "frame": "「电视直播」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "CCTV-3 综艺",
-          "url": "https://tv.cctv.com/live/cctv3/",
-          "dur": null,
-          "site": "央视",
-          "brief": "CCTV-3 综艺：正在直播，点开即看",
-          "words": [
-            "电视直播",
-            "CCTV3",
-            "打开电视",
-            "观看节目",
-            "点开即看"
-          ],
-          "frame": "「电视直播」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "CCTV-4 中文国际（亚）",
-          "url": "https://tv.cctv.com/live/cctv4/",
-          "dur": null,
-          "site": "央视",
-          "brief": "CCTV-4 中文国际（亚）：正在直播，点开即看",
-          "words": [
-            "CCTV4",
-            "直播",
-            "点开",
-            "即看",
-            "国际",
-            "频道"
-          ],
-          "frame": "CCTV-4 是一个 ＿＿，它 ＿＿，点开 ＿＿就能看到 ＿＿的 ＿＿。"
-        },
-        {
-          "title": "CCTV-4 中文国际（欧）",
-          "url": "https://tv.cctv.com/live/cctveurope/",
-          "dur": null,
-          "site": "央视",
-          "brief": "CCTV-4 中文国际（欧）：正在直播，点开即看",
-          "words": [
-            "CCTV4",
-            "直播",
-            "点开",
-            "国际",
-            "频道"
-          ],
-          "frame": "CCTV-4 是一个 ＿＿，它身上有 ＿＿，最厉害的是 ＿＿。"
-        },
-        {
-          "title": "CCTV-4 中文国际（美）",
-          "url": "https://tv.cctv.com/live/cctvamerica/",
-          "dur": null,
-          "site": "央视",
-          "brief": "CCTV-4 中文国际（美）：正在直播，点开即看",
-          "words": [
-            "CCTV4",
-            "直播",
-            "点开",
-            "国际",
-            "频道"
-          ],
-          "frame": "CCTV-4 是一个 ＿＿，它 ＿＿，点开 ＿＿就能 ＿＿，它是一个 ＿＿的 ＿＿。"
-        },
-        {
-          "title": "CCTV-5 体育",
-          "url": "https://tv.cctv.com/live/cctv5/",
-          "dur": null,
-          "site": "央视",
-          "brief": "CCTV-5 体育：正在直播，点开即看",
-          "words": [
-            "CCTV5",
-            "直播",
-            "点开"
-          ],
-          "frame": "CCTV-5是一种＿＿，它身上有＿＿，最厉害的是＿＿。"
-        },
-        {
-          "title": "CCTV-5+ 体育赛事",
-          "url": "https://tv.cctv.com/live/cctv5plus/",
-          "dur": null,
-          "site": "央视",
-          "brief": "CCTV-5+ 体育赛事：正在直播，点开即看",
-          "words": [
-            "CCTV5+",
-            "直播",
-            "点开"
-          ],
-          "frame": "CCTV-5+是一种＿＿，它身上有＿＿，最厉害的是＿＿。"
-        },
-        {
-          "title": "CCTV-6 电影",
-          "url": "https://tv.cctv.com/live/cctv6/",
-          "dur": null,
-          "site": "央视",
-          "brief": "CCTV-6 电影：正在直播，点开即看",
-          "words": [
-            "CCTV6",
-            "电影",
-            "直播",
-            "点开"
-          ],
-          "frame": "「CCTV6」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "CCTV-7 国防军事",
-          "url": "https://tv.cctv.com/live/cctv7/",
-          "dur": null,
-          "site": "央视",
-          "brief": "CCTV-7 国防军事：正在直播，点开即看",
-          "words": [
-            "电视直播",
-            "国防军事",
-            "点开看"
-          ],
-          "frame": "「电视直播」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "CCTV-8 电视剧",
-          "url": "https://tv.cctv.com/live/cctv8/",
-          "dur": null,
-          "site": "央视",
-          "brief": "CCTV-8 电视剧：正在直播，点开即看",
-          "words": [
-            "电视直播",
-            "CCTV8",
-            "点开看"
-          ],
-          "frame": "「电视直播」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "CCTV-9 纪录",
-          "url": "https://tv.cctv.com/live/cctvjilu/",
-          "dur": null,
-          "site": "央视",
-          "brief": "CCTV-9 纪录：正在直播，点开即看",
-          "words": [
-            "电视直播",
-            "屏幕亮了",
-            "手指一点",
-            "画面出现",
-            "世界真大",
-            "信息传递"
-          ],
-          "frame": "「电视直播」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "CCTV-10 科教",
-          "url": "https://tv.cctv.com/live/cctv10/",
-          "dur": null,
-          "site": "央视",
-          "brief": "CCTV-10 科教：正在直播，点开即看",
-          "words": [
-            "电视直播",
-            "屏幕打开",
-            "画面出现",
-            "科学家讲解",
-            "实验演示",
-            "知识点学习"
-          ],
-          "frame": "「电视直播」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "CCTV-11 戏曲",
-          "url": "https://tv.cctv.com/live/cctv11/",
-          "dur": null,
-          "site": "央视",
-          "brief": "CCTV-11 戏曲：正在直播，点开即看",
-          "words": [
-            "戏曲直播",
-            "CCTV11",
-            "点开看"
-          ],
-          "frame": "「戏曲直播」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "CCTV-12 社会与法",
-          "url": "https://tv.cctv.com/live/cctv12/",
-          "dur": null,
-          "site": "央视",
-          "brief": "CCTV-12 社会与法：正在直播，点开即看",
-          "words": [
-            "电视直播",
-            "点开",
-            "社会",
-            "法律",
-            "节目"
-          ],
-          "frame": "「电视直播」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "CCTV-13 新闻",
-          "url": "https://tv.cctv.com/live/cctv13/",
-          "dur": null,
-          "site": "央视",
-          "brief": "CCTV-13 新闻：正在直播，点开即看",
-          "words": [
-            "电视直播",
-            "屏幕亮了",
-            "新闻主播",
-            "说话声音",
-            "切换频道",
-            "信息传递"
-          ],
-          "frame": "「电视直播」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "CCTV-14 少儿",
-          "url": "https://tv.cctv.com/live/cctvchild/",
-          "dur": null,
-          "site": "央视",
-          "brief": "CCTV-14 少儿：正在直播，点开即看",
-          "words": [
-            "CCTV14",
-            "少儿频道",
-            "直播",
-            "点开"
-          ],
-          "frame": "CCTV-14少儿频道是一种＿＿，它身上有＿，最厉害的是＿。"
-        },
-        {
-          "title": "CCTV-15 音乐",
-          "url": "https://tv.cctv.com/live/cctv15/",
-          "dur": null,
-          "site": "央视",
-          "brief": "CCTV-15 音乐：正在直播，点开即看",
-          "words": [
-            "音乐频道",
-            "直播",
-            "点开"
-          ],
-          "frame": "「音乐频道」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "CCTV-16 奥林匹克",
-          "url": "https://tv.cctv.com/live/cctv16/",
-          "dur": null,
-          "site": "央视",
-          "brief": "CCTV-16 奥林匹克：正在直播，点开即看",
-          "words": [
-            "电视直播",
-            "运动员",
-            "比赛现场",
-            "精彩瞬间",
-            "观看"
-          ],
-          "frame": "「电视直播」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "CCTV-17 农业农村",
-          "url": "https://tv.cctv.com/live/cctv17/",
-          "dur": null,
-          "site": "央视",
-          "brief": "CCTV-17 农业农村：正在直播，点开即看",
-          "words": [
-            "CCTV17",
-            "直播",
-            "农业",
-            "农村"
-          ],
-          "frame": "CCTV-17是一种＿＿，它身上有＿＿，最厉害的是它正在直播农业和农村的景象。"
-        }
-      ],
-      "edu_science": [
-        {
-          "title": "为什么打喷嚏时会闭眼？",
-          "url": "https://www.bilibili.com/video/BV1KYJM6pEXD",
-          "dur": 66,
-          "site": "B站",
-          "brief": "自然科学：为什么打喷嚏时会闭眼？",
-          "words": [
-            "喷嚏",
-            "眼睛",
-            "紧闭",
-            "空气",
-            "进入",
-            "鼻子"
-          ],
-          "frame": "「喷嚏」是怎么来的？因为＿＿，所以＿＿，真有趣。"
-        },
-        {
-          "title": "少儿百科《为什么花粉会引起打喷嚏？》",
-          "url": "https://www.bilibili.com/video/BV1YGGm6XE7Y",
-          "dur": 69,
-          "site": "B站",
-          "brief": "自然科学：少儿百科《为什么花粉会引起打喷嚏？》"
-        }
-      ],
-      "military": [
-        {
-          "title": "02 另类的武器 塔强卡战车",
-          "url": "https://m.iqiyi.com/v_xfl78vg7cg.html",
-          "dur": 177,
-          "site": "爱奇艺",
-          "brief": "军事科普：02 另类的武器 塔强卡战车",
-          "words": [
-            "塔强卡战车",
-            "卡片",
-            "移动",
-            "射击",
-            "敌人",
-            "战场"
-          ],
-          "frame": "「塔强卡战车」是一种＿＿，它身上有＿＿，最厉害的是＿＿。",
-          "tvid": "3489120627441500",
-          "orient": "h"
-        },
-        {
-          "title": "03 奇怪的坦克沙皇坦克",
-          "url": "https://m.iqiyi.com/v_uf50yw395g.html",
-          "dur": 153,
-          "site": "爱奇艺",
-          "brief": "军事科普：03 奇怪的坦克沙皇坦克",
-          "words": [
-            "坦克",
-            "沙皇",
-            "炮塔",
-            "炮管",
-            "开炮",
-            "战场"
-          ],
-          "frame": "「坦克」是一种＿＿，它身上有＿＿，最厉害的是＿＿。",
-          "tvid": "2969317158100600",
-          "orient": "h"
-        },
-        {
-          "title": "卫星在天上“看” 导弹在海上“打” 跨域协同作战如何实现“发现即摧毁”？",
-          "url": "https://www.kepuchina.cn/article/articleinfo?business_type=100&classify=2&ar_id=737442",
-          "dur": 237,
-          "site": "科普中国",
-          "brief": "军事科普：卫星在天上“看” 导弹在海上“打” 跨域协同作战如何实现“发现即摧毁”？",
-          "mp4": "https://pqnoss.kepuchina.cn/U26527728/videos/2026091415485416820259312266.mp4",
-          "words": [
-            "卫星",
-            "天上",
-            "导弹",
-            "海上",
-            "发现",
-            "摧毁"
-          ],
-          "frame": "「卫星」是一种＿＿，它身上有＿＿，最厉害的是＿＿。",
-          "orient": "h"
-        },
-        {
-          "title": "隐身战机也无处遁形？多域感知如何织就天罗地网",
-          "url": "https://www.kepuchina.cn/article/articleinfo?business_type=100&classify=2&ar_id=733284",
-          "dur": 262,
-          "site": "科普中国",
-          "brief": "军事科普：隐身战机也无处遁形？多域感知如何织就天罗地网",
-          "mp4": "https://pqnoss.kepuchina.cn/U26527728/videos/2026083111104843992246075564.mp4",
-          "words": [
-            "隐身战机",
-            "雷达探测",
-            "天罗地网"
-          ],
-          "frame": "「隐身战机」是一种＿＿，它身上有＿＿，最厉害的是＿＿。",
-          "orient": "h"
-        },
-        {
-          "title": "机器狗的正经用途可不是 “扛枪”",
-          "url": "https://www.kepuchina.cn/article/articleinfo?business_type=100&classify=2&ar_id=732293",
-          "dur": 241,
-          "site": "科普中国",
-          "brief": "军事科普：机器狗的正经用途可不是 “扛枪”",
-          "mp4": "https://pqnoss.kepuchina.cn/U26527728/videos/202608271650595010277266136.mp4",
-          "words": [
-            "机器狗",
-            "军事",
-            "训练",
-            "侦查",
-            "装备",
-            "行动"
-          ],
-          "frame": "「机器狗」是一种＿＿，它身上有＿＿，最厉害的是＿＿。"
-        }
-      ],
-      "mech": [
-        {
-          "title": "山东漫咖传媒有限公司：红绿灯工作原理动画",
-          "url": "https://www.bilibili.com/video/BV1s63BzfECi",
-          "dur": 72,
-          "site": "B站",
-          "brief": "机械原理：山东漫咖传媒有限公司：红绿灯工作原理动画",
-          "words": [
-            "红绿灯",
-            "机械",
-            "按钮",
-            "线路",
-            "控制",
-            "变化"
-          ],
-          "frame": "「红绿灯」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "第111集丨动滑轮的工作原理",
-          "url": "https://www.bilibili.com/video/BV1FVzrY9Em3",
-          "dur": 56,
-          "site": "B站",
-          "brief": "机械原理：第111集丨动滑轮的工作原理",
-          "words": [
-            "滑轮",
-            "绳子",
-            "转动",
-            "帮助",
-            "提升",
-            "货物"
-          ],
-          "frame": "「滑轮」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "三种机械密码锁的构造与原理",
-          "url": "https://www.bilibili.com/video/BV1zhiQYgEwq",
-          "dur": 406,
-          "site": "B站",
-          "brief": "机械原理：三种机械密码锁的构造与原理",
-          "words": [
-            "锁头",
-            "齿轮",
-            "转动",
-            "密码盘",
-            "设置",
-            "解锁"
-          ],
-          "frame": "「锁头」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "复刻泡沫灭火器工作原理：经典的双水解反应",
-          "url": "https://www.bilibili.com/video/BV1JowjzKEZr",
-          "dur": 179,
-          "site": "B站",
-          "brief": "机械原理：复刻泡沫灭火器工作原理：经典的双水解反应",
-          "words": [
-            "泡沫灭火器",
-            "空气",
-            "喷嘴",
-            "反应",
-            "灭火"
-          ],
-          "frame": "「泡沫灭火器」是＿＿，它能＿＿，我觉得＿＿。"
-        },
-        {
-          "title": "魔方是如何工作的？看完动画后秒懂",
-          "url": "https://www.bilibili.com/video/BV1HZ4y1e748",
-          "dur": 108,
-          "site": "B站",
-          "brief": "机械原理：魔方是如何工作的？看完动画后秒懂",
-          "words": [
-            "魔方",
-            "颜色",
-            "格子"
-          ],
-          "frame": "「魔方」是＿＿，它能＿＿，我觉得＿＿。"
-        }
-      ],
-      "edu_english": [
-        {
-          "title": "磨耳朵短片·100秒",
-          "url": "https://m.iqiyi.com/v_1udm05p3uqw.html",
-          "dur": 100,
-          "site": "爱奇艺",
-          "brief": "英语绘本磨耳朵：磨耳朵短片·100秒",
-          "words": [
-            "小熊",
-            "耳朵",
-            "听故事",
-            "绘本",
-            "读英语",
-            "学单词"
-          ],
-          "frame": "今天学了「小熊」，它的意思是＿＿，我会用它说＿＿。",
-          "tvid": "6621578263940100",
-          "orient": "h"
-        },
-        {
-          "title": "磨耳朵短片·15秒",
-          "url": "https://m.iqiyi.com/v_msm0fab474.html",
-          "dur": 15,
-          "site": "爱奇艺",
-          "brief": "英语绘本磨耳朵：磨耳朵短片·15秒",
-          "words": [
-            "小熊",
-            "耳机",
-            "听故事",
-            "绘本",
-            "英语",
-            "学习"
-          ],
-          "frame": "今天学了「小熊」，它的意思是＿＿，我会用它说＿＿。",
-          "tvid": "2336408305153900",
           "orient": "h"
         }
       ]
