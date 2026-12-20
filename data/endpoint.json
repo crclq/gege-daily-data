@@ -29,13 +29,13 @@
  ],
  "lan": "192.168.0.11",
  "reach": {
-  "box-domain": false,
+  "box-domain": true,
   "box-funnel": false,
   "box-lan": true,
   "box-ts": true
  },
  "tailscale": "100.92.118.7",
- "ts": 1797793518,
- "updated": "2026-12-21 03:05:18",
+ "ts": 1797793811,
+ "updated": "2026-12-21 03:10:11",
  "v6": ""
 }
